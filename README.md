@@ -28,67 +28,107 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
 - [Communities](#communities)
 - [License](#license)
 
-## Featured Builds
+<details>
+<summary><h2 id="featured-builds">Featured Builds</h2></summary>
 
 _Complete DIY cyberdeck projects with build logs, schematics, bills of materials, or CAD files._
 
-### Clamshell and Rugged Case Decks
+<details>
+<summary><h3 id="clamshell-and-rugged-case-decks">Clamshell and Rugged Case Decks</h3></summary>
 
 _Under construction._
 
-### Handheld and Pocket Decks
+</details>
+
+<details>
+<summary><h3 id="handheld-and-pocket-decks">Handheld and Pocket Decks</h3></summary>
 
 _Under construction._
 
-### Wearable and Modular Decks
+</details>
+
+<details>
+<summary><h3 id="wearable-and-modular-decks">Wearable and Modular Decks</h3></summary>
 
 _Under construction._
 
-## Modular and Open-Hardware Laptops
+</details>
+
+</details>
+
+<details>
+<summary><h2 id="modular-and-open-hardware-laptops">Modular and Open-Hardware Laptops</h2></summary>
 
 _Repairable, modular, and open-source laptops whose documented mainboards, swappable modules, and CAD files bridge commercial laptops and DIY cyberdecks._
 
 - [Framework Laptops](https://frame.work/) - Modular, repairable laptops (Framework Laptop 12, 13, and 16) featuring USB-C Expansion Cards, QMK-powered hot-swappable input modules, and standalone-capable x86 mainboards with [official CAD and pinout documentation](https://github.com/FrameworkComputer) popular in custom cyberdeck builds.
 - [MNT Research Laptops](https://mntre.com/reform.html) - Fully open-source hardware Linux laptops (MNT Reform, 7-inch MNT Pocket Reform, and MNT Reform Next) built with swappable processor modules, mechanical keyboards, trackballs/trackpads, and publicly released KiCad schematics, firmware, and enclosure CAD files.
 
-## Hardware
+</details>
+
+<details>
+<summary><h2 id="hardware">Hardware</h2></summary>
 
 _Core components commonly used when designing and assembling a cyberdeck._
 
-### Single-Board Computers
+<details>
+<summary><h3 id="single-board-computers">Single-Board Computers</h3></summary>
 
 _Under construction._
 
-### Displays
+</details>
+
+<details>
+<summary><h3 id="displays">Displays</h3></summary>
 
 _Under construction._
 
-### Keyboards and Input
+</details>
+
+<details>
+<summary><h3 id="keyboards-and-input">Keyboards and Input</h3></summary>
 
 - [Framework Input Cover Controller](https://github.com/CRImier/framework_input_controller) - RP2040-based controller board for reusing a Framework Laptop palmrest (keyboard, backlight, touchpad, fingerprint sensor, and power button) over USB-C.
 - [KeyboardWhiz](https://github.com/CRImier/KeyboardWhiz) - Open-source hardware helper and Python tooling for reverse-engineering salvaged laptop keyboard FPC pinouts and key matrices.
 
-### Power and Batteries
+</details>
+
+<details>
+<summary><h3 id="power-and-batteries">Power and Batteries</h3></summary>
 
 _Under construction._
 
-### Radio and Connectivity
+</details>
+
+<details>
+<summary><h3 id="radio-and-connectivity">Radio and Connectivity</h3></summary>
 
 _Under construction._
 
-## Enclosures and Fabrication
+</details>
+
+</details>
+
+<details>
+<summary><h2 id="enclosures-and-fabrication">Enclosures and Fabrication</h2></summary>
 
 _Off-the-shelf cases, 3D-printable frames, mounting hardware, and CAD templates._
 
 _Under construction._
 
-## Software and Operating Systems
+</details>
+
+<details>
+<summary><h2 id="software-and-operating-systems">Software and Operating Systems</h2></summary>
 
 _Lightweight Linux distributions, terminal user interfaces (TUIs), dashboards, and window managers tailored for small screens._
 
 _Under construction._
 
-## Guides and Tutorials
+</details>
+
+<details>
+<summary><h2 id="guides-and-tutorials">Guides and Tutorials</h2></summary>
 
 _Reference articles covering display and input protocols, laptop part reuse, power budgeting, wiring, and assembly._
 
@@ -102,11 +142,15 @@ _Reference articles covering display and input protocols, laptop part reuse, pow
 - [I2C For Hackers: The Basics](https://hackaday.com/2024/08/07/i2c-for-hackers-the-basics/) - Practical primer on wiring, addressing, pull-ups, and integrating I2C peripherals such as touchpads, displays, and GPIO expanders.
 - [I2C For Hackers: Digging Deeper](https://hackaday.com/2024/09/05/i2c-for-hackers-digging-deeper/) - Follow-up guide covering register transfers, clock stretching, 7-bit vs. 8-bit datasheet addressing, and logic analyzer debugging.
 
-## Glossary and Acronyms
+</details>
+
+<details>
+<summary><h2 id="glossary-and-acronyms">Glossary and Acronyms</h2></summary>
 
 _Common protocols, interfaces, and hardware terms referenced in the guides above, grouped by what they are used for._
 
-### Input and Peripheral Bus Protocols
+<details>
+<summary><h3 id="input-and-peripheral-bus-protocols">Input and Peripheral Bus Protocols</h3></summary>
 
 _Low-level serial buses and HID standards used to connect trackpads, keyboards, touchscreens, sensors, and IO expanders to an MCU or SBC._
 
@@ -119,7 +163,10 @@ _Low-level serial buses and HID standards used to connect trackpads, keyboards, 
 - **SPI** (*Serial Peripheral Interface*) - High-speed synchronous serial bus (`SCK`, `MOSI`, `MISO`, `CS`) used where higher throughput than I2C is needed, such as small TFT/e-paper displays, optical mouse/trackball sensors, flash memory, and dual-mode trackpads (like Cirque GlidePoint).
 - **UART** (*Universal Asynchronous Receiver-Transmitter*) - Point-to-point two-wire (`TX`/`RX`) serial protocol used for headless Linux serial consoles, microcontroller debugging, GPS receivers, and cellular/LoRa modules.
 
-### Display Interfaces and Video Protocols
+</details>
+
+<details>
+<summary><h3 id="display-interfaces-and-video-protocols">Display Interfaces and Video Protocols</h3></summary>
 
 _Signaling standards and metadata protocols used to drive character LCDs, compact SBC screens, and salvaged laptop or mobile panels._
 
@@ -131,7 +178,10 @@ _Signaling standards and metadata protocols used to drive character LCDs, compac
 - **HDMI** (*High-Definition Multimedia Interface*) - Differential digital audio/video protocol output natively by most SBCs and used as the video input to universal LVDS/eDP LCD controller boards.
 - **LVDS** (*Low-Voltage Differential Signaling*) - Older high-speed differential display protocol used in legacy laptop LCD panels, typically paired with an external HDMI-to-LVDS driver board (such as an MT6820) for cyberdeck reuse.
 
-### USB-C and Power Delivery Protocols
+</details>
+
+<details>
+<summary><h3 id="usb-c-and-power-delivery-protocols">USB-C and Power Delivery Protocols</h3></summary>
 
 _Signaling and negotiation protocols over USB-C connectors used for power budgeting, battery charging, and external video._
 
@@ -139,7 +189,10 @@ _Signaling and negotiation protocols over USB-C connectors used for power budget
 - **USB-C Alt Mode** (*Alternate Mode*) - Negotiation protocol used to repurpose high-speed USB-C differential lanes for non-USB signals—most commonly DisplayPort video to portable monitors or head-mounted displays.
 - **USB-PD** (*USB Power Delivery*) - Bidirectional power-negotiation protocol over USB-C `CC` lines used by chargers, power banks, and PD trigger boards to supply higher voltages (5V–20V+, and up to 48V in EPR) for SBCs and laptop mainboards.
 
-### Hardware, Connectors, and Firmware Terms
+</details>
+
+<details>
+<summary><h3 id="hardware-connectors-and-firmware-terms">Hardware, Connectors, and Firmware Terms</h3></summary>
 
 _Core components, cabling, matrix signals, and software layers encountered when wiring and programming custom inputs or salvaged parts._
 
@@ -152,11 +205,18 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 - **MCU** (*Microcontroller Unit*) - Compact single-chip processor (such as an RP2040, ESP32, or STM32) used for custom keyboards, protocol bridges (like I2C-HID to USB HID), and sensor/power co-processing.
 - **SBC** (*Single-Board Computer*) - Complete Linux-capable computer on a single PCB (such as a Raspberry Pi, Orange Pi, or Radxa) used as the primary host system in most DIY cyberdecks.
 
-## Communities
+</details>
+
+</details>
+
+<details>
+<summary><h2 id="communities">Communities</h2></summary>
 
 _Forums, chat servers, blogs, and video channels dedicated to cyberdeck builders._
 
 _Under construction._
+
+</details>
 
 ## License
 
