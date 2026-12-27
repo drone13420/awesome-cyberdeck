@@ -233,6 +233,7 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/18650masterrace](https://www.reddit.com/r/18650masterrace/) - Custom lithium-ion (`18650`/`21700`) battery pack building, cell testing, spot welding, and BMS wiring.
 - [r/ClockworkPi](https://www.reddit.com/r/ClockworkPi/) - Community for ClockworkPi modular handheld Linux kits (`uConsole`, `DevTerm`, `GameShell`), CM4/CM5 upgrades, and SDR/LoRa/GPS expansion mods.
 - [r/cyberDeck](https://www.reddit.com/r/cyberDeck/) - Flagship Reddit community dedicated to DIY cyberdeck builds, ruggedized and handheld Linux terminals, HMD setups, and custom enclosures.
+- [r/CyberdeckBuild](https://www.reddit.com/r/CyberdeckBuild/) - Builder-focused cyberdeck community for designing custom cases, inputs, displays, and wiring, sharing work-in-progress prototypes, and getting first-build advice.
 - [r/diyelectronics](https://www.reddit.com/r/diyelectronics/) - Practical DIY circuit design, voltage regulation, level shifting, and peripheral and sensor wiring.
 - [r/eink](https://www.reddit.com/r/eink/) - E-paper displays, DIY e-ink monitors and tablets, driver boards, and ultra-low-power portable screens.
 - [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/) - Custom compact, split, and ergonomic mechanical keyboards (`QMK`/`ZMK`/`KMK`), PCB design, and integrated trackballs, TrackPoints, and trackpads.
