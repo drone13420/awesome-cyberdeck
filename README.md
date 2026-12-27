@@ -233,20 +233,26 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 <summary><h3 id="reddit">Reddit</h3></summary>
 
 - [r/18650masterrace](https://www.reddit.com/r/18650masterrace/) - Custom lithium-ion (`18650`/`21700`) battery pack building, cell testing, spot welding, and BMS wiring.
+- [r/3018CNC](https://www.reddit.com/r/3018CNC/) - Desktop 3018 CNC routers modified for home PCB isolation milling and acrylic, wood, and aluminum faceplates.
 - [r/3DScanning](https://www.reddit.com/r/3DScanning/) - Photogrammetry and structured-light/laser 3D scanning for reverse-engineering existing device shells and enclosure CAD fitment.
 - [r/3DSMods](https://www.reddit.com/r/3DSMods/) - Nintendo 3DS hardware modifications, USB-C charging retrofits, video capture boards, shell swaps, and homebrew.
+- [r/adafruit](https://www.reddit.com/r/adafruit/) - Open-source breakout boards, compact TFT/OLED/e-ink displays, `Feather`/RP2040 controllers, and CircuitPython hardware.
 - [r/AdditiveManufacturing](https://www.reddit.com/r/AdditiveManufacturing/) - Engineering 3D printing processes (FDM, SLA, SLS, MJF), functional polymers, and production part design.
 - [r/AIProgrammingHardware](https://www.reddit.com/r/AIProgrammingHardware/) - Local AI inference hardware, compact high-VRAM compute nodes, and custom workstation/edge builds.
 - [r/amateurradio](https://www.reddit.com/r/amateurradio/) - Amateur radio transceivers, portable HF/VHF/UHF field kits, APRS and packet/digital modes, and antenna builds.
 - [r/androidafterlife](https://www.reddit.com/r/androidafterlife/) - Repurposing old Android phones and tablets into dedicated Linux terminals, hardware dashboards, and micro-servers.
 - [r/AskElectronics](https://www.reddit.com/r/AskElectronics/) - Component-level circuit design, schematic review, connector and IC identification, and board-level repair.
 - [r/batteries](https://www.reddit.com/r/batteries/) - LiPo, LiFePO4, and Li-ion battery chemistry, charging circuits, fuel gauges, BMS selection, and portable power safety.
+- [r/beneater](https://www.reddit.com/r/beneater/) - Community builds around Ben Eater's breadboard 8-bit and `6502` computers, discrete `VGA` cards, and bus logic.
+- [r/breadboard](https://www.reddit.com/r/breadboard/) - Solderless breadboard circuit prototyping, discrete logic layouts, and benchtop hardware bring-up.
+- [r/cadquery](https://www.reddit.com/r/cadquery/) - Python code-CAD (`CadQuery` and `Build123d`) for scriptable parametric STEP enclosures, brackets, and keycaps.
 - [r/CarHacking](https://www.reddit.com/r/CarHacking/) - Automotive CAN bus reverse engineering, OBD2 protocol sniffing, and embedded ECU/infotainment hardware hacking.
 - [r/casiomods](https://www.reddit.com/r/casiomods/) - Custom Casio watch builds, display color filters and polarizer inversions, hydromods, and case/module modifications.
 - [r/casioroyale](https://www.reddit.com/r/casioroyale/) - Modding the Casio AE-1200 "Casio Royale" world-timer watch with custom machined cases, faceplates, LED swaps, and LCD filters.
 - [r/CircuitBending](https://www.reddit.com/r/CircuitBending/) - Hardware-hacking and rewiring synths, audio toys, and video gear with custom switches, potentiometers, and patch bays.
 - [r/classicmods](https://www.reddit.com/r/classicmods/) - Hardware and UART/USB homebrew modifications for compact Linux-based mini and classic consoles.
 - [r/ClockworkPi](https://www.reddit.com/r/ClockworkPi/) - Community for ClockworkPi modular handheld Linux kits (`uConsole`, `DevTerm`, `GameShell`), CM4/CM5 upgrades, and SDR/LoRa/GPS expansion mods.
+- [r/CNC](https://www.reddit.com/r/CNC/) - Computer numerical control milling, routing, CAM toolpaths, and precision enclosure and panel machining.
 - [r/consolemodding](https://www.reddit.com/r/consolemodding/) - Cross-platform game console hardware modifications, portabilizing, screen and USB-C retrofits, and custom shells.
 - [r/consolerepair](https://www.reddit.com/r/consolerepair/) - Board-level console and handheld troubleshooting, microsoldering, trace repair, and display/connector replacement.
 - [r/CustomCables](https://www.reddit.com/r/CustomCables/) - Custom-built sleeved and coiled USB, keyboard, aviator/LEMO, and internal power cables.
@@ -254,18 +260,27 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/CustomKeyboards](https://www.reddit.com/r/CustomKeyboards/) - Custom mechanical keyboard case machining, gasket/plate mounting systems, keycaps, and PCB builds.
 - [r/cyberDeck](https://www.reddit.com/r/cyberDeck/) - Flagship Reddit community dedicated to DIY cyberdeck builds, ruggedized and handheld Linux terminals, HMD setups, and custom enclosures.
 - [r/CyberdeckBuild](https://www.reddit.com/r/CyberdeckBuild/) - Builder-focused cyberdeck community for designing custom cases, inputs, displays, and wiring, sharing work-in-progress prototypes, and getting first-build advice.
+- [r/DataHoarder](https://www.reddit.com/r/DataHoarder/) - High-capacity local storage arrays, offline knowledge archives (`Kiwix`/ZIM), filesystems, and backup hardware.
 - [r/deadbug](https://www.reddit.com/r/deadbug/) - Freeform point-to-point ("dead-bug") brass-rod and bare-wire electronic circuit sculptures built without PCBs.
 - [r/DigitalAudioPlayer](https://www.reddit.com/r/DigitalAudioPlayer/) - Dedicated offline portable digital audio players (DAPs), custom firmware, and pocket media hardware.
+- [r/digitalelectronics](https://www.reddit.com/r/digitalelectronics/) - Digital logic gates, flip-flops, counters, bus address decoding, state machines, and discrete IC design.
 - [r/DIY_tech](https://www.reddit.com/r/DIY_tech/) - DIY electronics projects, microcontroller gadgets, and custom desktop and portable tech builds.
+- [r/DIYAudioCables](https://www.reddit.com/r/DIYAudioCables/) - Custom-soldered and sleeved TRS/TRRS, XLR, IEM, and shielded audio and interconnect cables.
+- [r/diybattery](https://www.reddit.com/r/diybattery/) - Custom Li-ion and `LiFePO4` battery pack assembly, BMS wiring, cell spot welding, and portable DC power.
 - [r/diycnc](https://www.reddit.com/r/diycnc/) - Scratch-built and open-source CNC routers and mills, motion controllers, and aluminum/PCB milling.
+- [r/diydrones](https://www.reddit.com/r/diydrones/) - Custom UAV and FPV electronics, compact telemetry radios, battery power distribution, and carbon-fiber frames.
 - [r/diyelectronics](https://www.reddit.com/r/diyelectronics/) - Practical DIY circuit design, voltage regulation, level shifting, and peripheral and sensor wiring.
 - [r/DIYGamingMice](https://www.reddit.com/r/DIYGamingMice/) - 3D-printed mouse shells, wireless sensor PCB conversions, and compact custom pointing hardware.
 - [r/diypedals](https://www.reddit.com/r/diypedals/) - DIY audio effects pedals, analog/DSP signal circuits, die-cast enclosure drilling, and front-panel graphics.
+- [r/diySolar](https://www.reddit.com/r/diySolar/) - Off-grid solar panels, MPPT charge controllers, and field-rechargeable portable battery systems.
+- [r/diysound](https://www.reddit.com/r/diysound/) - Compact speaker drivers, miniature acoustic enclosures, crossover circuits, and Class-D amplifier builds.
 - [r/EEPowerElectronics](https://www.reddit.com/r/EEPowerElectronics/) - DC-DC buck/boost converters, power path topologies, magnetics, layout thermal design, and voltage regulation.
 - [r/eink](https://www.reddit.com/r/eink/) - E-paper displays, DIY e-ink monitors and tablets, driver boards, and ultra-low-power portable screens.
+- [r/electronic_circuits](https://www.reddit.com/r/electronic_circuits/) - Analog and digital circuit schematics, signal conditioning, voltage regulation, and component selection.
 - [r/ElectronicsRepair](https://www.reddit.com/r/ElectronicsRepair/) - Component-level electronics diagnostics, board rework, schematic tracing, and dead-hardware repair.
 - [r/embedded](https://www.reddit.com/r/embedded/) - Embedded systems engineering, board bring-up, real-time firmware, and hardware bus debugging (`I2C`, `SPI`, `UART`, `JTAG`).
 - [r/embeddedlinux](https://www.reddit.com/r/embeddedlinux/) - Custom Yocto and Buildroot Linux images, U-Boot bootloaders, DeviceTree configuration, and kernel driver bring-up.
+- [r/engineering](https://www.reddit.com/r/engineering/) - Multidisciplinary mechanical, electrical, thermal, and systems engineering design discussions.
 - [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/) - Custom compact, split, and ergonomic mechanical keyboards (`QMK`/`ZMK`/`KMK`), PCB design, and integrated trackballs, TrackPoints, and trackpads.
 - [r/ErgoMobileComputers](https://www.reddit.com/r/ErgoMobileComputers/) - Ergonomic portable and travel computing setups combining compact split keyboards, tenting mounts, and mobile displays.
 - [r/esp32](https://www.reddit.com/r/esp32/) - ESP32-series wireless microcontroller builds, ultra-low-power pocket terminals, and Wi-Fi/BLE/LoRa peripherals.
@@ -279,41 +294,64 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/gameboymacro](https://www.reddit.com/r/gameboymacro/) - Converting damaged dual-screen Nintendo DS systems into custom single-screen `Game Boy Macro` portables.
 - [r/gameboymods](https://www.reddit.com/r/gameboymods/) - Custom Game Boy hardware builds, IPS/OLED display retrofits, USB-C LiPo charging boards, and CNC/printed shells.
 - [r/GamecubeHacks](https://www.reddit.com/r/GamecubeHacks/) - GameCube hardware modifications, optical-drive emulators, digital HDMI retrofits, and portable builds.
+- [r/GlInet](https://www.reddit.com/r/GlInet/) - Pocket `OpenWrt` travel routers (`GL.iNet`), portable WireGuard/Wi-Fi bridges, and embedded field-networking modules.
 - [r/GPDPocket](https://www.reddit.com/r/GPDPocket/) - Pocket-sized x86/Linux micro-laptops (`GPD Pocket`, `MicroPC`) and hardware/OS modifications.
+- [r/gridfinity](https://www.reddit.com/r/gridfinity/) - Modular open-source 3D-printed grid organizers, rugged case inserts, and electronics bench/field-kit storage.
 - [r/gshockmodification](https://www.reddit.com/r/gshockmodification/) - Custom G-Shock and Casioak bezel/case conversions, module swaps, and negative/filter LCD modifications.
 - [r/hackrf](https://www.reddit.com/r/hackrf/) - HackRF One and PortaPack software-defined radio transceivers, firmware (`Mayhem`), and portable RF field rigs.
 - [r/Handhelds](https://www.reddit.com/r/Handhelds/) - Portable handheld gaming and pocket computing hardware across retro and modern platforms.
 - [r/HandwiredKeyboards](https://www.reddit.com/r/HandwiredKeyboards/) - Diode-matrix handwiring guides, microcontroller pinouts, and custom PCB-free keyboard builds.
 - [r/hardwarehacking](https://www.reddit.com/r/hardwarehacking/) - Probing `UART`/`JTAG`/`SPI`/`SWD` debug interfaces, extracting flash firmware, sniffing buses, and repurposing commercial electronics.
+- [r/headphonemods](https://www.reddit.com/r/headphonemods/) - Custom headphone and IEM cabling, driver and enclosure modifications, detachable jack retrofits, and portable audio.
 - [r/hobbycnc](https://www.reddit.com/r/hobbycnc/) - Desktop and DIY CNC routers and mills for machining aluminum faceplates, bezels, heatsinks, and custom enclosures.
 - [r/HobbyMachining](https://www.reddit.com/r/HobbyMachining/) - Home-shop manual and CNC milling, lathe turning, workholding, and custom metal and Delrin part fabrication.
 - [r/homebrewcomputer](https://www.reddit.com/r/homebrewcomputer/) - Scratch-built computers, custom CPU/SBC architectures, buses, and DIY hardware terminals.
+- [r/HomeDataCenter](https://www.reddit.com/r/HomeDataCenter/) - High-density home server racks, enterprise storage and switching hardware, and power/airflow engineering.
+- [r/homelab](https://www.reddit.com/r/homelab/) - Self-hosted servers, networking hardware, virtualization, and home lab infrastructure.
 - [r/HotasDIY](https://www.reddit.com/r/HotasDIY/) - Scratch-built flight sticks, throttles, Hall-effect gimbals, button boxes, and USB HID control panels.
+- [r/hpcalc](https://www.reddit.com/r/hpcalc/) - Classic and modern HP RPN programmable calculators, open hardware/firmware projects, and pocket technical computing.
 - [r/HueForge](https://www.reddit.com/r/HueForge/) - Filament-painting multicolor 3D printing for custom backlit panels, textured faceplates, and enclosure badges.
 - [r/hwstartups](https://www.reddit.com/r/hwstartups/) - Hardware prototyping, enclosure and PCB design-for-manufacturing (DFM), component sourcing, and small-batch production.
+- [r/IndustrialDesign](https://www.reddit.com/r/IndustrialDesign/) - Hardware ergonomics, enclosure styling, CMF (color, material, finish), and physical product prototyping.
+- [r/InjectionMolding](https://www.reddit.com/r/InjectionMolding/) - Benchtop and production plastic injection molding, mold tooling design, and custom enclosure manufacturing.
+- [r/Inkscape](https://www.reddit.com/r/Inkscape/) - Open-source vector graphics editor widely used for laser-cut cyberdeck panels, SVG faceplates, and PCB silkscreens.
 - [r/iPodHacks](https://www.reddit.com/r/iPodHacks/) - Hardware and firmware hacks, flash storage and battery upgrades, and custom housings for classic iPods.
 - [r/KerbalControllers](https://www.reddit.com/r/KerbalControllers/) - Custom physical control consoles built with toggle switches, annunciators, displays, joysticks, and USB HID firmware.
 - [r/KiCad](https://www.reddit.com/r/KiCad/) - Open-source schematic capture, multi-layer PCB layout, custom footprints, and 3D STEP export for enclosure CAD fitment.
 - [r/lasercutting](https://www.reddit.com/r/lasercutting/) - CO2, diode, and fiber laser cutting and engraving for acrylic, wood, and anodized metal cyberdeck panels and bezels.
+- [r/LiDAR](https://www.reddit.com/r/LiDAR/) - Time-of-flight and laser LiDAR sensors, point-cloud scanning, and portable mapping/robotics integration.
+- [r/LiFePO4](https://www.reddit.com/r/LiFePO4/) - High-cycle `LiFePO4` cells, BMS selection and wiring, and ruggedized portable power-box builds.
 - [r/linuxhardware](https://www.reddit.com/r/linuxhardware/) - Linux kernel compatibility, driver support, and Linux-friendly laptops, SBCs, Wi-Fi cards, and peripherals.
+- [r/LowEndLocalAI](https://www.reddit.com/r/LowEndLocalAI/) - Running quantized local LLMs and on-device AI under real RAM, CPU, iGPU, SBC, or mobile hardware constraints.
 - [r/machining](https://www.reddit.com/r/machining/) - Precision manual and CNC milling, lathe turning, metrology, tooling, and metal/plastic part fabrication.
+- [r/Machinists](https://www.reddit.com/r/Machinists/) - Precision milling, lathe turning, fixturing, tight-tolerance metrology, and custom metal and plastic work.
+- [r/manufacturing](https://www.reddit.com/r/manufacturing/) - Hardware production processes, DFM tolerances, CNC and sheet-metal fabrication sourcing, and assembly.
 - [r/meshtastic](https://www.reddit.com/r/meshtastic/) - Off-grid LoRa mesh networking nodes, antennas, Linux `meshtasticd`/TUI setups, and field-comms cyberdeck integrations.
 - [r/MetalFabrication](https://www.reddit.com/r/MetalFabrication/) - Structural and custom sheet/plate metal cutting, bending, welding, and chassis fabrication.
 - [r/metalworking](https://www.reddit.com/r/metalworking/) - Sheet-metal forming, cutting, brazing, welding, and custom metal enclosure work.
 - [r/microcontrollers](https://www.reddit.com/r/microcontrollers/) - Bare-metal microcontroller programming, board bring-up, and peripheral interfacing (`ARM`, `AVR`, `RISC-V`, `PIC`).
+- [r/minilab](https://www.reddit.com/r/minilab/) - Compact 10-inch and micro server racks, SBC and mini-PC clusters, and portable network lab builds.
+- [r/MiniPCs](https://www.reddit.com/r/MiniPCs/) - Compact x86 and ARM mini-PC systems (`N100`, Ryzen, NUC) frequently decased as high-performance cyberdeck mainboards.
 - [r/MiSTerFPGA](https://www.reddit.com/r/MiSTerFPGA/) - `DE10-Nano` open-source FPGA computer and console builds, I/O expansion boards, and custom enclosures.
 - [r/Modded_iPods](https://www.reddit.com/r/Modded_iPods/) - Flash-storage (`iFlash`), high-capacity LiPo battery, USB-C, Bluetooth, and Taptic hardware mods for classic iPods.
 - [r/ModdedSwitch](https://www.reddit.com/r/ModdedSwitch/) - Nintendo Switch hardware modding, modchips, microsoldering, thermal upgrades, and custom shells.
 - [r/ModRetro](https://www.reddit.com/r/ModRetro/) - Retro handheld hardware modding and open-friendly FPGA portable gaming builds.
 - [r/ModRetroChromatic](https://www.reddit.com/r/ModRetroChromatic/) - ModRetro Chromatic FPGA handheld hardware, magnesium/sapphire shell builds, and open firmware/cartridge mods.
+- [r/modular](https://www.reddit.com/r/modular/) - Modular synthesizer hardware, Eurorack power and bus cases, and patchable tactile control interfaces.
 - [r/MouseModding](https://www.reddit.com/r/MouseModding/) - Custom mouse shell modifications, weight reduction, microswitch and encoder swaps, and wireless sensor mods.
+- [r/mpcnc](https://www.reddit.com/r/mpcnc/) - Mostly Printed CNC (`MPCNC`) open-source 3D-printed routers for cutting enclosure panels, aluminum, and wood.
 - [r/nicechips](https://www.reddit.com/r/nicechips/) - Curated discoveries of useful integrated circuits, including USB-PD controllers, power muxes, protocol bridges, and sensors.
 - [r/NxSwitchModding](https://www.reddit.com/r/NxSwitchModding/) - Nintendo Switch hardware modifications, custom firmware, and Linux/Ubuntu/Android handheld setups.
 - [r/OldHandhelds](https://www.reddit.com/r/OldHandhelds/) - Classic palmtops, PDAs, pocket computers, and retro handheld Linux/DOS rigs.
+- [r/OldTech](https://www.reddit.com/r/OldTech/) - Repurposing, repairing, and showcasing older consumer computers, handhelds, and legacy gadgets.
 - [r/olkb](https://www.reddit.com/r/olkb/) - Ortholinear and compact grid-layout mechanical keyboards popular in tight cyberdeck enclosures.
+- [r/openscad](https://www.reddit.com/r/openscad/) - Script-based parametric 3D CAD modeling popular for customizable 3D-printed enclosures, mounts, and brackets.
+- [r/opensourcealternative](https://www.reddit.com/r/opensourcealternative/) - Open-source replacements for proprietary desktop, embedded, CAD, and developer software.
+- [r/PCB](https://www.reddit.com/r/PCB/) - Printed circuit board stackups, routing and DRC troubleshooting, fabrication specs, and SMD assembly.
 - [r/pcmods](https://www.reddit.com/r/pcmods/) - Custom computer case fabrication, scratch builds, panel cutouts, painting, and thermal/cooling modifications.
 - [r/PCSleeving](https://www.reddit.com/r/PCSleeving/) - Custom-crimped and sleeved PSU, USB, and internal power/data wiring harnesses for tight enclosures.
 - [r/PeripheralDesign](https://www.reddit.com/r/PeripheralDesign/) - Experimental custom input devices, thumb keyboards, controllers, joysticks, and rotary/encoder interfaces.
+- [r/photogrammetry](https://www.reddit.com/r/photogrammetry/) - Camera-based 3D surface reconstruction for capturing existing hardware contours and modeling form-fitting shells.
 - [r/PinePhoneOfficial](https://www.reddit.com/r/PinePhoneOfficial/) - Mainline Linux mobile devices (`PinePhone`), `I2C` pogo-pin physical keyboard cases, and custom backplate expansions.
 - [r/ploopy](https://www.reddit.com/r/ploopy/) - Open-source, 3D-printed `QMK`-powered trackballs, trackpads, rotary knobs, and DIY pointing peripherals.
 - [r/PrintedCircuitBoard](https://www.reddit.com/r/PrintedCircuitBoard/) - Schematic capture and custom PCB layout design and reviews (KiCad, adapter boards, and carrier PCBs).
@@ -321,11 +359,13 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/proxmark3](https://www.reddit.com/r/proxmark3/) - Proxmark3 RFID/NFC hardware research, custom HF/LF antennas, and portable battery-powered field setups.
 - [r/pwnagotchi](https://www.reddit.com/r/pwnagotchi/) - DIY e-ink + Raspberry Pi Zero portable wireless auditing builds, battery backpacks, and custom pocket enclosures.
 - [r/RASPBERRY_PI_PROJECTS](https://www.reddit.com/r/RASPBERRY_PI_PROJECTS/) - Showcase and troubleshooting community for Raspberry Pi SBC and Pico hardware projects, including portable Linux terminals and rugged case decks.
+- [r/raspberryDIY](https://www.reddit.com/r/raspberryDIY/) - DIY Raspberry Pi hardware projects, portable Linux terminals, GPIO sensor/display wiring, and custom cases.
 - [r/raspberrypipico](https://www.reddit.com/r/raspberrypipico/) - RP2040 and RP2350 Raspberry Pi Pico builds, PIO state-machine protocol bridges, and custom USB HID/display controllers.
 - [r/Reflective_LCD](https://www.reddit.com/r/Reflective_LCD/) - Sunlight-readable, ultra-low-power Reflective LCD (RLCD) panels and frontlit portable displays.
 - [r/resinprinting](https://www.reddit.com/r/resinprinting/) - High-detail `SLA`/`MSLA` resin 3D printing for custom keycaps, miniature bezels, gears, and precision housings.
 - [r/retrobattlestations](https://www.reddit.com/r/retrobattlestations/) - Vintage portable computers, luggables, serial terminals, and working retro hardware restorations.
 - [r/retrogamedev](https://www.reddit.com/r/retrogamedev/) - Low-level assembly and C development targeting classic 8-bit/16-bit computers and handheld hardware.
+- [r/RetroPie](https://www.reddit.com/r/RetroPie/) - Raspberry Pi portable and console emulation builds, GPIO button matrices, and small SPI/DPI/HDMI screen configuration.
 - [r/ReverseEngineering](https://www.reddit.com/r/ReverseEngineering/) - Hardware, firmware, and communication protocol reverse engineering, binary analysis, and undocumented device teardown.
 - [r/rfelectronics](https://www.reddit.com/r/rfelectronics/) - RF circuit design, PCB transmission lines, impedance matching, filters, LNAs, and custom antenna engineering.
 - [r/righttorepair](https://www.reddit.com/r/righttorepair/) - Repairable hardware advocacy, schematic and spare-part availability, and independent device repair resources.
@@ -334,9 +374,12 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/SAKmod](https://www.reddit.com/r/SAKmod/) - Custom Swiss Army Knife and compact EDC multi-tool machining, custom titanium/G10 scales, and tool-layer mods.
 - [r/SBCGaming](https://www.reddit.com/r/SBCGaming/) - Handheld gaming single-board computers, Linux/Android pocket consoles, custom firmware, and portable hardware teardowns.
 - [r/SBCs](https://www.reddit.com/r/SBCs/) - Vendor-neutral discussions covering single-board computers (Raspberry Pi, Radxa, Orange Pi, LattePanda, RISC-V boards) and Linux distro support.
+- [r/selfhosted](https://www.reddit.com/r/selfhosted/) - Open-source self-hosted services and offline-capable software stacks for local and field-deployed servers.
 - [r/sffpc](https://www.reddit.com/r/sffpc/) - Ultra-compact Small Form Factor x86 PC builds, DC-ATX/PicoPSU power conversion, and dense thermal packaging.
 - [r/Simpits](https://www.reddit.com/r/Simpits/) - DIY hardware cockpit panels, multi-function displays (MFDs), button boxes, and physical switch/encoder enclosures.
 - [r/SimRacingHardware](https://www.reddit.com/r/SimRacingHardware/) - DIY force-feedback controllers, load-cell inputs, button boxes, and external USB telemetry dashboard displays.
+- [r/sleeperbattlestations](https://www.reddit.com/r/sleeperbattlestations/) - Modern PCs and SBCs stealth-mounted inside vintage beige towers, luggables, and retro computer chassis.
+- [r/SolarDIY](https://www.reddit.com/r/SolarDIY/) - Hands-on DIY solar charging setups, portable field power stations, and off-grid DC distribution wiring.
 - [r/soldering](https://www.reddit.com/r/soldering/) - Practical SMD and through-hole soldering, hot-air rework, drag soldering, microsoldering, flux, and iron tooling.
 - [r/SteamControllerMods](https://www.reddit.com/r/SteamControllerMods/) - Custom Steam Controller hardware mods, 3D-printed shells, trackpad and thumbstick hacks, and custom firmware.
 - [r/SteamDeckModded](https://www.reddit.com/r/SteamDeckModded/) - Steam Deck hardware modifications, custom shells, cooling and battery upgrades, and handheld/cyberdeck conversions.
@@ -348,6 +391,10 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/TrackPoint_Builders](https://www.reddit.com/r/TrackPoint_Builders/) - Custom keyboard and portable computer builds integrating ThinkPad-style TrackPoint pointing modules.
 - [r/umpc](https://www.reddit.com/r/umpc/) - Ultra-Mobile PCs, palmtops, pocket laptops, and DIY micro-laptop builds bridging handhelds and full desktop operating systems.
 - [r/UsbCHardware](https://www.reddit.com/r/UsbCHardware/) - USB-C Power Delivery chargers, PD sink/trigger modules, cables, hubs, and DisplayPort Alt Mode hardware.
+- [r/VintageComputers](https://www.reddit.com/r/VintageComputers/) - Restoring, repairing, and interfacing classic personal computers, portable luggables, and serial terminals.
+- [r/vintagecomputing](https://www.reddit.com/r/vintagecomputing/) - Retro computer architectures, vintage OS and software setups, and working hardware preservation.
+- [r/VintageElectronics](https://www.reddit.com/r/VintageElectronics/) - Teardowns, schematics, and restoration of classic solid-state, CRT, test-gear, and RF electronics.
+- [r/vintagetech](https://www.reddit.com/r/vintagetech/) - Classic portable electronics, cassette and CRT hardware, and retro computing devices.
 - [r/watchmodding](https://www.reddit.com/r/watchmodding/) - Custom wristwatch building, case and dial fabrication, and quartz/digital/mechanical module modifications.
 - [r/wearables](https://www.reddit.com/r/wearables/) - Wearable electronics, wrist- and head-mounted computing, and body-worn displays, sensors, and power systems.
 - [r/writerDeck](https://www.reddit.com/r/writerDeck/) - Single-purpose, distraction-free portable writing computers ("cyberdecks built for writing"), DIY e-paper/RLCD builds, and minimalist writing software.
