@@ -218,7 +218,7 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 
 _Forums, chat servers, blogs, and video channels dedicated to cyberdeck builders._
 
-- [ThinkPads Forum — "How a bout a Pinkpad?" (51nb and Other Modded ThinkPads)](https://forum.thinkpads.com/viewtopic.php?t=133237) - Discussion thread in the ThinkPads.com hardware-modding community covering the [PinkPad](https://crafty.moe/pinkpad.htm) DIY laptop build with replies from creator `az4521`.
+- [ThinkPads Forum](https://forum.thinkpads.com/) - Long-running ThinkPad enthusiast community covering hardware modding, custom motherboard swaps, display and keyboard retrofits, and DIY laptop builds (including the [51nb and Other Modded ThinkPads](https://forum.thinkpads.com/viewforum.php?f=80) subforum).
 
 </details>
 
