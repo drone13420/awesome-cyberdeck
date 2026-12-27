@@ -36,7 +36,7 @@ _Complete DIY cyberdeck projects with build logs, schematics, bills of materials
 <details>
 <summary><h3 id="clamshell-and-rugged-case-decks">Clamshell and Rugged Case Decks</h3></summary>
 
-_Under construction._
+- [PinkPad](https://crafty.moe/pinkpad.htm) - Compact ~11-inch 3D-printed DIY clamshell laptop by `az4521` combining a Dell Vostro 5481/5485 motherboard, a ThinkPad X61 keyboard with TrackPoint ([custom USB controller](https://github.com/az4521/Pinkpad_Keyboard_Controller) / [OSH Park PCB](https://oshpark.com/shared_projects/3l395XbG)), a 10.4-inch LVDS display via a `PTN3460` eDP-to-LVDS bridge, and open `.stl`/`.skp` chassis files ([Hackaday feature](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/), [ThinkPads Forum thread](https://forum.thinkpads.com/viewtopic.php?t=133237)).
 
 </details>
 
@@ -90,6 +90,9 @@ _Under construction._
 
 - [Framework Input Cover Controller](https://github.com/CRImier/framework_input_controller) - RP2040-based controller board for reusing a Framework Laptop palmrest (keyboard, backlight, touchpad, fingerprint sensor, and power button) over USB-C.
 - [KeyboardWhiz](https://github.com/CRImier/KeyboardWhiz) - Open-source hardware helper and Python tooling for reverse-engineering salvaged laptop keyboard FPC pinouts and key matrices.
+- [Pinkpad Keyboard Controller](https://github.com/az4521/Pinkpad_Keyboard_Controller) - Teensy LC-based USB controller schematics, firmware, and BOM created for the [PinkPad](https://crafty.moe/pinkpad.htm) (derived from [HDR's T61 controller](https://github.com/HDR/USB_Laptop_Keyboard_Controller) without a reset-generator IC, with a [ready-to-order OSH Park PCB](https://oshpark.com/shared_projects/3l395XbG)) to adapt ThinkPad X61/T61 40-pin FPC keyboards and TrackPoints.
+- [Pinkpad ThinkPad T61/X61 Keyboard Controller PCB (OSH Park)](https://oshpark.com/shared_projects/3l395XbG) - Shared 2-layer OSH Park board (`teensy t61` by `az4521`, 17.9 × 35.7 mm) for ordering unpopulated PCBs of the [Pinkpad Keyboard Controller](https://github.com/az4521/Pinkpad_Keyboard_Controller).
+- [USB Laptop Keyboard Controller (ThinkPad T61)](https://github.com/HDR/USB_Laptop_Keyboard_Controller) - Compact Teensy LC adapter board and BOM by HDR (miniaturized from `thedalles77`'s design with a `TLV810` reset generator and `BSS138` level shifters) for converting 40-pin FPC ThinkPad T61/X61 keyboards and TrackPoints to USB.
 
 </details>
 
@@ -141,6 +144,7 @@ _Reference articles covering display and input protocols, laptop part reuse, pow
 - [Human-Interfacing Devices: HID Over I2C](https://hackaday.com/2024/04/17/human-interfacing-devices-hid-over-i2c/) - Arya Voronova's guide to laptop touchpad communication protocols (I2C-HID vs. PS/2, raw I2C, and USB HID) and reusing salvaged trackpads with microcontrollers or Linux SBCs.
 - [I2C For Hackers: The Basics](https://hackaday.com/2024/08/07/i2c-for-hackers-the-basics/) - Practical primer on wiring, addressing, pull-ups, and integrating I2C peripherals such as touchpads, displays, and GPIO expanders.
 - [I2C For Hackers: Digging Deeper](https://hackaday.com/2024/09/05/i2c-for-hackers-digging-deeper/) - Follow-up guide covering register transfers, clock stretching, 7-bit vs. 8-bit datasheet addressing, and logic analyzer debugging.
+- [Pinkpad, A DIY Laptop You Must Print In Pink](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/) - Arya Voronova's Hackaday write-up on the [PinkPad](https://crafty.moe/pinkpad.htm) custom laptop build, including follow-up notes from creator `az4521` on battery pack reshaping, heatsink modification, and display backlight wiring.
 
 </details>
 
@@ -214,7 +218,7 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 
 _Forums, chat servers, blogs, and video channels dedicated to cyberdeck builders._
 
-_Under construction._
+- [ThinkPads Forum — "How a bout a Pinkpad?" (51nb and Other Modded ThinkPads)](https://forum.thinkpads.com/viewtopic.php?t=133237) - Discussion thread in the ThinkPads.com hardware-modding community covering the [PinkPad](https://crafty.moe/pinkpad.htm) DIY laptop build with replies from creator `az4521`.
 
 </details>
 
