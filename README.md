@@ -10,6 +10,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Clamshell and Rugged Case Decks](#clamshell-and-rugged-case-decks)
   - [Handheld and Pocket Decks](#handheld-and-pocket-decks)
   - [Wearable and Modular Decks](#wearable-and-modular-decks)
+- [Modular and Open-Hardware Laptops](#modular-and-open-hardware-laptops)
 - [Hardware](#hardware)
   - [Single-Board Computers](#single-board-computers)
   - [Displays](#displays)
@@ -42,6 +43,13 @@ _Under construction._
 ### Wearable and Modular Decks
 
 _Under construction._
+
+## Modular and Open-Hardware Laptops
+
+_Repairable, modular, and open-source laptops whose documented mainboards, swappable modules, and CAD files bridge commercial laptops and DIY cyberdecks._
+
+- [Framework Laptops](https://frame.work/) - Modular, repairable laptops (Framework Laptop 12, 13, and 16) featuring USB-C Expansion Cards, QMK-powered hot-swappable input modules, and standalone-capable x86 mainboards with [official CAD and pinout documentation](https://github.com/FrameworkComputer) popular in custom cyberdeck builds.
+- [MNT Research Laptops](https://mntre.com/reform.html) - Fully open-source hardware Linux laptops (MNT Reform, 7-inch MNT Pocket Reform, and MNT Reform Next) built with swappable processor modules, mechanical keyboards, trackballs/trackpads, and publicly released KiCad schematics, firmware, and enclosure CAD files.
 
 ## Hardware
 
