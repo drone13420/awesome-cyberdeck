@@ -25,7 +25,6 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [USB-C and Power Delivery Protocols](#usb-c-and-power-delivery-protocols)
   - [Hardware, Connectors, and Firmware Terms](#hardware-connectors-and-firmware-terms)
 - [Communities](#communities)
-- [Contributing](#contributing)
 - [License](#license)
 
 ## Featured Builds
@@ -34,15 +33,15 @@ _Complete DIY cyberdeck projects with build logs, schematics, bills of materials
 
 ### Clamshell and Rugged Case Decks
 
-- [Example Rugged Cyberdeck](https://example.com) - Weatherproof hard-case build featuring an integrated mechanical keyboard, ultra-wide display, and internal battery bank.
+_Under construction._
 
 ### Handheld and Pocket Decks
 
-- [Example Pocket Cyberdeck](https://example.com) - Compact thumb-keyboard terminal built around a low-power single-board computer for portable Linux access.
+_Under construction._
 
 ### Wearable and Modular Decks
 
-- [Example Modular Cyberdeck](https://example.com) - Rail-mounted or wearable system designed for hot-swappable sensors, radios, and head-mounted displays.
+_Under construction._
 
 ## Hardware
 
@@ -50,11 +49,11 @@ _Core components commonly used when designing and assembling a cyberdeck._
 
 ### Single-Board Computers
 
-- [Example SBC / Carrier Board](https://example.com) - Compact compute platform with GPIO, PCIe/NVMe, and low-power consumption suited for portable builds.
+_Under construction._
 
 ### Displays
 
-- [Example Compact Display](https://example.com) - Ultra-wide bar touchscreen or small IPS/e-paper panel with HDMI or DSI connectivity.
+_Under construction._
 
 ### Keyboards and Input
 
@@ -63,23 +62,23 @@ _Core components commonly used when designing and assembling a cyberdeck._
 
 ### Power and Batteries
 
-- [Example UPS / BMS Module](https://example.com) - USB-C PD charging board, battery management system, or uninterruptible power supply HAT.
+_Under construction._
 
 ### Radio and Connectivity
 
-- [Example SDR / Mesh Module](https://example.com) - Software-defined radio (SDR), LoRa/Meshtastic transceiver, GPS module, or cellular modem expansion.
+_Under construction._
 
 ## Enclosures and Fabrication
 
 _Off-the-shelf cases, 3D-printable frames, mounting hardware, and CAD templates._
 
-- [Example Rugged Case / Frame](https://example.com) - Watertight hard shell or open-source 3D-printable chassis template with panel-mount brackets.
+_Under construction._
 
 ## Software and Operating Systems
 
 _Lightweight Linux distributions, terminal user interfaces (TUIs), dashboards, and window managers tailored for small screens._
 
-- [Example OS / TUI Environment](https://example.com) - Lightweight Linux setup or keyboard-driven terminal dashboard optimized for compact displays.
+_Under construction._
 
 ## Guides and Tutorials
 
@@ -149,23 +148,10 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 
 _Forums, chat servers, blogs, and video channels dedicated to cyberdeck builders._
 
-- [Example Community](https://example.com) - Active forum or chat community for sharing build logs, schematics, and troubleshooting tips.
-
-## Contributing
-
-Contributions are welcome! To add, update, or remove an entry:
-
-1. Search existing entries and open pull requests to avoid duplicates.
-2. Follow the standard entry format:
-   ```markdown
-   - [Resource Name](https://link-to-resource) - Concise, objective description ending with a period.
-   ```
-3. Keep descriptions brief, factual, and written in sentence case.
-4. Verify that all links are live, directly relevant to cyberdecks, and free of tracking parameters.
-5. Open a pull request with a clear summary of what you added and why it belongs.
+_Under construction._
 
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
