@@ -242,6 +242,7 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/amateurradio](https://www.reddit.com/r/amateurradio/) - Amateur radio transceivers, portable HF/VHF/UHF field kits, APRS and packet/digital modes, and antenna builds.
 - [r/androidafterlife](https://www.reddit.com/r/androidafterlife/) - Repurposing old Android phones and tablets into dedicated Linux terminals, hardware dashboards, and micro-servers.
 - [r/AskElectronics](https://www.reddit.com/r/AskElectronics/) - Component-level circuit design, schematic review, connector and IC identification, and board-level repair.
+- [r/audiorepair](https://www.reddit.com/r/audiorepair/) - Component-level diagnostics, recapping, and board repair for amplifiers, DACs, and portable audio hardware.
 - [r/batteries](https://www.reddit.com/r/batteries/) - LiPo, LiFePO4, and Li-ion battery chemistry, charging circuits, fuel gauges, BMS selection, and portable power safety.
 - [r/beneater](https://www.reddit.com/r/beneater/) - Community builds around Ben Eater's breadboard 8-bit and `6502` computers, discrete `VGA` cards, and bus logic.
 - [r/breadboard](https://www.reddit.com/r/breadboard/) - Solderless breadboard circuit prototyping, discrete logic layouts, and benchtop hardware bring-up.
@@ -265,6 +266,7 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/DigitalAudioPlayer](https://www.reddit.com/r/DigitalAudioPlayer/) - Dedicated offline portable digital audio players (DAPs), custom firmware, and pocket media hardware.
 - [r/digitalelectronics](https://www.reddit.com/r/digitalelectronics/) - Digital logic gates, flip-flops, counters, bus address decoding, state machines, and discrete IC design.
 - [r/DIY_tech](https://www.reddit.com/r/DIY_tech/) - DIY electronics projects, microcontroller gadgets, and custom desktop and portable tech builds.
+- [r/diyaudio](https://www.reddit.com/r/diyaudio/) - DIY audio amplifiers, DACs, DSP crossovers, circuit schematics, and compact speaker builds.
 - [r/DIYAudioCables](https://www.reddit.com/r/DIYAudioCables/) - Custom-soldered and sleeved TRS/TRRS, XLR, IEM, and shielded audio and interconnect cables.
 - [r/diybattery](https://www.reddit.com/r/diybattery/) - Custom Li-ion and `LiFePO4` battery pack assembly, BMS wiring, cell spot welding, and portable DC power.
 - [r/diycnc](https://www.reddit.com/r/diycnc/) - Scratch-built and open-source CNC routers and mills, motion controllers, and aluminum/PCB milling.
@@ -274,6 +276,7 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/diypedals](https://www.reddit.com/r/diypedals/) - DIY audio effects pedals, analog/DSP signal circuits, die-cast enclosure drilling, and front-panel graphics.
 - [r/diySolar](https://www.reddit.com/r/diySolar/) - Off-grid solar panels, MPPT charge controllers, and field-rechargeable portable battery systems.
 - [r/diysound](https://www.reddit.com/r/diysound/) - Compact speaker drivers, miniature acoustic enclosures, crossover circuits, and Class-D amplifier builds.
+- [r/DIYSpeakers](https://www.reddit.com/r/DIYSpeakers/) - Custom speaker driver selection, compact acoustic enclosure design, and DIY loudspeaker fabrication.
 - [r/EEPowerElectronics](https://www.reddit.com/r/EEPowerElectronics/) - DC-DC buck/boost converters, power path topologies, magnetics, layout thermal design, and voltage regulation.
 - [r/eink](https://www.reddit.com/r/eink/) - E-paper displays, DIY e-ink monitors and tablets, driver boards, and ultra-low-power portable screens.
 - [r/electronic_circuits](https://www.reddit.com/r/electronic_circuits/) - Analog and digital circuit schematics, signal conditioning, voltage regulation, and component selection.
@@ -342,6 +345,7 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/mpcnc](https://www.reddit.com/r/mpcnc/) - Mostly Printed CNC (`MPCNC`) open-source 3D-printed routers for cutting enclosure panels, aluminum, and wood.
 - [r/nicechips](https://www.reddit.com/r/nicechips/) - Curated discoveries of useful integrated circuits, including USB-PD controllers, power muxes, protocol bridges, and sensors.
 - [r/NxSwitchModding](https://www.reddit.com/r/NxSwitchModding/) - Nintendo Switch hardware modifications, custom firmware, and Linux/Ubuntu/Android handheld setups.
+- [r/OffGrid](https://www.reddit.com/r/OffGrid/) - Off-grid DC power, solar and battery systems, and standalone field-deployed infrastructure.
 - [r/OldHandhelds](https://www.reddit.com/r/OldHandhelds/) - Classic palmtops, PDAs, pocket computers, and retro handheld Linux/DOS rigs.
 - [r/OldTech](https://www.reddit.com/r/OldTech/) - Repurposing, repairing, and showcasing older consumer computers, handhelds, and legacy gadgets.
 - [r/olkb](https://www.reddit.com/r/olkb/) - Ortholinear and compact grid-layout mechanical keyboards popular in tight cyberdeck enclosures.
