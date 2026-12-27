@@ -19,6 +19,17 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Radio and Connectivity](#radio-and-connectivity)
 - [Enclosures and Fabrication](#enclosures-and-fabrication)
 - [Software and Operating Systems](#software-and-operating-systems)
+- [Design and Manufacturing Projects](#design-and-manufacturing-projects)
+  - [2D Drawing, Graphics, and Panel Design](#2d-drawing-graphics-and-panel-design)
+  - [3D CAD, Parametric Modeling, and 3D Scanning](#3d-cad-parametric-modeling-and-3d-scanning)
+  - [Electronics Design, Schematics, and PCB EDA](#electronics-design-schematics-and-pcb-eda)
+  - [Additive Manufacturing](#additive-manufacturing)
+  - [Subtractive Manufacturing](#subtractive-manufacturing)
+- [Firmware, Field Hardware, and On-Deck Software Projects](#firmware-field-hardware-and-on-deck-software-projects)
+  - [Input, Pointing, and Controller Projects](#input-pointing-and-controller-projects)
+  - [RF, Mesh, and Field Hardware Projects](#rf-mesh-and-field-hardware-projects)
+  - [Portable Kits, Boot Firmware, and Lightweight OSes](#portable-kits-boot-firmware-and-lightweight-oses)
+  - [Minimalist Desktops, TUIs, and Offline Field Apps](#minimalist-desktops-tuis-and-offline-field-apps)
 - [Guides and Tutorials](#guides-and-tutorials)
 - [Glossary and Acronyms](#glossary-and-acronyms)
   - [Input and Peripheral Bus Protocols](#input-and-peripheral-bus-protocols)
@@ -144,6 +155,131 @@ _Under construction._
 _Lightweight Linux distributions, terminal user interfaces (TUIs), dashboards, and window managers tailored for small screens._
 
 _Under construction._
+
+</details>
+
+<details>
+<summary><h2 id="design-and-manufacturing-projects">Design and Manufacturing Projects</h2></summary>
+
+_Hardware and software projects used to draw, model, route PCBs, and fabricate custom cyberdeck parts, organized by purpose._
+
+<details>
+<summary><h3 id="2d-drawing-graphics-and-panel-design">2D Drawing, Graphics, and Panel Design</h3></summary>
+
+- [GIMP](https://www.gimp.org/) - Open-source raster image editor used for preparing custom decals, backlit legends, splash screens, and PCB/panel artwork.
+- [Inkscape](https://inkscape.org/) - Open-source vector graphics editor widely used for laying out laser-cut `SVG` faceplates, front-panel cutouts, keycap legends, and custom `KiCad` silkscreens.
+- [Krita](https://krita.org/) - Open-source digital painting and illustration studio useful for concept sketches, enclosure graphics, texture maps, and UI assets.
+- [LibreCAD](https://librecad.org/) - Lightweight open-source 2D `DXF` CAD application for drafting flat laser-cut, waterjet, or CNC-routed mounting plates and bezels.
+
+</details>
+
+<details>
+<summary><h3 id="3d-cad-parametric-modeling-and-3d-scanning">3D CAD, Parametric Modeling, and 3D Scanning</h3></summary>
+
+- [Blender](https://www.blender.org/) - Open-source 3D mesh modeling, sculpting, and rendering suite used for ergonomic shell surfacing, photogrammetry mesh cleanup, and build visualizations.
+- [build123d](https://github.com/gumyr/build123d) - Modern Python `OpenCascade` code-CAD library for scripting parametric `STEP`/`STL` enclosures, mounting brackets, and custom keycaps.
+- [CadQuery](https://github.com/CadQuery/cadquery) - Parametric Python CAD scripting framework built on `OpenCascade` for generating reproducible, version-controlled `STEP` mechanical parts.
+- [FreeCAD](https://www.freecad.org/) - Full-featured open-source parametric 3D CAD modeler with sketcher constraints, multi-part assembly workbenches, `KiCadStepUp` PCB integration, and built-in CAM toolpathing.
+- [Meshroom](https://alicevision.org/#meshroom) - Open-source `AliceVision` 3D photogrammetry reconstruction pipeline for turning multi-angle photos of donor boards and shells into 3D reference meshes.
+- [OpenSCAD](https://openscad.org/) - Script-only constructive solid geometry (`CSG`) 3D CAD compiler popular for customizable 3D-printed project boxes, bezel generators, and `Gridfinity` modules.
+- [OpenScan](https://github.com/OpenScan-org) - Open-source modular desktop 3D photogrammetry scanner hardware and firmware ecosystem for digitizing small electronic components, keycaps, and housings ([documentation](https://openscan-org.github.io/OpenScan-Doc/)).
+
+</details>
+
+<details>
+<summary><h3 id="electronics-design-schematics-and-pcb-eda">Electronics Design, Schematics, and PCB EDA</h3></summary>
+
+- [FlatCAM](https://flatcam.org/) - Open-source 2D PCB CAM processor that converts `Gerber` traces and `Excellon` drill files into `G-code` for isolation milling prototype boards on desktop CNC routers.
+- [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom) - Open-source EDA plugin (`KiCad`, EasyEDA, Eagle) that generates standalone interactive HTML bill-of-materials and component-placement views for hand-soldering PCBs.
+- [KiCad](https://www.kicad.org/) - Cross-platform open-source electronics design automation (`EDA`) suite for schematic capture, multi-layer PCB layout, SPICE simulation, and 3D `STEP` board export.
+- [LibrePCB](https://librepcb.org/) - Open-source schematic and PCB design tool featuring an intuitive library management model and human-readable version-control-friendly project files.
+- [sigrok / PulseView](https://sigrok.org/) - Open-source signal analysis suite and GUI supporting inexpensive logic analyzers, oscilloscopes, and multimeters for decoding `I2C`, `SPI`, `UART`, `USB`, and `PS/2` buses.
+
+</details>
+
+<details>
+<summary><h3 id="additive-manufacturing">Additive Manufacturing</h3></summary>
+
+- [Gridfinity](https://gridfinity.xyz/) - Zack Freedman's open-source modular 42 mm 3D-printed storage grid specification widely adapted for ruggedized Pelican-case inserts, field toolkits, and modular deck bays.
+- [HueForge](https://shop.thehueforge.com/) - Filament-painting 3D-printing tool that predicts layer light transmission (`TD`) to produce multi-color textured faceplates, badges, and backlit panels using simple layer swaps.
+- [Klipper](https://www.klipper3d.org/) - High-speed 3D-printer firmware offloading kinematics, input-shaping resonance compensation, and pressure advance to a Linux SBC paired with one or more MCUs.
+- [Marlin](https://marlinfw.org/) - Widely deployed open-source 3D-printer and light-CNC motion firmware supporting dozens of 8-bit and 32-bit controller boards.
+- [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) - Open-source G-code slicer (`PrusaSlicer`/`Bambu Studio` lineage) featuring built-in calibration suites, tree/organic supports, and multi-plate enclosure project management.
+- [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) - Open-source `FDM` and `SLA`/`MSLA` 3D-printing slicer offering paint-on supports, modifier meshes, variable layer heights, and `STEP` file import.
+- [Voron Design](https://vorondesign.com/) - Community of open-source, high-speed enclosed `CoreXY` 3D printers (`Voron 0`, `Trident`, `2.4`) engineered to print warp-prone structural engineering polymers (`ABS`, `ASA`, `PC`, nylon) for durable chassis.
+
+</details>
+
+<details>
+<summary><h3 id="subtractive-manufacturing">Subtractive Manufacturing</h3></summary>
+
+- [FluidNC](https://github.com/bdring/FluidNC) - Open-source `ESP32` CNC, laser, and plasma motion-control firmware featuring plain-text `YAML` pin configuration and a built-in Wi-Fi web UI ([wiki](http://wiki.fluidnc.com/)).
+- [grblHAL](https://github.com/grblHAL) - Modular 32-bit hardware-abstracted port of `Grbl` supporting `RP2040`, `STM32`, `ESP32`, and `Teensy` controllers for precision desktop CNC mills, routers, and lasers.
+- [LaserGRBL](https://lasergrbl.com/) - Lightweight tool for streaming raster engraving and vector-cutting `G-code` jobs to `Grbl`-based diode and CO2 laser cutters.
+- [LowRider CNC](https://docs.v1e.com/lowrider/) - Open-hardware large-format CNC sheet router by V1 Engineering built from 3D-printed structural joints and conduit/steel rails for cutting full wood, acrylic, and composite panels.
+- [Maslow CNC](https://github.com/MaslowCNC) - Open-source belt/cable-driven large-format CNC router powered by `FluidNC` for cutting full-sheet workshop cabinetry and large structural panels in minimal floor space ([docs](https://documentation.maslowcnc.com/)).
+- [MPCNC (Mostly Printed CNC)](https://docs.v1e.com/mpcnc/intro/) - V1 Engineering's open-hardware desktop CNC platform using 3D-printed parts, steel tubing, and off-the-shelf steppers for milling custom cyberdeck faceplates, acrylic bezels, wood, and aluminum.
+- [PrintNC](https://wiki.printnc.info/) - Open-source high-rigidity DIY CNC mill combining rectangular steel-tube framing, linear rails, ballscrews, and 3D-printed assembly jigs capable of machining aluminum cyberdeck enclosures ([GitHub](https://github.com/threedesigns/printNC)).
+
+</details>
+
+</details>
+
+<details>
+<summary><h2 id="firmware-field-hardware-and-on-deck-software-projects">Firmware, Field Hardware, and On-Deck Software Projects</h2></summary>
+
+_Open-source hardware kits, peripheral and boot firmwares, lightweight operating systems, and offline-capable software stacks run on cyberdecks, organized by purpose._
+
+<details>
+<summary><h3 id="input-pointing-and-controller-projects">Input, Pointing, and Controller Projects</h3></summary>
+
+- [GP2040-CE](https://gp2040-ce.info/) - Low-latency open-source gamepad and arcade-stick firmware for `RP2040` microcontrollers featuring a built-in USB web configurator, analog/encoder inputs, and OLED status display support ([GitHub](https://github.com/OpenStickCommunity/GP2040-CE)).
+- [KMK Firmware](https://github.com/KMKfw/kmk_firmware) - `CircuitPython`-based mechanical keyboard and input firmware enabling live `code.py` keymap edits over USB mass storage alongside split-matrix, encoder, and pointing-device modules.
+- [Ploopy](https://ploopy.co/) - Open-source, 3D-printable `QMK`-powered trackballs, trackpads, knobs, and mice with publicly released `STEP` CAD files, `KiCad` schematics, and firmware ([GitHub](https://github.com/ploopyco)).
+- [QMK Firmware](https://qmk.fm/) - Industry-standard open-source C keyboard and HID firmware for `AVR`, `ARM`, and `RP2040` controllers with native support for integrated trackballs, `I2C`/`SPI` touchpads, `PS/2` TrackPoints, and small OLED/TFT screens.
+- [ZMK Firmware](https://zmk.dev/) - Power-optimized wireless-first open-source keyboard and pointing firmware built on `Zephyr RTOS` for Bluetooth LE and USB split/portable input builds.
+
+</details>
+
+<details>
+<summary><h3 id="rf-mesh-and-field-hardware-projects">RF, Mesh, and Field Hardware Projects</h3></summary>
+
+- [HackRF One](https://greatscottgadgets.com/hackrf/one/) - Great Scott Gadgets' open-source 1 MHz to 6 GHz half-duplex software-defined radio (`SDR`) transceiver peripheral ([GitHub](https://github.com/greatscottgadgets/hackrf)).
+- [Meshtastic](https://meshtastic.org/) - Open-source off-grid, long-range `LoRa` mesh text and telemetry platform (`ESP32`, `nRF52`, `RP2040`, and Linux native `meshtasticd`) commonly integrated into field-comms cyberdecks.
+- [PortaPack Mayhem](https://github.com/portapack-mayhem/mayhem-firmware) - Community open-source firmware turning a `HackRF One` + `PortaPack` touchscreen shield into a standalone handheld RF spectrum analyzer, decoder, and signal transceiver.
+- [Proxmark3 (Iceman / RRG)](https://github.com/RfidResearchGroup/proxmark3) - Open-source firmware and client suite for the `Proxmark3` dual-band (`125 kHz` LF / `13.56 MHz` HF) RFID and NFC research tool.
+- [Pwnagotchi](https://pwnagotchi.org/) - Open-source `Bettercap`-driven portable Wi-Fi auditing project pairing a Raspberry Pi Zero with a compact `SPI` e-ink status display ([active community fork](https://github.com/jayofelony/pwnagotchi)).
+- [SDR++](https://www.sdrpp.org/) - Lightweight, bloat-free cross-platform C++ SDR receiver GUI supporting `RTL-SDR`, `HackRF`, `Airspy`, and `LimeSDR` dongles on Linux, ARM SBCs, and Android ([GitHub](https://github.com/AlexandreRouma/SDRPlusPlus)).
+
+</details>
+
+<details>
+<summary><h3 id="portable-kits-boot-firmware-and-lightweight-oses">Portable Kits, Boot Firmware, and Lightweight OSes</h3></summary>
+
+- [Armbian](https://www.armbian.com/) - Debian- and Ubuntu-based Linux build framework and images tuned for dozens of `ARM` and `RISC-V` single-board computers (Orange Pi, Radxa, Banana Pi, Pine64).
+- [ClockworkPi](https://www.clockworkpi.com/) - Modular open-source pocket Linux hardware kits (`uConsole`, `DevTerm`, `PicoCalc`, `GameShell`) with published schematics, `CM4`/`CM5`/RISC-V compute adapters, and expansion bays ([GitHub](https://github.com/clockworkpi)).
+- [Coreboot](https://www.coreboot.org/) - Fast, minimal open-source x86/ARM/RISC-V system boot firmware replacing proprietary `BIOS`/`UEFI` on supported ThinkPads, Chromebooks, and mainboards.
+- [DietPi](https://dietpi.com/) - Ultra-lightweight Debian-based OS optimized for minimal RAM footprint, low SD-card wear (`RAMlog`), and headless/TUI setup across Raspberry Pi and other SBCs.
+- [Libreboot](https://libreboot.org/) - `Coreboot` distribution providing ready-to-flash boot ROM images focused on maximum binary-blob reduction for classic ThinkPads (`X60`, `X200`, `T400`, `X220`, `T480`) and desktop boards.
+- [postmarketOS](https://postmarketos.org/) - `Alpine Linux`-based mobile and handheld Linux distribution designed to give repurposed smartphones and tablets (`PinePhone`, OnePlus 6, SDM845 devices) a ten-year mainline Linux lifecycle.
+- [Rockbox](https://www.rockbox.org/) - Open-source replacement firmware for standalone digital audio players (classic iPods, Sansa, HiFiMAN) adding FLAC/Opus playback, custom themes, and plugin utilities.
+- [Sensor Watch](https://github.com/joeycastillo/Sensor-Watch) - Open-hardware `ARM Cortex-M0+` drop-in replacement PCB and firmware framework for the Casio `F-91W` wristwatch with `I2C` sensor expansion headers.
+
+</details>
+
+<details>
+<summary><h3 id="minimalist-desktops-tuis-and-offline-field-apps">Minimalist Desktops, TUIs, and Offline Field Apps</h3></summary>
+
+- [F-Droid](https://f-droid.org/) - Installable catalog of audited free and open-source (`FOSS`) Android packages built from source, supporting local peer-to-peer offline repo sharing on Google-free field devices.
+- [Kiwix](https://kiwix.org/) - Offline reader and local HTTP server for highly compressed `.zim` archives of Wikipedia, Stack Exchange, `iFixit` repair guides, medical references, and documentation.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Dependency-light C/C++ inference engine for running quantized local `GGUF` language and vision models on CPUs, iGPUs, and resource-constrained SBCs.
+- [OsmAnd](https://osmand.net/) - Open-source offline vector mapping, contour/topographic viewing, and `GPX` turn-by-turn navigation application powered by OpenStreetMap data.
+- [suckless (dwm / st / dmenu)](https://suckless.org/) - Minimalist C X11 tiling window manager (`dwm`), terminal emulator (`st`), and launcher (`dmenu`) configured at compile time for tiny memory footprints and keyboard-only small-screen operation.
+- [Syncthing](https://syncthing.net/) - Decentralized, end-to-end encrypted peer-to-peer continuous file synchronization daemon that works over local LANs or mesh links without cloud servers.
+- [Termux](https://termux.dev/) - Android terminal emulator and self-contained Linux package environment (`pkg`/`apt`, SSH, Python, C/Rust toolchains) for turning salvaged phones and tablets into pocket terminals.
+- [tmux](https://github.com/tmux/tmux) - Terminal multiplexer enabling tiled split panes, persistent background sessions, and mouse-free multi-window workflows on small cyberdeck screens and serial consoles.
+
+</details>
 
 </details>
 
