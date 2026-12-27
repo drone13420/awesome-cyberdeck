@@ -28,6 +28,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
 - [Communities](#communities)
   - [Forums](#forums)
   - [Reddit](#reddit)
+  - [YouTube and Video Channels](#youtube-and-video-channels)
 - [License](#license)
 
 <details>
@@ -146,6 +147,7 @@ _Reference articles covering display and input protocols, laptop part reuse, pow
 - [Human-Interfacing Devices: HID Over I2C](https://hackaday.com/2024/04/17/human-interfacing-devices-hid-over-i2c/) - Arya Voronova's guide to laptop touchpad communication protocols (I2C-HID vs. PS/2, raw I2C, and USB HID) and reusing salvaged trackpads with microcontrollers or Linux SBCs.
 - [I2C For Hackers: The Basics](https://hackaday.com/2024/08/07/i2c-for-hackers-the-basics/) - Practical primer on wiring, addressing, pull-ups, and integrating I2C peripherals such as touchpads, displays, and GPIO expanders.
 - [I2C For Hackers: Digging Deeper](https://hackaday.com/2024/09/05/i2c-for-hackers-digging-deeper/) - Follow-up guide covering register transfers, clock stretching, 7-bit vs. 8-bit datasheet addressing, and logic analyzer debugging.
+- [N-O-D-E](https://n-o-d-e.net/) - Open-hardware project archive, zine, and build guides covering Raspberry Pi handheld Linux terminals (`Zero Terminal`), pocket servers, hardware pinout references, and cyberpunk Casio F-91W watch mods ([YouTube channel](https://www.youtube.com/@NODEtv)).
 - [Pinkpad, A DIY Laptop You Must Print In Pink](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/) - Arya Voronova's Hackaday write-up on the [PinkPad](https://crafty.moe/pinkpad.htm) custom laptop build, including follow-up notes from creator `az4521` on battery pack reshaping, heatsink modification, and display backlight wiring.
 
 </details>
@@ -231,26 +233,45 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 <summary><h3 id="reddit">Reddit</h3></summary>
 
 - [r/18650masterrace](https://www.reddit.com/r/18650masterrace/) - Custom lithium-ion (`18650`/`21700`) battery pack building, cell testing, spot welding, and BMS wiring.
+- [r/amateurradio](https://www.reddit.com/r/amateurradio/) - Amateur radio transceivers, portable HF/VHF/UHF field kits, APRS and packet/digital modes, and antenna builds.
+- [r/AskElectronics](https://www.reddit.com/r/AskElectronics/) - Component-level circuit design, schematic review, connector and IC identification, and board-level repair.
+- [r/batteries](https://www.reddit.com/r/batteries/) - LiPo, LiFePO4, and Li-ion battery chemistry, charging circuits, fuel gauges, BMS selection, and portable power safety.
+- [r/casiomods](https://www.reddit.com/r/casiomods/) - Custom Casio watch builds, display color filters and polarizer inversions, hydromods, and case/module modifications.
+- [r/casioroyale](https://www.reddit.com/r/casioroyale/) - Modding the Casio AE-1200 "Casio Royale" world-timer watch with custom machined cases, faceplates, LED swaps, and LCD filters.
 - [r/ClockworkPi](https://www.reddit.com/r/ClockworkPi/) - Community for ClockworkPi modular handheld Linux kits (`uConsole`, `DevTerm`, `GameShell`), CM4/CM5 upgrades, and SDR/LoRa/GPS expansion mods.
 - [r/cyberDeck](https://www.reddit.com/r/cyberDeck/) - Flagship Reddit community dedicated to DIY cyberdeck builds, ruggedized and handheld Linux terminals, HMD setups, and custom enclosures.
 - [r/CyberdeckBuild](https://www.reddit.com/r/CyberdeckBuild/) - Builder-focused cyberdeck community for designing custom cases, inputs, displays, and wiring, sharing work-in-progress prototypes, and getting first-build advice.
 - [r/diyelectronics](https://www.reddit.com/r/diyelectronics/) - Practical DIY circuit design, voltage regulation, level shifting, and peripheral and sensor wiring.
 - [r/eink](https://www.reddit.com/r/eink/) - E-paper displays, DIY e-ink monitors and tablets, driver boards, and ultra-low-power portable screens.
+- [r/embedded](https://www.reddit.com/r/embedded/) - Embedded systems engineering, board bring-up, real-time firmware, and hardware bus debugging (`I2C`, `SPI`, `UART`, `JTAG`).
+- [r/embeddedlinux](https://www.reddit.com/r/embeddedlinux/) - Custom Yocto and Buildroot Linux images, U-Boot bootloaders, DeviceTree configuration, and kernel driver bring-up.
 - [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/) - Custom compact, split, and ergonomic mechanical keyboards (`QMK`/`ZMK`/`KMK`), PCB design, and integrated trackballs, TrackPoints, and trackpads.
 - [r/ErgoMobileComputers](https://www.reddit.com/r/ErgoMobileComputers/) - Ergonomic portable and travel computing setups combining compact split keyboards, tenting mounts, and mobile displays.
+- [r/esp32](https://www.reddit.com/r/esp32/) - ESP32-series wireless microcontroller builds, ultra-low-power pocket terminals, and Wi-Fi/BLE/LoRa peripherals.
+- [r/f91w](https://www.reddit.com/r/f91w/) - Casio F-91W modifications, open-source replacement PCBs (such as `Sensor Watch`), backlight upgrades, and custom cases.
+- [r/flipperhacks](https://www.reddit.com/r/flipperhacks/) - Portable sub-GHz, RFID/NFC, IR, and GPIO multi-tool hardware, custom expansion boards, and firmware development.
 - [r/framework](https://www.reddit.com/r/framework/) - Community for Framework Laptops, standalone Mainboard cyberdeck and handheld conversions, 3D-printed enclosures, and custom Expansion Cards.
 - [r/functionalprint](https://www.reddit.com/r/functionalprint/) - Mechanical 3D-printed enclosures, hinges, panel-mount brackets, and structural hardware parts.
 - [r/GPDPocket](https://www.reddit.com/r/GPDPocket/) - Pocket-sized x86/Linux micro-laptops (`GPD Pocket`, `MicroPC`) and hardware/OS modifications.
+- [r/gshockmodification](https://www.reddit.com/r/gshockmodification/) - Custom G-Shock and Casioak bezel/case conversions, module swaps, and negative/filter LCD modifications.
+- [r/hackrf](https://www.reddit.com/r/hackrf/) - HackRF One and PortaPack software-defined radio transceivers, firmware (`Mayhem`), and portable RF field rigs.
 - [r/HandwiredKeyboards](https://www.reddit.com/r/HandwiredKeyboards/) - Diode-matrix handwiring guides, microcontroller pinouts, and custom PCB-free keyboard builds.
+- [r/hardwarehacking](https://www.reddit.com/r/hardwarehacking/) - Probing `UART`/`JTAG`/`SPI`/`SWD` debug interfaces, extracting flash firmware, sniffing buses, and repurposing commercial electronics.
 - [r/homebrewcomputer](https://www.reddit.com/r/homebrewcomputer/) - Scratch-built computers, custom CPU/SBC architectures, buses, and DIY hardware terminals.
+- [r/KiCad](https://www.reddit.com/r/KiCad/) - Open-source schematic capture, multi-layer PCB layout, custom footprints, and 3D STEP export for enclosure CAD fitment.
 - [r/meshtastic](https://www.reddit.com/r/meshtastic/) - Off-grid LoRa mesh networking nodes, antennas, Linux `meshtasticd`/TUI setups, and field-comms cyberdeck integrations.
 - [r/OldHandhelds](https://www.reddit.com/r/OldHandhelds/) - Classic palmtops, PDAs, pocket computers, and retro handheld Linux/DOS rigs.
 - [r/olkb](https://www.reddit.com/r/olkb/) - Ortholinear and compact grid-layout mechanical keyboards popular in tight cyberdeck enclosures.
 - [r/PeripheralDesign](https://www.reddit.com/r/PeripheralDesign/) - Experimental custom input devices, thumb keyboards, controllers, joysticks, and rotary/encoder interfaces.
 - [r/PrintedCircuitBoard](https://www.reddit.com/r/PrintedCircuitBoard/) - Schematic capture and custom PCB layout design and reviews (KiCad, adapter boards, and carrier PCBs).
+- [r/proxmark3](https://www.reddit.com/r/proxmark3/) - Proxmark3 RFID/NFC hardware research, custom HF/LF antennas, and portable battery-powered field setups.
+- [r/pwnagotchi](https://www.reddit.com/r/pwnagotchi/) - DIY e-ink + Raspberry Pi Zero portable wireless auditing builds, battery backpacks, and custom pocket enclosures.
 - [r/RASPBERRY_PI_PROJECTS](https://www.reddit.com/r/RASPBERRY_PI_PROJECTS/) - Showcase and troubleshooting community for Raspberry Pi SBC and Pico hardware projects, including portable Linux terminals and rugged case decks.
+- [r/raspberrypipico](https://www.reddit.com/r/raspberrypipico/) - RP2040 and RP2350 Raspberry Pi Pico builds, PIO state-machine protocol bridges, and custom USB HID/display controllers.
 - [r/Reflective_LCD](https://www.reddit.com/r/Reflective_LCD/) - Sunlight-readable, ultra-low-power Reflective LCD (RLCD) panels and frontlit portable displays.
 - [r/retrobattlestations](https://www.reddit.com/r/retrobattlestations/) - Vintage portable computers, luggables, serial terminals, and working retro hardware restorations.
+- [r/ReverseEngineering](https://www.reddit.com/r/ReverseEngineering/) - Hardware, firmware, and communication protocol reverse engineering, binary analysis, and undocumented device teardown.
+- [r/rfelectronics](https://www.reddit.com/r/rfelectronics/) - RF circuit design, PCB transmission lines, impedance matching, filters, LNAs, and custom antenna engineering.
 - [r/RTLSDR](https://www.reddit.com/r/RTLSDR/) - Software-defined radio receivers, antenna design, EMI mitigation, and portable RF/spectrum-monitoring cyberdecks.
 - [r/SBCs](https://www.reddit.com/r/SBCs/) - Vendor-neutral discussions covering single-board computers (Raspberry Pi, Radxa, Orange Pi, LattePanda, RISC-V boards) and Linux distro support.
 - [r/thinkpad](https://www.reddit.com/r/thinkpad/) - ThinkPad hardware modding community covering classic T61/X61 keyboard and motherboard retrofits, screen upgrades, and salvaged-part projects.
@@ -258,7 +279,15 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [r/TrackPoint_Builders](https://www.reddit.com/r/TrackPoint_Builders/) - Custom keyboard and portable computer builds integrating ThinkPad-style TrackPoint pointing modules.
 - [r/umpc](https://www.reddit.com/r/umpc/) - Ultra-Mobile PCs, palmtops, pocket laptops, and DIY micro-laptop builds bridging handhelds and full desktop operating systems.
 - [r/UsbCHardware](https://www.reddit.com/r/UsbCHardware/) - USB-C Power Delivery chargers, PD sink/trigger modules, cables, hubs, and DisplayPort Alt Mode hardware.
+- [r/watchmodding](https://www.reddit.com/r/watchmodding/) - Custom wristwatch building, case and dial fabrication, and quartz/digital/mechanical module modifications.
 - [r/writerDeck](https://www.reddit.com/r/writerDeck/) - Single-purpose, distraction-free portable writing computers ("cyberdecks built for writing"), DIY e-paper/RLCD builds, and minimalist writing software.
+
+</details>
+
+<details>
+<summary><h3 id="youtube-and-video-channels">YouTube and Video Channels</h3></summary>
+
+- [N-O-D-E (@NODEtv)](https://www.youtube.com/@NODEtv) - DIY open-hardware and decentralized-tech video channel showcasing Raspberry Pi handheld Linux terminals (`Zero Terminal`), pocket servers, cyberpunk Casio F-91W "Data Runner" watch mods, and PCB/3D-print fabrication ([companion project archive](https://n-o-d-e.net/)).
 
 </details>
 
