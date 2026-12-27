@@ -26,6 +26,8 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [USB-C and Power Delivery Protocols](#usb-c-and-power-delivery-protocols)
   - [Hardware, Connectors, and Firmware Terms](#hardware-connectors-and-firmware-terms)
 - [Communities](#communities)
+  - [Forums](#forums)
+  - [Reddit](#reddit)
 - [License](#license)
 
 <details>
@@ -216,9 +218,31 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 <details>
 <summary><h2 id="communities">Communities</h2></summary>
 
-_Forums, chat servers, blogs, and video channels dedicated to cyberdeck builders._
+_Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberdeck builders._
+
+<details>
+<summary><h3 id="forums">Forums</h3></summary>
 
 - [ThinkPads Forum](https://forum.thinkpads.com/) - Long-running ThinkPad enthusiast community covering hardware modding, custom motherboard swaps, display and keyboard retrofits, and DIY laptop builds (including the [51nb and Other Modded ThinkPads](https://forum.thinkpads.com/viewforum.php?f=80) subforum).
+
+</details>
+
+<details>
+<summary><h3 id="reddit">Reddit</h3></summary>
+
+- [r/ClockworkPi](https://www.reddit.com/r/ClockworkPi/) - Community for ClockworkPi modular handheld Linux kits (`uConsole`, `DevTerm`, `GameShell`), CM4/CM5 upgrades, and SDR/LoRa/GPS expansion mods.
+- [r/cyberDeck](https://www.reddit.com/r/cyberDeck/) - Flagship Reddit community dedicated to DIY cyberdeck builds, ruggedized and handheld Linux terminals, HMD setups, and custom enclosures.
+- [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/) - Custom compact, split, and ergonomic mechanical keyboards (`QMK`/`ZMK`/`KMK`), PCB design, and integrated trackballs, TrackPoints, and trackpads.
+- [r/framework](https://www.reddit.com/r/framework/) - Community for Framework Laptops, standalone Mainboard cyberdeck and handheld conversions, 3D-printed enclosures, and custom Expansion Cards.
+- [r/meshtastic](https://www.reddit.com/r/meshtastic/) - Off-grid LoRa mesh networking nodes, antennas, Linux `meshtasticd`/TUI setups, and field-comms cyberdeck integrations.
+- [r/RASPBERRY_PI_PROJECTS](https://www.reddit.com/r/RASPBERRY_PI_PROJECTS/) - Showcase and troubleshooting community for Raspberry Pi SBC and Pico hardware projects, including portable Linux terminals and rugged case decks.
+- [r/RTLSDR](https://www.reddit.com/r/RTLSDR/) - Software-defined radio receivers, antenna design, EMI mitigation, and portable RF/spectrum-monitoring cyberdecks.
+- [r/SBCs](https://www.reddit.com/r/SBCs/) - Vendor-neutral discussions covering single-board computers (Raspberry Pi, Radxa, Orange Pi, LattePanda, RISC-V boards) and Linux distro support.
+- [r/thinkpad](https://www.reddit.com/r/thinkpad/) - ThinkPad hardware modding community covering classic T61/X61 keyboard and motherboard retrofits, screen upgrades, and salvaged-part projects.
+- [r/umpc](https://www.reddit.com/r/umpc/) - Ultra-Mobile PCs, palmtops, pocket laptops, and DIY micro-laptop builds bridging handhelds and full desktop operating systems.
+- [r/writerDeck](https://www.reddit.com/r/writerDeck/) - Single-purpose, distraction-free portable writing computers ("cyberdecks built for writing"), DIY e-paper/RLCD builds, and minimalist writing software.
+
+</details>
 
 </details>
 
