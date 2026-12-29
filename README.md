@@ -65,7 +65,9 @@ _Complete DIY cyberdeck projects with build logs, schematics, bills of materials
 <summary><h3 id="clamshell-and-rugged-case-decks">Clamshell and Rugged Case Decks</h3></summary>
 
 - [Chonky Palmtop](https://github.com/a8ksh4/chonky-palmtop) - Compact 3D-printed clamshell palmtop combining a Raspberry Pi 4, a 7-inch touchscreen, a high-capacity battery pack, and a vertically folding split `crkbd` (`Corne`) Miryoku-layout mechanical keyboard, with `STL` enclosure files.
+- [CM Deck](https://github.com/sb-ocr/cmdeck) - Clamshell cyberdeck powered by a Raspberry Pi Compute Module 5 (`CM5`) featuring a custom carrier PCB, a low-profile mechanical keyboard, BOMs, firmware, PCB files, and a 3D-printable enclosure.
 - [CyZooNiC Cyberdeck](https://github.com/CyZooNiC/cyberdeck) - Rugged `Pelican 1450` hard-case cyberdeck built around a Raspberry Pi 3B with a custom SDR controller PCB, `ESP32` auxiliary controller, `INA226` voltage/current monitor, guarded toggle switches, 3S2P battery/BMS, BOM, and 3D-printable lid/base plates.
+- [DSpi3](https://github.com/borpendy/Dspi3) - Open-source dual-720p-screen Raspberry Pi `CM5` clamshell handheld (3rd-generation successor to [DSpi](https://github.com/borpendy/DSpi)) with redesigned cooling, custom electronics, firmware, build guide, Blender CAD, and 3D print files.
 - [Ducktop2](https://github.com/EwoudVV/ducktop2) - From-scratch open-source 16-inch clamshell cyberdeck laptop built on a `LattePanda Mu` compute module with full `KiCad` schematics (carrier board, EC MCU, power/battery, audio, and external radio daughterboard interface) and flush-case CAD models.
 - [FrameDeck](https://github.com/brickbots/framedeck) - Open-source x86 cyberdeck by `brickbots` built around a standalone Framework Laptop mainboard in a hinged acrylic and 3D-printed enclosure, including `Fusion 360` (`F3Z`) CAD, printable parts, `KiCad` files, and PCB `Gerbers`.
 - [Framework Cyberdeck](https://github.com/BenMakesEverything/cyberdeck) - Custom rugged portable PC by `BenMakesEverything` combining a Framework Laptop mainboard, Expansion Cards, battery, and speakers with laser-cut or machined plates, a segmented 3D-printed frame (`STEP`/`STL`/`F3Z`), and Arduino trackball firmware.
@@ -75,22 +77,29 @@ _Complete DIY cyberdeck projects with build logs, schematics, bills of materials
 - [PiMech Deck](https://github.com/brickbots/pimech_deck) - Lightweight Raspberry Pi Zero cyberdeck with an adjustable hinged 7-inch LCD, a 36-key low-profile `QMK` mechanical keyboard, an integrated 3-port USB hub, a 4500 mAh battery, and segmented 3D-printed + metal-plate `F3D` CAD files.
 - [PinkPad](https://crafty.moe/pinkpad.htm) - Compact ~11-inch 3D-printed DIY clamshell laptop by `az4521` combining a Dell Vostro 5481/5485 motherboard, a ThinkPad X61 keyboard with TrackPoint ([custom USB controller](https://github.com/az4521/Pinkpad_Keyboard_Controller) / [OSH Park PCB](https://oshpark.com/shared_projects/3l395XbG)), a 10.4-inch LVDS display via a `PTN3460` eDP-to-LVDS bridge, and open `.stl`/`.skp` chassis files ([Hackaday feature](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/), [ThinkPads Forum thread](https://forum.thinkpads.com/viewtopic.php?t=133237)).
 - [RPI DEV](https://github.com/sector07-dev/RPI_DEV) - Dual-screen cyberstation/cyberdeck by `sector07-dev` pairing a Raspberry Pi 4 or 5 with two swiveling 9-inch touchscreens, exposed 40-pin `GPIO`/`I2C` breakout ports, programmable buttons/encoder/slider, `KiCad` PCBs, `STEP`/`STL` files, BOM, and assembly instructions.
+- [Sebastian](https://github.com/veebch/sebastian) - Minimalist open-source Raspberry Pi `CM5` touchscreen cyberdeck/desktop combining a `CM5`, a Waveshare PoE carrier board, a 10-inch Raspberry Pi Touch 2 display, an NVMe drive, and `FreeCAD`/`STL` enclosure and stand files.
 
 </details>
 
 <details>
 <summary><h3 id="handheld-and-pocket-decks">Handheld and Pocket Decks</h3></summary>
 
+- [Aegis (7" CM4 Handheld)](https://github.com/juckettd/RaspberryPiCM4Handheld7Inch) - Open-source 7-inch Raspberry Pi Compute Module 4 (`CM4`) handheld with v1/v2 CAD and hardware files plus assembly documentation.
 - [Beepy (Beepberry)](https://github.com/sqfmi/beepy-hardware) - Open-hardware pocket Linux handheld pairing a Raspberry Pi Zero W/2 W with a sunlight-readable monochrome `Sharp Memory LCD` and a BlackBerry-style physical keyboard/touchpad, including `KiCad` schematics, 3D enclosure files, and [companion software repository](https://github.com/beeper/beepy).
 - [Bumble Berry Pi](https://github.com/samcervantes/bumble-berry-pi) - Low-cost, quick-assembly pocket cyberdeck built around a standard Raspberry Pi (such as a `3B+`), a 4.3-inch touchscreen, a mini QWERTY keypad, a 37 Wh battery, and a 2-piece 3D-printed `STL` enclosure.
+- [CutiePi Tablet](https://github.com/cutiepi-io/cutiepi-board) - Open-source Raspberry Pi `CM4` Linux tablet featuring custom carrier board schematics, PCB layout, and BOM alongside a [3D enclosure repository](https://github.com/cutiepi-io/cutiepi-enclosure), MCU firmware, and custom mobile shell.
 - [HackberryPi CM5](https://github.com/ZitaoTech/HackberryPiCM5) - Ultra-portable handheld Linux computer powered by a Raspberry Pi `CM5` compute module with a 4-inch `720×720` TFT touchscreen, NVMe slot, salvaged BlackBerry keyboard, mechanical drawings, 3D models, and hardware setup guides.
 - [Hackberry-Pi Zero](https://github.com/ZitaoTech/Hackberry-Pi_Zero) - Pocket Raspberry Pi Zero 2 W Linux terminal combining a 4-inch `720×720` TFT display, salvaged BlackBerry keyboard, and `I2C` expansion port, with schematics, mechanical drawings, and 3D-printable enclosure files.
 - [Modem Thing](https://github.com/bkovac/modem-thing) - Pocket Linux texting cyberdeck converting an inexpensive `MSM8916` 4G LTE hotspot into a standalone handheld with a `Clicks` physical keyboard and `Sharp Memory LCD`, including `STEP` enclosure files, helper PCB files, and kernel driver patches ([build write-up](https://bkovac.github.io/modem-thing/)).
 - [Mu Cyberdeck](https://github.com/BenMakesEverything/Mu_Cyberdeck) - Tablet-style x86 cyberdeck built around a `LattePanda Mu` compute module, an 11.6-inch touchscreen, dual `M.2` slots, and a custom slide-out 62-key `QMK` mechanical keyboard, with `KiCad` carrier/keyboard PCBs and 3D CAD files.
 - [Open Source Science Tricorder Cyberdeck](https://github.com/tricorderproject/cyberdeck) - Handheld multi-sensor field research cyberdeck combining a `ClockworkPi uConsole` and `ESP32` co-processor with scientific sensors (including a microspectrometer and magnetometer), custom breakout PCBs, `OpenSCAD` housings, and Python/ESP32 software.
 - [Penkēsu Computer](https://github.com/penk/penkesu) - Retro-style folding handheld PC powered by a Raspberry Pi Zero 2 W, a 7.9-inch `1280×400` widescreen display, a 48-key ortholinear mechanical keyboard, and repurposed Game Boy Advance SP hinges, with `STEP`/`STL` CAD and firmware ([project site](https://penkesu.computer)).
+- [PiBerry v12](https://github.com/CarbonComputers/Piberry-12) - Pocket handheld Linux terminal supporting Raspberry Pi Zero 2 W or `CM4` (via mini carrier), HyperPixel 4.0-inch or 3.5-inch displays, BBQ20 keyboard firmware, `KiCad` files, and 3D-printable `STL` shells.
+- [piBrick (Pocket-CM5)](https://github.com/amarullz/piBrick) - Smartphone-sized Raspberry Pi `CM5` handheld Linux PC with a 3.92-inch AMOLED touchscreen, BlackBerry Q20 QWERTY keyboard and trackpad, open hardware files, and [Linux kernel drivers and overlays](https://github.com/amarullz/pibrick-drivers).
 - [QAZ Cyberdeck](https://github.com/g1sbi/qaz-cyberdeck) - Compact all-in-one handheld cyberdeck combining a `Banana Pi M2 Zero` SBC, a 7.9-inch ultrawide display, and a 35% `QAZ` mechanical keyboard running `Vial` firmware, with printable `STL` case files and keymap configuration.
+- [Retro Lite CM4](https://github.com/StonedEdge/Retro-Lite-CM4) - Switch-Lite-inspired Raspberry Pi `CM4` landscape handheld powered by a 4000 mAh LiPo battery, featuring custom HID controller/`ATtiny84` firmware, overlays, BOM, and 3D CAD/`STL` files.
 - [The Naturalist](https://github.com/bitshiftcrazy/naturalist) - Antique field-instrument-styled pocket cyberdeck housed in a compact wooden pencil case using a Raspberry Pi Zero 2 W, a 4-inch six-color `Inky Impression` e-ink display, a custom 42-key `RP2040` pushbutton keyboard PCB (`KiCad`/`Gerbers`), `STL` parts, and offline field-guide software ([build log](https://missmolerat.com/posts/naturalist/)).
+- [TypixDeck](https://github.com/TypixNode/TypixDeck-schematics) - Palm-sized CNC-aluminum Linux handheld accepting Raspberry Pi `CM4` or `CM5` with an `ESP32-S3` co-processor, a 3.2-inch `1024×768` IPS touchscreen, and a 61-key `QMK` keyboard (open netlist and interactive schematic explorer plus firmware in the [TypixNode GitHub org](https://github.com/TypixNode)).
 
 </details>
 
@@ -125,7 +134,11 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="single-board-computers">Single-Board Computers</h3></summary>
 
-_Under construction._
+- [AnyRadio-CM5](https://github.com/taskx6004/AnyRadio-CM5) - Modular open-source `KiCad` Raspberry Pi `CM5` carrier board with an `M.2` Key-B slot and `USB 3` intended for RF and radio cyberdeck builds.
+- [Argo CM5](https://github.com/azlan-works/Argo) - Compact CERN-OHL Raspberry Pi `CM5` carrier board designed for portable builds featuring dual `MIPI DSI`/`CSI`, Micro-HDMI plus `FPC` HDMI breakout, an optional SSD board, `KiCad` files, and a `STEP` heatsink.
+- [CM5 MINIMA (Rev 2 / Rev 3)](https://github.com/piecol/CM5_MINIMA_REV2) - Ultra-compact (`5.4 × 5.7 cm`) CERN-OHL `KiCad` Raspberry Pi `CM5` carrier board with `USB-C PD`, `M.2` 2230 NVMe, HDMI, `DSI`/`CSI`, Gigabit Ethernet, and `I2C`/`SPI` (see also [Rev 3](https://github.com/piecol/CM5_MINIMA_REV3)).
+- [MinCab](https://github.com/merocle/mincab) - Minimal open-source Raspberry Pi `CM4` carrier board sized for compact enclosures and handheld builds.
+- [Modu-PI](https://github.com/borpendy/Modu-PI) - Experimental modular Raspberry Pi `CM5` handheld carrier motherboard integrating an onboard BMS, Coulomb counter, `USB-C PD` trigger, and dual 22-pin `DSI` display ports.
 
 </details>
 
