@@ -194,13 +194,19 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="displays">Displays</h3></summary>
 
-_Under construction._
+- [Adafruit SHARP Memory Display Breakouts](https://www.adafruit.com/product/4694) - Ultra-low-power, daylight-readable monochrome `SPI` reflective LCDs (popular `2.7"` `400×240` and [`1.3"` `168×144`](https://www.adafruit.com/product/3502) sizes) combining e-ink-like battery life with fast refresh rates.
+- [Pimoroni HyperPixel 4.0 / 4.0 Square](https://shop.pimoroni.com/en-us/products/hyperpixel-4) - High-speed 4.0-inch 60 Hz DPI TFT displays for Raspberry Pi with optional capacitive multi-touch in both rectangular and [square](https://shop.pimoroni.com/en-us/products/hyperpixel-4-square) form factors.
+- [Pimoroni Inky Impression](https://shop.pimoroni.com/en-us/products/inky-impression) - Color `E Ink` (`Spectra 6`) HAT displays for Raspberry Pi available in `4.0"` (`600×400`), `7.3"` (`800×480`), and `13.3"` (`1600×1200`) sizes for always-on, sunlight-readable dashboards and field-guide decks.
+- [Raspberry Pi Touch Display 2](https://www.raspberrypi.com/products/touch-display-2/) - Official `MIPI DSI` five-point capacitive multi-touch displays (`5"`, `7"` `720×1280`, and `10"`) with integrated driver PCBs and native Raspberry Pi OS support.
+- [Waveshare 4.3" DSI LCD](https://www.waveshare.com/4.3inch-dsi-lcd.htm) - Compact `800×480` IPS capacitive touchscreen driven directly over `MIPI DSI`, leaving the 40-pin `GPIO` header free for keyboards, radios, and sensors.
+- [Waveshare 7.9" Ultrawide LCD (HDMI / DSI)](https://www.waveshare.com/7.9inch-hdmi-lcd.htm) - Bar-type `400×1280` IPS capacitive touchscreen with toughened glass popular in clamshell and widescreen palmtop builds (also available in a [DSI version](https://www.waveshare.com/7.9inch-dsi-lcd.htm)).
 
 </details>
 
 <details>
 <summary><h3 id="keyboards-and-input">Keyboards and Input</h3></summary>
 
+- [BBQ20KBD (Solder Party)](https://www.solder.party/docs/bbq20kbd/) - Open-hardware BlackBerry Q20 thumb keyboard with integrated optical trackpad in `USB`/`I2C`/`PMOD`/`Qwiic` format ([KiCad/hardware repo](https://github.com/solderparty/bbq20kbd_hw)), widely used in pocket Linux handhelds.
 - [Framework Input Cover Controller](https://github.com/CRImier/framework_input_controller) - RP2040-based controller board for reusing a Framework Laptop palmrest (keyboard, backlight, touchpad, fingerprint sensor, and power button) over USB-C.
 - [KeyboardWhiz](https://github.com/CRImier/KeyboardWhiz) - Open-source hardware helper and Python tooling for reverse-engineering salvaged laptop keyboard FPC pinouts and key matrices.
 - [Pinkpad Keyboard Controller](https://github.com/az4521/Pinkpad_Keyboard_Controller) - Teensy LC-based USB controller schematics, firmware, and BOM created for the [PinkPad](https://crafty.moe/pinkpad.htm) (derived from [HDR's T61 controller](https://github.com/HDR/USB_Laptop_Keyboard_Controller) without a reset-generator IC, with a [ready-to-order OSH Park PCB](https://oshpark.com/shared_projects/3l395XbG)) to adapt ThinkPad X61/T61 40-pin FPC keyboards and TrackPoints.
@@ -212,14 +218,20 @@ _Under construction._
 <details>
 <summary><h3 id="power-and-batteries">Power and Batteries</h3></summary>
 
-_Under construction._
+- [Adafruit PowerBoost 1000C](https://www.adafruit.com/product/2465) - Classic load-sharing `3.7 V` LiPo/Li-ion charger and `5.2 V` (`1 A+`) boost converter widely used in Raspberry Pi Zero and microcontroller handheld builds.
+- [Geekworm X1200 / X1202 UPS HATs](https://geekworm.com/products/x1200) - Bottom-mounting Raspberry Pi 5 `5.1 V / 5 A` UPS shields supporting 2-cell (`X1200`) or 4-cell ([`X1202`](https://geekworm.com/products/x1202)) `18650` packs with power-loss detection and software-controlled shutdown.
+- [PiSugar (2 / 3 / Plus)](https://www.pisugar.com/) - Compact snap-on battery and UPS modules tailored for Raspberry Pi Zero/Zero 2 W and full-size Pi boards with `I2C` power management and printable cases ([GitHub](https://github.com/PiSugar/PiSugar)).
+- [Waveshare UPS HAT (E)](https://www.waveshare.com/ups-hat-e.htm) - High-power pogo-pin Raspberry Pi UPS HAT holding four `21700` cells with `PD 3.0` bidirectional fast charging (up to 40 W), `5 V / 6 A` output, and `I2C` fuel-gauge monitoring (see also [standard `18650` UPS HAT](https://www.waveshare.com/ups-hat.htm)).
 
 </details>
 
 <details>
 <summary><h3 id="radio-and-connectivity">Radio and Connectivity</h3></summary>
 
-_Under construction._
+- [ALFA Network AWUS036ACH](https://www.alfa.com.tw/products/awus036ach) - Dual-band `AC1200` USB 3.0 Wi-Fi adapter with dual detachable `RP-SMA` antennas, a staple for wireless auditing and long-range cyberdeck rigs.
+- [Nooelec NESDR SMArt v5](https://www.nooelec.com/store/nesdr-smart-sdr.html) - Compact `100 kHz–1.75 GHz` `RTL2832U` + `R820T2` SDR receiver in an aluminum housing with `SMA` input, shaped to avoid blocking adjacent USB ports on SBCs.
+- [RAKwireless WisMesh (WisBlock)](https://store.rakwireless.com/products/wismesh-tap) - Modular `nRF52840`/`SX1262` `LoRa` and `Meshtastic` ecosystem spanning pocket touchscreen clients (`WisMesh TAP`) and `CM4`-powered field survey units (`WisMesh Pad`).
+- [RTL-SDR Blog V4 / V4L](https://www.rtl-sdr.com/v4/) - Popular `RTL2832U` + `R828D` software-defined radio dongle featuring a `1 PPM TCXO`, `SMA` connector, and built-in HF upconverter/filtering (`V4` is end-of-line and succeeded by the `V4L` Lite model).
 
 </details>
 
