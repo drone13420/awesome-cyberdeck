@@ -41,6 +41,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
 - [Glossary and Acronyms](#glossary-and-acronyms)
   - [Input and Peripheral Bus Protocols](#input-and-peripheral-bus-protocols)
   - [Display Interfaces and Video Protocols](#display-interfaces-and-video-protocols)
+  - [Camera, Sensor, and Optical Terms](#camera-sensor-and-optical-terms)
   - [USB-C and Power Delivery Protocols](#usb-c-and-power-delivery-protocols)
   - [Hardware, Connectors, and Firmware Terms](#hardware-connectors-and-firmware-terms)
 - [Communities](#communities)
@@ -289,7 +290,13 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="radio-and-connectivity">Radio and Connectivity</h3></summary>
 
+- [Airspy (airspyone_host)](https://github.com/airspy/airspyone_host) - Usermode driver and tools for Airspy 12-bit SDR receivers (`24 MHz`–`1.8 GHz`), offering higher dynamic range than 8-bit dongles for weak-signal monitoring.
 - [ALFA Network AWUS036ACH](https://www.alfa.com.tw/products/awus036ach) - Dual-band `AC1200` USB 3.0 Wi-Fi adapter with dual detachable `RP-SMA` antennas, a staple for wireless auditing and long-range cyberdeck rigs.
+- [HackRF One / HackRF Pro](https://greatscottgadgets.com/hackrf/) - Open-source wideband half-duplex SDR transceiver (`1 MHz–6 GHz`, up to `20 Msps`) from Great Scott Gadgets widely used for RF research, replay, and field analysis ([GitHub](https://github.com/greatscottgadgets/hackrf)).
+- [Heltec WiFi LoRa 32 (V3 / V4)](https://heltec.org/project/wifi-lora-32-v3) - Compact `ESP32-S3` + `SX1262` `LoRa` development board with integrated 0.96-inch OLED and battery charging circuitry, a staple for DIY `Meshtastic` nodes (see also [V4](https://heltec.org/project/wifi-lora-32-v4)).
+- [LILYGO T-Beam](https://lilygo.cc/en-us/products/t-beam) - All-in-one `ESP32` `LoRa` + GPS dev board with `18650` battery holder popular for portable `Meshtastic` mesh nodes and off-grid tracking.
+- [LILYGO T-Deck / T-Deck Plus](https://lilygo.cc/en-us/products/t-deck-plus-1) - Pocket-sized `ESP32-S3` `LoRa` communicator combining a 2.8-inch IPS LCD, thumb keyboard, trackball, and GPS (`Plus` variant) for standalone `Meshtastic` messaging.
+- [LimeSDR Mini v2](https://github.com/myriadrf/LimeSDR-Mini-v2) - Open-hardware full-duplex FPGA-based SDR transceiver (`10 MHz–3.5 GHz`) in a compact USB 3.0 stick form factor.
 - [Nooelec NESDR SMArt v5](https://www.nooelec.com/store/nesdr-smart-sdr.html) - Compact `100 kHz–1.75 GHz` `RTL2832U` + `R820T2` SDR receiver in an aluminum housing with `SMA` input, shaped to avoid blocking adjacent USB ports on SBCs.
 - [RAKwireless WisMesh (WisBlock)](https://store.rakwireless.com/products/wismesh-tap) - Modular `nRF52840`/`SX1262` `LoRa` and `Meshtastic` ecosystem spanning pocket touchscreen clients (`WisMesh TAP`) and `CM4`-powered field survey units (`WisMesh Pad`).
 - [RTL-SDR Blog V4 / V4L](https://www.rtl-sdr.com/v4/) - Popular `RTL2832U` + `R828D` software-defined radio dongle featuring a `1 PPM TCXO`, `SMA` connector, and built-in HF upconverter/filtering (`V4` is end-of-line and succeeded by the `V4L` Lite model).
@@ -315,6 +322,11 @@ _Core components commonly used when designing and assembling a cyberdeck._
 
 - [FourThirdsEye](https://github.com/will127534/FourThirdsEye) - Open-source Raspberry Pi 5 Micro Four Thirds camera module based on the Sony `IMX294` sensor (`MIT`).
 - [OneInchEye](https://github.com/will127534/OneInchEye) - Open-source 1-inch `IMX283` 20 MP CMOS camera board for Raspberry Pi 5 and Compute Module 4 (`4-lane MIPI-CSI`) with integrated `TMP117` temperature sensor and `ICM-42688-P` 6-axis IMU (`MIT`).
+- [Raspberry Pi AI Camera](https://www.raspberrypi.com/products/ai-camera/) - Official 12.3 MP Sony `IMX500` camera module with an onboard neural-network accelerator for low-latency edge vision pipelines.
+- [Raspberry Pi Camera Module 3](https://www.raspberrypi.com/products/camera-module-3/) - Compact 12 MP Sony `IMX708` autofocus camera module with HDR mode, available in standard, wide-angle, and `NoIR` variants.
+- [Raspberry Pi Global Shutter Camera](https://www.raspberrypi.com/products/raspberry-pi-global-shutter-camera/) - 1.6 MP Sony `IMX296` global-shutter `CS`-mount camera module designed to eliminate rolling-shutter distortion in fast motion and machine vision.
+- [Raspberry Pi High Quality Camera](https://www.raspberrypi.com/products/raspberry-pi-high-quality-camera/) - 12.3 MP Sony `IMX477` back-illuminated sensor module with interchangeable `C`/`CS` or `M12` lens mounts, widely used in `CinePI` and DIY cinema rigs.
+- [ShutterEye](https://github.com/will127534/ShutterEye) - Open-source 1-inch `SC910GS` 4K@30fps global-shutter camera board designed for Raspberry Pi (`MIT`).
 - [StarlightEye](https://github.com/will127534/StarlightEye) - Open-source 4K `IMX585` STARVIS 2 low-light camera board for Raspberry Pi 5 and Compute Module 4 with an I2C-controlled IR filter switch, `TMP117` temperature sensor, and frame-synced `ICM-42688-P` IMU (`MIT`).
 
 </details>
@@ -356,10 +368,16 @@ _Off-the-shelf cases, 3D-printable frames, mounting hardware, and CAD templates.
 
 _Linux distributions, security platforms, and retro-gaming images commonly deployed on cyberdecks. See also [Portable Kits, Boot Firmware, and Lightweight OSes](#portable-kits-boot-firmware-and-lightweight-oses) (`Armbian`, `DietPi`, `postmarketOS`) and [Minimalist Desktops, TUIs, and Offline Field Apps](#minimalist-desktops-tuis-and-offline-field-apps)._
 
+- [Alpine Linux](https://www.alpinelinux.org/) - Minimal security-oriented `musl`/`BusyBox` Linux distribution favored for low-RAM SBCs, containers, and ultra-lightweight field decks.
 - [Batocera.linux](https://batocera.org/themes) - Self-contained retro-gaming Linux distribution supporting Raspberry Pi, x86, and ARM handhelds with EmulationStation themes, power-button scripts, and zero-config controller mapping.
+- [DragonOS](https://sourceforge.net/projects/dragonos-focal/) - Out-of-the-box software-defined radio Linux distribution (x86_64 and `Pi64` ARM64 builds) preloaded with decoders and drivers for `HackRF`, `RTL-SDR`, `Airspy`, `LimeSDR`, and `BladeRF`.
 - [Kali Linux](https://www.kali.org/) - Debian-based penetration-testing and wireless-auditing distribution with official ARM images for Raspberry Pi, Pinebook Pro, and compact field decks ([downloads](https://www.kali.org/get-kali/)).
+- [NixOS](https://nixos.org/) - Declarative, reproducible Linux distribution ideal for version-controlling cyberdeck configurations and rebuilding identical systems across SD cards or NVMe drives.
 - [ParrotOS](https://parrotsec.org/) - Security- and privacy-focused Debian distribution offering lightweight `Core` and Raspberry Pi images alongside hundreds of pentesting and development tools ([Raspberry Pi images](https://parrotsec.org/download/?edition=raspberry)).
+- [Qubes OS](https://www.qubes-os.org/) - Security-oriented desktop operating system isolating workloads into separate virtual machines (`Xen` hypervisor) for high-assurance x86 laptops and modular decks.
+- [Raspberry Pi OS](https://www.raspberrypi.com/software/) - Official Debian-based operating system for Raspberry Pi SBCs with full `libcamera`, `GPIO`, and display-driver support.
 - [RetroPie](https://retropie.org.uk/) - Flexible retro-gaming environment layered on top of Raspberry Pi OS, enabling dual-purpose cyberdecks that switch between Linux terminals and EmulationStation/RetroArch.
+- [Tails](https://tails.net/) - Amnesic live operating system booted from USB that routes network traffic through Tor and leaves no trace on the host machine unless persistent storage is enabled.
 
 </details>
 
@@ -575,6 +593,19 @@ _Signaling standards and metadata protocols used to drive character LCDs, compac
 - **HD44780** - Classic parallel character-LCD interface standard (often adapted to I2C via an IO-expander backpack) used for low-power status readouts and secondary system displays.
 - **HDMI** (*High-Definition Multimedia Interface*) - Differential digital audio/video protocol output natively by most SBCs and used as the video input to universal LVDS/eDP LCD controller boards.
 - **LVDS** (*Low-Voltage Differential Signaling*) - Older high-speed differential display protocol used in legacy laptop LCD panels, typically paired with an external HDMI-to-LVDS driver board (such as an MT6820) for cyberdeck reuse.
+
+</details>
+
+<details>
+<summary><h3 id="camera-sensor-and-optical-terms">Camera, Sensor, and Optical Terms</h3></summary>
+
+_Imaging interfaces, shutter modes, raw formats, and lens-mount standards encountered when building SBC camera rigs and cinema cameras._
+
+- **C / CS / M12 / MFT Mounts** - Common interchangeable lens mounts: `C`-mount (`17.526 mm` flange distance) and `CS`-mount (`12.526 mm`) share the same 1-inch thread (a `5 mm` spacer adapts `C` lenses to `CS` bodies); `M12` (`S`-mount) is a miniature `12 mm` threaded lens mount; `MFT` (*Micro Four Thirds*) supports larger mirrorless lenses with a `19.25 mm` flange distance.
+- **CinemaDNG** (*cDNG*) - Open raw video format storing each frame as an uncompressed or losslessly compressed Digital Negative (`DNG`) still image plus metadata, preserving maximum dynamic range and color-grading flexibility on DIY cinema cameras like `CinePI`.
+- **Global vs. Rolling Shutter** - Sensor readout modes: a *rolling shutter* exposes and reads lines sequentially (higher resolution, prone to motion skew/"jello"), while a *global shutter* exposes all pixels simultaneously to freeze fast motion and avoid flash banding.
+- **libcamera** - Open-source Linux camera stack replacing legacy closed-source vendor pipelines, providing unified sensor drivers, ISP tuning, and `rpicam-apps`/`cinepi-raw` capture APIs across Raspberry Pi and ARM SBCs.
+- **MIPI-CSI** (*Camera Serial Interface*, 2-lane vs. 4-lane) - High-speed differential ribbon interface connecting CMOS image sensors directly to an SBC's ISP; older Raspberry Pi boards expose 2-lane `CSI` (15-pin), whereas Raspberry Pi 5 and `CM4`/`CM5` expose 4-lane 22-pin `CSI` required by higher-bandwidth sensors like `IMX283` and `IMX585`.
 
 </details>
 
