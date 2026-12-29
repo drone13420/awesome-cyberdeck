@@ -69,15 +69,17 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
 
 _Complete DIY cyberdeck projects with build logs, schematics, bills of materials, or CAD files._
 
-_Status tags: **Completed build** (physically built and documented), **Working prototype** (functional hardware, active iteration/rough edges), **Active WIP** (ongoing development), **CAD only** (3D files published, not yet printed/tested), **3D files listed; print status unverified**._
+_Status tags: **Completed build** / **Printed & completed build** (physically built and documented), **Working prototype** (functional hardware, active iteration), **Active WIP** (ongoing development), **CAD only** (3D files published, not yet printed/tested), **3D files listed; print status unverified**, **Open platform / SDK** (reusable kit, firmware, or software stack), and **Archived** (read-only repository)._
 
 <details>
 <summary><h3 id="clamshell-and-rugged-case-decks">Clamshell and Rugged Case Decks</h3></summary>
 
+_Hinged laptops, palmtops, and waterproof hard-case cyberdeck builds._
+
 - [Chonky Palmtop](https://github.com/a8ksh4/chonky-palmtop) - **[Completed build]** Compact 3D-printed clamshell palmtop combining a Raspberry Pi 4, a 7-inch touchscreen, a high-capacity battery pack, and a vertically folding split `crkbd` (`Corne`) Miryoku-layout mechanical keyboard, with `STL` enclosure files.
 - [CM Deck](https://github.com/sb-ocr/cmdeck) - **[Completed build]** Clamshell cyberdeck powered by a Raspberry Pi Compute Module 5 (`CM5`) featuring a custom carrier PCB, a low-profile mechanical keyboard, BOMs, firmware, PCB files, and a 3D-printable enclosure.
-- [Cyberdeck 1.1.0](https://www.thingiverse.com/thing:7038518) - **[Printed & completed build]** Custom Raspberry Pi 4 cyberdeck by `rawkout1337` on Thingiverse featuring a 7-inch touchscreen, trackball, 68-key mechanical keyboard, dual USB 3.0 ports, stereo speakers, Wi-Fi antenna, USB-C power, and front microSD slot (photos and build log provided; no full assembly/wiring guide).
 - [Cyberdeck - Triskel_mk1](https://www.thingiverse.com/thing:7010296) - **[Printed & completed build (+1 community make)]** 3D-printed Raspberry Pi 4 cyberdeck by `yvan-stl` on Thingiverse featuring a touchscreen, speaker with integrated sound card, voltmeter, and 4-cell `18650` battery pack with external protection board, printed on an Ender 3 V2 with BOM and build video.
+- [Cyberdeck 1.1.0](https://www.thingiverse.com/thing:7038518) - **[Printed & completed build]** Custom Raspberry Pi 4 cyberdeck by `rawkout1337` on Thingiverse featuring a 7-inch touchscreen, trackball, 68-key mechanical keyboard, dual USB 3.0 ports, stereo speakers, Wi-Fi antenna, USB-C power, and front microSD slot (photos and build log provided; no full assembly/wiring guide).
 - [CyberPi](https://www.printables.com/model/1162290-cyberpi-raspberry-pi-5-powered-cyberdeck) - **[Printed & completed build]** Articulating-arm Raspberry Pi 5 cyberdeck by `TheGrahamReaper` (also on [Thingiverse](https://www.thingiverse.com/thing:6917694)) with an M.2 NVMe HAT, USB 3.0 hub, and `QMK` keyboard with toggleable mouse layer, printed in PETG as a laptop replacement.
 - [CyZooNiC Cyberdeck](https://github.com/CyZooNiC/cyberdeck) - **[Completed build]** Rugged `Pelican 1450` hard-case cyberdeck built around a Raspberry Pi 3B with a custom SDR controller PCB, `ESP32` auxiliary controller, `INA226` voltage/current monitor, guarded toggle switches, 3S2P battery/BMS, BOM, and 3D-printable lid/base plates.
 - [DSpi3](https://github.com/borpendy/Dspi3) - **[Working prototype / Experimental]** Open-source dual-720p-screen Raspberry Pi `CM5` clamshell handheld (3rd-generation successor to [DSpi](https://github.com/borpendy/DSpi)) with redesigned cooling, custom electronics, firmware, build guide, Blender CAD, and 3D print files.
@@ -104,6 +106,8 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 <details>
 <summary><h3 id="handheld-and-pocket-decks">Handheld and Pocket Decks</h3></summary>
 
+_Thumb-keyboard terminals, pocket Linux handhelds, and microcontroller palmtops._
+
 - [Aegis (7" CM4 Handheld)](https://github.com/juckettd/RaspberryPiCM4Handheld7Inch) - **[Completed build / Docs WIP]** Open-source 7-inch Raspberry Pi Compute Module 4 (`CM4`) handheld with v1/v2 CAD and hardware files plus assembly documentation (author notes design finalized, instructions still WIP).
 - [Beepy (Beepberry)](https://github.com/sqfmi/beepy-hardware) - **[Completed & commercially produced]** Open-hardware pocket Linux handheld pairing a Raspberry Pi Zero W/2 W with a sunlight-readable monochrome `Sharp Memory LCD` and a BlackBerry-style physical keyboard/touchpad, including `KiCad` schematics, 3D enclosure files, and [companion software repository](https://github.com/beeper/beepy).
 - [Bumble Berry Pi](https://github.com/samcervantes/bumble-berry-pi) - **[Completed build]** Low-cost, quick-assembly pocket cyberdeck built around a standard Raspberry Pi (such as a `3B+`), a 4.3-inch touchscreen, a mini QWERTY keypad, a 37 Wh battery, and a 2-piece 3D-printed `STL` enclosure.
@@ -112,8 +116,8 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 - [Cyberdore](https://www.printables.com/model/369948-cyberdore-rpi-powered-cyberdeck) - **[Printed & completed build]** Compact 3D-printed cyberdeck shell by `Tommi L.` on Printables supporting a Raspberry Pi (`1`/`2`/`3`/`4`/Zero), 3.5-inch LCD (e.g., `Waveshare`), front-mounted `Rii X1` mini wireless keyboard, `18650` battery shield, and optional 1.5-inch OLED slot.
 - [CyberPlug 3.0](https://www.printables.com/model/1583012-handheld-foldable-cyberdeck-cyberplug-30) - **[Printed & completed build (+1 community make)]** Foldable handheld Raspberry Pi 4 cyberdeck by `PickentCode` (also on [Thingiverse](https://www.thingiverse.com/thing:7287373) and [MakerWorld](https://makerworld.com/en/models/2347393-handheld-foldable-cyberdeck-cyberplug-3-0)) with a 4-inch IPS touchscreen, removable `Rii K06` keyboard and 5000 mAh power bank, magnetic hinged frame, and an internal GPIO-wired breadboard accessible from the back panel.
 - [GameTiger](https://github.com/codetiger/GameTiger) - **[Completed build]** Open-source `RP2040` handheld console built on a custom PCB designed from scratch (`MIT`).
-- [HackberryPi CM5](https://github.com/ZitaoTech/HackberryPiCM5) - **[Completed & commercially produced]** Ultra-portable handheld Linux computer powered by a Raspberry Pi `CM5` compute module with a 4-inch `720×720` TFT touchscreen, NVMe slot, salvaged BlackBerry keyboard, mechanical drawings, 3D models, and hardware setup guides.
 - [Hackberry-Pi Zero](https://github.com/ZitaoTech/Hackberry-Pi_Zero) - **[Completed & commercially produced]** Pocket Raspberry Pi Zero 2 W Linux terminal combining a 4-inch `720×720` TFT display, salvaged BlackBerry keyboard, and `I2C` expansion port, with schematics, mechanical drawings, and 3D-printable enclosure files.
+- [HackberryPi CM5](https://github.com/ZitaoTech/HackberryPiCM5) - **[Completed & commercially produced]** Ultra-portable handheld Linux computer powered by a Raspberry Pi `CM5` compute module with a 4-inch `720×720` TFT touchscreen, NVMe slot, salvaged BlackBerry keyboard, mechanical drawings, 3D models, and hardware setup guides.
 - [Modem Thing](https://github.com/bkovac/modem-thing) - **[Completed build]** Pocket Linux texting cyberdeck converting an inexpensive `MSM8916` 4G LTE hotspot into a standalone handheld with a `Clicks` physical keyboard and `Sharp Memory LCD`, including `STEP` enclosure files, helper PCB files, and kernel driver patches ([build write-up](https://bkovac.github.io/modem-thing/)).
 - [Mu Cyberdeck](https://github.com/BenMakesEverything/Mu_Cyberdeck) - **[Completed build]** Tablet-style x86 cyberdeck built around a `LattePanda Mu` compute module, an 11.6-inch touchscreen, dual `M.2` slots, and a custom slide-out 62-key `QMK` mechanical keyboard, with `KiCad` carrier/keyboard PCBs and 3D CAD files.
 - [N-O-D-E Handheld Linux Terminal (v1 / v2 / v3)](https://n-o-d-e.net/terminal_3.html) - **[Completed builds]** Classic clamshell/handheld Linux terminal series built around Raspberry Pi / Pi 2 / Pi 3 boards and off-the-shelf displays, keyboards, and batteries (also [v1 build guide](https://n-o-d-e.net/terminal.html) and [v2 overview](https://n-o-d-e.net/terminal_2_overview.html)).
@@ -122,16 +126,16 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 - [Open Source Science Tricorder Cyberdeck](https://github.com/tricorderproject/cyberdeck) - **[Working prototype]** Handheld multi-sensor field research cyberdeck combining a `ClockworkPi uConsole` and `ESP32` co-processor with scientific sensors (including a microspectrometer and magnetometer), custom breakout PCBs, `OpenSCAD` housings, and Python/ESP32 software.
 - [Penkēsu Computer](https://github.com/penk/penkesu) - **[Completed build]** Retro-style folding handheld PC powered by a Raspberry Pi Zero 2 W, a 7.9-inch `1280×400` widescreen display, a 48-key ortholinear mechanical keyboard, and repurposed Game Boy Advance SP hinges, with `STEP`/`STL` CAD and firmware ([project site](https://penkesu.computer)).
 - [Pi Zero 2 Palmtop/Cyberdeck (revised)](https://www.printables.com/model/1836349-pi-zero-2-palmtopcyberdeck-revised) - **[3D files listed; print status unverified]** Revised 3D-printable Raspberry Pi Zero 2 palmtop/cyberdeck enclosure on Printables.
-- [PiBerry 1.7–2.0](https://github.com/CarbonComputers/PiBerry-2.0) - **[Completed build / guide]** Compact modular Raspberry Pi Zero cyberdeck with build guide, photos, and supporting files (companion to `PiBerry v12`, `MIT`).
+- [PiBerry 1.7–2.0](https://github.com/CarbonComputers/PiBerry-2.0) - **[Completed build / Build guide]** Compact modular Raspberry Pi Zero cyberdeck with build guide, photos, and supporting files (companion to `PiBerry v12`, `MIT`).
 - [PiBerry v12](https://github.com/CarbonComputers/Piberry-12) - **[Completed build]** Pocket handheld Linux terminal supporting Raspberry Pi Zero 2 W or `CM4` (via mini carrier), HyperPixel 4.0-inch or 3.5-inch displays, BBQ20 keyboard firmware, `KiCad` files, and 3D-printable `STL` shells.
 - [piBrick (Pocket-CM5)](https://github.com/amarullz/piBrick) - **[Completed build]** Smartphone-sized Raspberry Pi `CM5` handheld Linux PC with a 3.92-inch AMOLED touchscreen, BlackBerry Q20 QWERTY keyboard and trackpad, open hardware files, and [Linux kernel drivers and overlays](https://github.com/amarullz/pibrick-drivers).
 - [Pico Pal](https://github.com/peterk268/Pico-Pal) - **[Working hardware / Crowd Supply]** Pocket handheld for games and music built on the `RP2350` microcontroller (`GPL-3.0`).
-- [PicoCalc](https://github.com/clockworkpi/PicoCalc) - **[Released / completed hardware]** Cost-effective portable `MCU` terminal by ClockworkPi with prebuilt binaries, docs, and companion hardware resources.
+- [PicoCalc](https://github.com/clockworkpi/PicoCalc) - **[Completed & commercially produced]** Cost-effective portable `MCU` terminal by ClockworkPi with prebuilt binaries, docs, and companion hardware resources.
 - [PicoPocket-Royale](https://github.com/Megazoids-Hut/PicoPocket-Royale) - **[Completed build]** DIY `RP2040`/`RP2350` handheld based on the open-source `PicoPad` schematic with a 2.8-inch display, `PAM8302A` amp, headphone jack, and volume wheel.
 - [QAZ Cyberdeck](https://github.com/g1sbi/qaz-cyberdeck) - **[Completed build]** Compact all-in-one handheld cyberdeck combining a `Banana Pi M2 Zero` SBC, a 7.9-inch ultrawide display, and a 35% `QAZ` mechanical keyboard running `Vial` firmware, with printable `STL` case files and keymap configuration.
 - [Retro Lite CM4](https://github.com/StonedEdge/Retro-Lite-CM4) - **[Completed build]** Switch-Lite-inspired Raspberry Pi `CM4` landscape handheld powered by a 4000 mAh LiPo battery, featuring custom HID controller/`ATtiny84` firmware, overlays, BOM, and 3D CAD/`STL` files.
 - [RP Zero CyberDeck](https://www.printables.com/model/1976333-rp-zero-cyberdeck) - **[3D files listed; print status unverified]** 3D-printable Raspberry Pi Zero cyberdeck model on Printables.
-- [SHARPIKEEBO V2025](https://github.com/ccadic/sharpikeebo) - **[Completed build / public release]** Miniature Raspberry Pi Zero 2 W shield pairing a `Sharp Memory Display` with a compact USB keyboard.
+- [SHARPIKEEBO V2025](https://github.com/ccadic/sharpikeebo) - **[Completed build / Public release]** Miniature Raspberry Pi Zero 2 W shield pairing a `Sharp Memory Display` with a compact USB keyboard.
 - [Tactigachi](https://github.com/jasoncast880/tactigachi) - **[Active WIP]** `RP2040`-based pocket PDA firmware and custom PCB project.
 - [The 2026 Cyberdeck](https://www.printables.com/model/1836118-the-2026-cyberdeck) - **[Printed & completed build]** Minimalist screenless/keyboardless Raspberry Pi Zero 2 W pocket compute module by `Denys` (also on [Thingiverse](https://www.thingiverse.com/thing:7388670)) controlled from a smartphone over BLE via the `Murmur` open-source terminal/AI app.
 - [The Naturalist](https://github.com/bitshiftcrazy/naturalist) - **[Completed build]** Antique field-instrument-styled pocket cyberdeck housed in a compact wooden pencil case using a Raspberry Pi Zero 2 W, a 4-inch six-color `Inky Impression` e-ink display, a custom 42-key `RP2040` pushbutton keyboard PCB (`KiCad`/`Gerbers`), `STL` parts, and offline field-guide software ([build log](https://missmolerat.com/posts/naturalist/)).
@@ -143,6 +147,8 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 <details>
 <summary><h3 id="wearable-and-modular-decks">Wearable and Modular Decks</h3></summary>
 
+_Head-mounted HUDs, wrist/forearm rigs, smartwatches, and rail-based modular decks._
+
 - [Andrey Utkin's Wearable Computer](https://github.com/andrey-utkin/wearable-computer) - **[Completed build]** Daily-driven Linux wearable rig documented with photos and video, pairing a Raspberry Pi 4 (in a FLIRC metal case) inside a Montane running vest, a 16,750 mAh UPS-style USB power bank, a `Twiddler 3` chorded keyboard, and a wrist-mounted smartphone display over USB networking (build documentation only; off-the-shelf components, no custom CAD/PCB).
 - [Argus](https://github.com/glfharris/argus) - **[Working prototype]** Physically built and photographed head-mounted clinical barcode-verification HUD combining `Brilliant Labs Frame` monocular smart glasses, a Raspberry Pi Zero 2 W, a camera module, iterated 3D-printed `FreeCAD` mounting brackets, and Python/OpenCV HUD software.
 - [Ban-Rays](https://github.com/NullPxl/banrays) - **[Working prototype / WIP]** Counter-surveillance glasses designed to detect nearby camera-equipped smart glasses; the v1 physical BLE-fingerprinting prototype is built and photographed, while the IR optical reflection-sweep detector remains experimental WIP.
@@ -153,10 +159,10 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 - [Iron Man Gauntlet — Mark 1](https://github.com/TobyM-engineering/Iron-Man-Gauntlet-Mark-1) - **[Completed build]** Fully 3D-printed, wired, and demonstrated `ESP32` forearm gauntlet and flex-sensor glove featuring dual `BNO085` IMUs, round touchscreen, thermal camera, LiDAR, servo armor plates, and single-wire ExpressLRS gesture-controlled drone flight.
 - [Kinetikeys Chorder](https://github.com/liorgonnen/kinetikeys-chorder) - **[Working prototype / Inactive]** Physically built, 3D-printed wearable wireless mechanical chording keyboard designed for typing while walking; left-hand printable `STL` files and firmware are published (documentation unfinished; inactive since 2020).
 - [ModuDeck](https://github.com/meepodeep/ModuDeck) - **[Completed build]** Physically 3D-printed and demonstrated screw-fastened, multi-SBC modular cyberdeck exoskeleton with swappable compute cartridges (Raspberry Pi 5, Raspberry Pi Zero 2 W, and `LattePanda Mu`), swappable high/low-capacity battery modules, magnetic USB/`XT60` interconnects, `STL`/`STEP` files, and BOM.
-- [OpenGlass](https://github.com/BasedHardware/OpenGlass) - **[Completed DIY build / Superseded]** Clip-on `ESP32-S3` AI smart-glasses add-on with firmware and a 3D-printable glasses mount `STL`; this repository is unmaintained and superseded by [BasedHardware/omi](https://github.com/BasedHardware/omi).
-- [Open-Smartwatch (Light / GPS)](https://github.com/Open-Smartwatch/open-smartwatch-light) - **[Completed build (Light) / Unreleased hardware (GPS)]** Open-source `ESP32` smartwatch ecosystem with `KiCad` PCBs, 3D-printable `STL` shells ([3d-files](https://github.com/Open-Smartwatch/3d-files)), and [open-smartwatch-os](https://github.com/Open-Smartwatch/open-smartwatch-os); the [GPS board](https://github.com/Open-Smartwatch/open-smartwatch-gps) remains unreleased because the chosen GPS module failed to work reliably while worn.
-- [OpenSource-Ai-Glasses](https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses) - **[Active WIP / Early development]** Embedded Linux (`RV1106B`) standalone AI smart-glasses platform with C/C++ SDK, RTSP streaming, BLE, audio/camera support, hardware files, and mobile companion client (~45% documentation completeness).
 - [Open Source Smart Glasses (OSSG)](https://github.com/Mentra-Community/OpenSourceSmartGlasses) - **[Prototyped / Hardware discontinued]** 3D-printed and tested open-source display smart glasses with mechanical CAD, electronics, and firmware files; hardware development halted in 2024 as the team pivoted to `AugmentOS`/`MentraOS` software.
+- [Open-Smartwatch (Light / GPS)](https://github.com/Open-Smartwatch/open-smartwatch-light) - **[Completed build (Light) / Unreleased hardware (GPS)]** Open-source `ESP32` smartwatch ecosystem with `KiCad` PCBs, 3D-printable `STL` shells ([3d-files](https://github.com/Open-Smartwatch/3d-files)), and [open-smartwatch-os](https://github.com/Open-Smartwatch/open-smartwatch-os); the [GPS board](https://github.com/Open-Smartwatch/open-smartwatch-gps) remains unreleased because the chosen GPS module failed to work reliably while worn.
+- [OpenGlass](https://github.com/BasedHardware/OpenGlass) - **[Completed DIY build / Superseded]** Clip-on `ESP32-S3` AI smart-glasses add-on with firmware and a 3D-printable glasses mount `STL`; this repository is unmaintained and superseded by [BasedHardware/omi](https://github.com/BasedHardware/omi).
+- [OpenSource-Ai-Glasses](https://github.com/Iam5tillLearning/OpenSource-Ai-Glasses) - **[Active WIP / Early development]** Embedded Linux (`RV1106B`) standalone AI smart-glasses platform with C/C++ SDK, RTSP streaming, BLE, audio/camera support, hardware files, and mobile companion client (~45% documentation completeness).
 - [Portable Hand-Tracking Cyberdeck](https://github.com/awesomebrownies/cyberdeck) - **[Completed prototype]** Physically 3D-printed, wired, and demoed wearable-strap/sling-mountable Raspberry Pi 5 cyberdeck featuring foldable dual side controllers with distance-sensor hand-tracking input, Picatinny accessory rails, custom PCBs, `CAD` files, firmware, and BOM (the planned PLA spring shock-cage proved too flexible and was bypassed in final assembly).
 - [Project North Star](https://github.com/leapmotion/ProjectNorthStar) - **[Completed & community-built]** Widely replicated open-source dual-`1600×1440` 120 Hz AR head-mounted display with 3D-printable mechanical CAD, electronics schematics, and [community documentation](https://github.com/projectnorthstar/Documentation) spanning active revisions like `Deck X` and `Northstar Next`.
 - [QuietFrame](https://github.com/DresdenGman/QuietFrame) - **[Earlier prototype built; v0.4 CAD unfabricated]** Sub-$35 open-source low-vision navigation AI glasses with an explicit status matrix: runnable software and 20 earlier physical prototype units donated to communities, while the v0.4 glasses enclosure is currently CAD/Blender renders awaiting physical fabrication and fit validation.
@@ -176,14 +182,16 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 <details>
 <summary><h3 id="sbc-camera-rigs-and-cinema-cameras">SBC Camera Rigs and Cinema Cameras</h3></summary>
 
+_Open-source SBC digital cameras, CinemaDNG cinema rigs, enclosures, and companion SDKs._
+
 - [Apertar D1](https://github.com/Apertar-Studio/Apertar-D1) - **[Active / Open hardware]** Open-source cinema camera built around a Raspberry Pi 5 and Sony `IMX585` (`MIT`).
 - [AXIOM Beta Hardware](https://github.com/apertus-open-source-cinema/beta-hardware) - **[Open hardware]** Modular open-source 4K digital cinema camera hardware repository from the apertus° project.
 - [CineMate](https://github.com/Tiramisioux/cinemate) - **[Active]** Open-source manual controls and GUI boilerplate for `cinepi-raw` on Raspberry Pi 4 and 5, supporting `IMX477`, `IMX296`, `IMX283`, and `IMX585` sensors.
 - [CinePI](https://github.com/schoolpost/CinePI) - **[Archived / Completed build]** Original Raspberry Pi 4B + HQ Camera (`IMX477`) 12-bit CinemaDNG open-source cinema camera template with CAD files, 4-inch touchscreen UI, and USB 3.0 SSD recording (`CC-BY-SA-4.0`).
-- [cinepi-cad-models](https://github.com/cinepi/cinepi-cad-models) - **[Reference files]** Repository of CAD and 3D-printable enclosure files for CinePI camera rigs.
 - [CinePi Frame8 Build Guide](https://github.com/gittrahan/CinePi-Frame8-Build-Guide) - **[Build guide]** Assembly guide for the 3D-printed CinePi Frame8 box-camera rig.
-- [cinepi-gui](https://github.com/cinepi/cinepi-gui) - **[Software framework]** Graphic user interface framework for CinePI cameras (`MIT`).
 - [CinePi Kurokesu](https://github.com/Kurokesu/cinepi-kurokesu) - **[Active]** Open-source cinema camera platform for Raspberry Pi 5 featuring 12-bit CinemaDNG recording and a Qt Quick touchscreen UI built on `libcamera` (`GPL-3.0`).
+- [cinepi-cad-models](https://github.com/cinepi/cinepi-cad-models) - **[Reference files]** Repository of CAD and 3D-printable enclosure files for CinePI camera rigs.
+- [cinepi-gui](https://github.com/cinepi/cinepi-gui) - **[Software framework]** Graphic user interface framework for CinePI cameras (`MIT`).
 - [cinepi-sdk](https://github.com/cinepi/cinepi-sdk) - **[SDK / OS image]** Collection of software components and pre-built Debian Bookworm images for developing Raspberry Pi open-source cinema cameras.
 - [Saturnix Camera](https://github.com/Yutani140x/saturnix-camera) - **[Active / Completed build]** Open-source digital camera with custom hardware, physical controls, 2-inch LCD live view, and on-device film-like rendering (`MIT`).
 - [Tiny Film Camera](https://github.com/SuveenE/tiny-film-camera) - **[Active / Completed build]** Compact Raspberry Pi Zero 2 W and Camera Module 3 digital camera with physical controls, film-inspired looks, and a phone-friendly gallery (`MIT`).
@@ -192,6 +200,8 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 
 <details>
 <summary><h3 id="diy-audio-synth-and-field-recording-decks">DIY Audio, Synth, and Field-Recording Decks</h3></summary>
+
+_Portable SBC synthesizers, grooveboxes, multi-effects pedalboards, and modular audio tools._
 
 - [Bela](https://github.com/BelaPlatform/Bela) - **[Active / Open platform]** Ultra-low-latency embedded audio and sensor computing platform (core code and browser IDE) widely used for custom instruments, DSP rigs, and field audio hardware.
 - [MODEP](https://blokas.io/modep/) - **[Completed platform; image repo archived]** Virtual `LV2` audio-plugin pedalboard (`MOD-UI` / `MOD-HOST` emulator) for Raspberry Pi and Pisound/compatible sound cards (see also [archived image builder](https://github.com/BlokasLabs/modep), `BSD-3-Clause`).
@@ -207,6 +217,8 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 
 <details>
 <summary><h3 id="thermal-imaging-and-field-sensor-rigs">Thermal Imaging and Field-Sensor Rigs</h3></summary>
+
+_Handheld thermal cameras, LWIR fusion modules, and sensor imaging kits._
 
 - [DIY-Thermocam](https://github.com/maxritter/diy-thermocam) - **[Active / Completed build]** Open-source radiometric thermal camera built around a `FLIR Lepton 3.5` / `3.1R` and `Teensy 4.1`, featuring no-solder carrier boards, 3D-printable/laser-cut enclosures, firmware, and desktop studio software.
 - [FLIR Lepton Library (danjulio)](https://github.com/danjulio/lepton) - **[Completed build library]** Open-source hardware designs, code, and libraries for building handheld `FLIR Lepton 3.5` thermal imaging cameras.
@@ -238,6 +250,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="single-board-computers">Single-Board Computers</h3></summary>
 
+_Popular ARM, x86, and MCU compute boards alongside open-source CM4/CM5 carrier PCBs._
+
 - [AnyRadio-CM5](https://github.com/taskx6004/AnyRadio-CM5) - Modular open-source `KiCad` Raspberry Pi `CM5` carrier board with an `M.2` Key-B slot and `USB 3` intended for RF and radio cyberdeck builds.
 - [Argo CM5](https://github.com/azlan-works/Argo) - Compact CERN-OHL Raspberry Pi `CM5` carrier board designed for portable builds featuring dual `MIPI DSI`/`CSI`, Micro-HDMI plus `FPC` HDMI breakout, an optional SSD board, `KiCad` files, and a `STEP` heatsink.
 - [CM5 MINIMA (Rev 2 / Rev 3)](https://github.com/piecol/CM5_MINIMA_REV2) - Ultra-compact (`5.4 × 5.7 cm`) CERN-OHL `KiCad` Raspberry Pi `CM5` carrier board with `USB-C PD`, `M.2` 2230 NVMe, HDMI, `DSI`/`CSI`, Gigabit Ethernet, and `I2C`/`SPI` (see also [Rev 3](https://github.com/piecol/CM5_MINIMA_REV3)).
@@ -256,6 +270,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="displays">Displays</h3></summary>
 
+_Compact TFT, AMOLED, Memory LCD, and e-paper screens commonly integrated into cyberdecks._
+
 - [Adafruit SHARP Memory Display Breakouts](https://www.adafruit.com/product/4694) - Ultra-low-power, daylight-readable monochrome `SPI` reflective LCDs (popular `2.7"` `400×240` and [`1.3"` `168×144`](https://www.adafruit.com/product/3502) sizes) combining e-ink-like battery life with fast refresh rates.
 - [Pimoroni HyperPixel 4.0 / 4.0 Square](https://shop.pimoroni.com/en-us/products/hyperpixel-4) - High-speed 4.0-inch 60 Hz DPI TFT displays for Raspberry Pi with optional capacitive multi-touch in both rectangular and [square](https://shop.pimoroni.com/en-us/products/hyperpixel-4-square) form factors.
 - [Pimoroni Inky Impression](https://shop.pimoroni.com/en-us/products/inky-impression) - Color `E Ink` (`Spectra 6`) HAT displays for Raspberry Pi available in `4.0"` (`600×400`), `7.3"` (`800×480`), and `13.3"` (`1600×1200`) sizes for always-on, sunlight-readable dashboards and field-guide decks.
@@ -268,6 +284,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="keyboards-and-input">Keyboards and Input</h3></summary>
 
+_Mini thumb keyboards, salvaged laptop keyboard controllers, and input-adapter PCBs._
+
 - [BBQ20KBD (Solder Party)](https://www.solder.party/docs/bbq20kbd/) - Open-hardware BlackBerry Q20 thumb keyboard with integrated optical trackpad in `USB`/`I2C`/`PMOD`/`Qwiic` format ([KiCad/hardware repo](https://github.com/solderparty/bbq20kbd_hw)), widely used in pocket Linux handhelds.
 - [Framework Input Cover Controller](https://github.com/CRImier/framework_input_controller) - RP2040-based controller board for reusing a Framework Laptop palmrest (keyboard, backlight, touchpad, fingerprint sensor, and power button) over USB-C.
 - [KeyboardWhiz](https://github.com/CRImier/KeyboardWhiz) - Open-source hardware helper and Python tooling for reverse-engineering salvaged laptop keyboard FPC pinouts and key matrices.
@@ -279,6 +297,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 
 <details>
 <summary><h3 id="power-and-batteries">Power and Batteries</h3></summary>
+
+_UPS HATs, USB-C PD trigger breakouts, LiPo/18650 chargers, and V-Mount camera batteries._
 
 - [Adafruit HUSB238 USB-C PD Trigger Breakout](https://learn.adafruit.com/adafruit-husb238-usb-type-c-power-delivery-breakout?view=all) - Configurable `USB-C Power Delivery` sink breakout (`5`–`20 V`, up to `5 A` / `100 W`) controlled via solder jumpers, DIP switch, or `I2C` for powering high-draw cyberdecks and displays.
 - [Adafruit PowerBoost 1000C](https://www.adafruit.com/product/2465) - Classic load-sharing `3.7 V` LiPo/Li-ion charger and `5.2 V` (`1 A+`) boost converter widely used in Raspberry Pi Zero and microcontroller handheld builds.
@@ -293,6 +313,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 
 <details>
 <summary><h3 id="radio-and-connectivity">Radio and Connectivity</h3></summary>
+
+_Software-defined radio receivers/transceivers, Wi-Fi adapters, and LoRa/Meshtastic hardware._
 
 - [Airspy (airspyone_host)](https://github.com/airspy/airspyone_host) - Usermode driver and tools for Airspy 12-bit SDR receivers (`24 MHz`–`1.8 GHz`), offering higher dynamic range than 8-bit dongles for weak-signal monitoring.
 - [ALFA Network AWUS036ACH](https://www.alfa.com.tw/products/awus036ach) - Dual-band `AC1200` USB 3.0 Wi-Fi adapter with dual detachable `RP-SMA` antennas, a staple for wireless auditing and long-range cyberdeck rigs.
@@ -310,6 +332,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="panel-mount-connectors-and-bulkheads">Panel-Mount Connectors and Bulkheads</h3></summary>
 
+_Rugged circular, RF, Ethernet, and high-current DC bulkhead connector families for enclosures._
+
 - [Anderson Powerpole (PP15 / PP30 / PP45)](https://www.andersonpower.com/product-application/wire-to-board/page/25/?query_view=grid) - Modular, genderless, dovetail-stackable DC power connectors favored for amateur radio, off-grid solar/battery packs, and flush panel-mount power distribution blocks.
 - [DEUTSCH DT Series (TE Connectivity)](https://www.te.com/en/products/connectors/automotive-connectors/intersection/deutsch-dt-series-connectors.html) - Environmentally sealed (`IP68`) automotive/industrial thermoplastic connectors (`2`–`12` pin, `13 A`/contact) with optional flange mounting for harsh-environment power and signal harnesses.
 - [GX Aviation Connectors (GX12 / GX16 / GX20)](https://renhotec-industrial.com/gx-aviation-connector-guide.html) - Threaded circular metal bulkhead connectors sized by cutout diameter (`12 mm`, `16 mm`, `20 mm`, `2`–`10` pins) popular for detachable power leads, custom cables, and retro-industrial cyberdeck I/O panels.
@@ -324,6 +348,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="camera-sensors-and-open-source-optical-modules">Camera Sensors and Open-Source Optical Modules</h3></summary>
 
+_Official Raspberry Pi camera modules and open-hardware MIPI-CSI cinema sensor boards._
+
 - [FourThirdsEye](https://github.com/will127534/FourThirdsEye) - Open-source Raspberry Pi 5 Micro Four Thirds camera module based on the Sony `IMX294` sensor (`MIT`).
 - [OneInchEye](https://github.com/will127534/OneInchEye) - Open-source 1-inch `IMX283` 20 MP CMOS camera board for Raspberry Pi 5 and Compute Module 4 (`4-lane MIPI-CSI`) with integrated `TMP117` temperature sensor and `ICM-42688-P` 6-axis IMU (`MIT`).
 - [Raspberry Pi AI Camera](https://www.raspberrypi.com/products/ai-camera/) - Official 12.3 MP Sony `IMX500` camera module with an onboard neural-network accelerator for low-latency edge vision pipelines.
@@ -337,6 +363,8 @@ _Core components commonly used when designing and assembling a cyberdeck._
 
 <details>
 <summary><h3 id="cooling-rigging-and-mounting-hardware">Cooling, Rigging, and Mounting Hardware</h3></summary>
+
+_Low-profile coolers, quiet 5 V PWM fans, heat-set threaded inserts, and NATO rigging rails._
 
 - [52Pi ICE Tower Cooler](https://52pi.com/products/52pi-low-profile-ice-tower-cooling-fan-for-raspberry-pi-black) - Low-profile single-stack heat-pipe tower cooler with 5 V fan widely used to keep enclosed Raspberry Pi 4 and 5 cyberdecks from throttling.
 - [CNC Kitchen Heat-Set Threaded Inserts](https://cnckitchen.store/products/heat-set-insert-1-4-20x12-7-camera-thread-20-pieces) - Lead- and cadmium-free brass heat-set inserts for 3D-printed enclosures across metric (`M2`–`M5`) and `1/4"-20` camera-mount threads.
@@ -393,6 +421,8 @@ _Hardware and software projects used to draw, model, route PCBs, and fabricate c
 <details>
 <summary><h3 id="2d-drawing-graphics-and-panel-design">2D Drawing, Graphics, and Panel Design</h3></summary>
 
+_Open-source 2D vector, raster, and DXF drafting tools for faceplates, decals, and silkscreens._
+
 - [GIMP](https://www.gimp.org/) - Open-source raster image editor used for preparing custom decals, backlit legends, splash screens, and PCB/panel artwork.
 - [Inkscape](https://inkscape.org/) - Open-source vector graphics editor widely used for laying out laser-cut `SVG` faceplates, front-panel cutouts, keycap legends, and custom `KiCad` silkscreens.
 - [Krita](https://krita.org/) - Open-source digital painting and illustration studio useful for concept sketches, enclosure graphics, texture maps, and UI assets.
@@ -402,6 +432,8 @@ _Hardware and software projects used to draw, model, route PCBs, and fabricate c
 
 <details>
 <summary><h3 id="3d-cad-parametric-modeling-and-3d-scanning">3D CAD, Parametric Modeling, and 3D Scanning</h3></summary>
+
+_Parametric CAD modelers, code-CAD libraries, mesh editors, and 3D photogrammetry tools._
 
 - [Blender](https://www.blender.org/) - Open-source 3D mesh modeling, sculpting, and rendering suite used for ergonomic shell surfacing, photogrammetry mesh cleanup, and build visualizations.
 - [build123d](https://github.com/gumyr/build123d) - Modern Python `OpenCascade` code-CAD library for scripting parametric `STEP`/`STL` enclosures, mounting brackets, and custom keycaps.
@@ -416,6 +448,8 @@ _Hardware and software projects used to draw, model, route PCBs, and fabricate c
 <details>
 <summary><h3 id="electronics-design-schematics-and-pcb-eda">Electronics Design, Schematics, and PCB EDA</h3></summary>
 
+_Schematic capture, PCB layout, interactive BOM generation, and bus logic-analysis tools._
+
 - [FlatCAM](https://flatcam.org/) - Open-source 2D PCB CAM processor that converts `Gerber` traces and `Excellon` drill files into `G-code` for isolation milling prototype boards on desktop CNC routers.
 - [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom) - Open-source EDA plugin (`KiCad`, EasyEDA, Eagle) that generates standalone interactive HTML bill-of-materials and component-placement views for hand-soldering PCBs.
 - [KiCad](https://www.kicad.org/) - Cross-platform open-source electronics design automation (`EDA`) suite for schematic capture, multi-layer PCB layout, SPICE simulation, and 3D `STEP` board export.
@@ -426,6 +460,8 @@ _Hardware and software projects used to draw, model, route PCBs, and fabricate c
 
 <details>
 <summary><h3 id="additive-manufacturing">Additive Manufacturing</h3></summary>
+
+_3D-printer firmwares, slicers, open printer platforms, and modular storage standards._
 
 - [Gridfinity](https://gridfinity.xyz/) - Zack Freedman's open-source modular 42 mm 3D-printed storage grid specification widely adapted for ruggedized Pelican-case inserts, field toolkits, and modular deck bays.
 - [HueForge](https://shop.thehueforge.com/) - Filament-painting 3D-printing tool that predicts layer light transmission (`TD`) to produce multi-color textured faceplates, badges, and backlit panels using simple layer swaps.
@@ -439,6 +475,8 @@ _Hardware and software projects used to draw, model, route PCBs, and fabricate c
 
 <details>
 <summary><h3 id="subtractive-manufacturing">Subtractive Manufacturing</h3></summary>
+
+_Open-source CNC/laser motion controllers and DIY desktop/sheet-routing machine platforms._
 
 - [FluidNC](https://github.com/bdring/FluidNC) - Open-source `ESP32` CNC, laser, and plasma motion-control firmware featuring plain-text `YAML` pin configuration and a built-in Wi-Fi web UI ([wiki](http://wiki.fluidnc.com/)).
 - [grblHAL](https://github.com/grblHAL) - Modular 32-bit hardware-abstracted port of `Grbl` supporting `RP2040`, `STM32`, `ESP32`, and `Teensy` controllers for precision desktop CNC mills, routers, and lasers.
@@ -460,6 +498,8 @@ _Open-source hardware kits, peripheral and boot firmwares, lightweight operating
 <details>
 <summary><h3 id="input-pointing-and-controller-projects">Input, Pointing, and Controller Projects</h3></summary>
 
+_Open-source keyboard, gamepad, and pointing-device firmwares and 3D-printable input hardware._
+
 - [GP2040-CE](https://gp2040-ce.info/) - Low-latency open-source gamepad and arcade-stick firmware for `RP2040` microcontrollers featuring a built-in USB web configurator, analog/encoder inputs, and OLED status display support ([GitHub](https://github.com/OpenStickCommunity/GP2040-CE)).
 - [KMK Firmware](https://github.com/KMKfw/kmk_firmware) - `CircuitPython`-based mechanical keyboard and input firmware enabling live `code.py` keymap edits over USB mass storage alongside split-matrix, encoder, and pointing-device modules.
 - [Ploopy](https://ploopy.co/) - Open-source, 3D-printable `QMK`-powered trackballs, trackpads, knobs, and mice with publicly released `STEP` CAD files, `KiCad` schematics, and firmware ([GitHub](https://github.com/ploopyco)).
@@ -471,26 +511,28 @@ _Open-source hardware kits, peripheral and boot firmwares, lightweight operating
 <details>
 <summary><h3 id="rf-mesh-and-field-hardware-projects">RF, Mesh, and Field Hardware Projects</h3></summary>
 
+_Portable RF, mesh networking, bus-debugging, and Flipper-style multi-tool hardware and firmwares._
+
 - [Bruce](https://github.com/BruceDevices/firmware) - **[Active firmware]** Open-source `ESP32` multi-tool firmware turning handheld boards like M5Stack Cardputer/Stick and LilyGO devices into Flipper-style RF/wireless toolkits (`AGPL-3.0`).
 - [Bus Pirate 5 / 5XL / 6](https://github.com/DangerousPrototypes/BusPirate5-firmware) - **[Completed & commercially produced]** Open-source `RP2040`/`RP2350` multi-protocol hardware debugging and hacking tool with buffered, voltage-selectable I/O pins and modular add-on planks (`MIT`; pairs with `buspirate-mcp`).
-- [CapibaraZero](https://github.com/CapibaraZero/fw) - **[Archived firmware]** Open-source `ESP32-S3` Flipper Zero alternative covering Wi-Fi, BLE, BadUSB, Sub-GHz, NFC, and IR (`GPL-3.0`, archived).
+- [CapibaraZero](https://github.com/CapibaraZero/fw) - **[Archived firmware]** Open-source `ESP32-S3` Flipper Zero alternative covering Wi-Fi, BLE, BadUSB, Sub-GHz, NFC, and IR (`GPL-3.0`).
 - [ESP32-Bit-Pirate](https://github.com/geo-tp/ESP32-Bit-Pirate) - **[Active firmware]** Multi-protocol hardware hacking toolkit for `ESP32` with a web-based CLI (`MIT`).
-- [ESP32-DIV](https://github.com/cifertech/ESP32-DIV) - **[Completed build / v2 hardware]** Multi-purpose `ESP32`/`ESP32-S3` wireless offensive and defensive toolkit featuring a touchscreen UI and plug-on RF shield (`MIT`).
-- [ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) - **[Active firmware / hardware ecosystem]** Widely used Wi-Fi and Bluetooth offensive/defensive auditing suite for `ESP32` devices.
+- [ESP32-DIV](https://github.com/cifertech/ESP32-DIV) - **[Completed build / V2 hardware]** Multi-purpose `ESP32`/`ESP32-S3` wireless offensive and defensive toolkit featuring a touchscreen UI and plug-on RF shield (`MIT`).
+- [ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) - **[Active firmware / Hardware ecosystem]** Widely used Wi-Fi and Bluetooth offensive/defensive auditing suite for `ESP32` devices.
 - [Evil-M5Project](https://github.com/7h30th3r0n3/Evil-M5project) - **[Active firmware]** Modular open-source offensive and defensive security firmware for `M5Stack` and `ESP32` boards (`Cardputer`, `Core2`/`S3`, `StickC`, `T-Deck`, and more; `MIT`).
 - [Glasgow Interface Explorer](https://github.com/GlasgowEmbedded/glasgow) - **[Completed & commercially produced]** FPGA-based (`iCE40`) modular digital-interface multi-tool with reconfigurable applets and dual 8-pin voltage-shifted ports (`0BSD`).
-- [HackBat](https://www.hackster.io/pablotrujillojuan/hackbat-1dfdbc) - **[Completed build / open hardware]** Affordable DIY Flipper Zero alternative powered by a Raspberry Pi `RP2040` microcontroller paired with an `ESP8266` Wi-Fi module and RF hardware.
-- [HackRF One](https://greatscottgadgets.com/hackrf/one/) - Great Scott Gadgets' open-source 1 MHz to 6 GHz half-duplex software-defined radio (`SDR`) transceiver peripheral ([GitHub](https://github.com/greatscottgadgets/hackrf)).
-- [HIZMOS](https://github.com/Hiktron/Hizmos) - **[Active build / prototype]** Open-source `ESP32-S3` Flipper Zero alternative designed for pentesting, RF hacking, cybersecurity, and STEM education (`MIT`).
+- [HackBat](https://www.hackster.io/pablotrujillojuan/hackbat-1dfdbc) - **[Completed build / Open hardware]** Affordable DIY Flipper Zero alternative powered by a Raspberry Pi `RP2040` microcontroller paired with an `ESP8266` Wi-Fi module and RF hardware.
+- [HackRF One](https://greatscottgadgets.com/hackrf/one/) - **[Completed & commercially produced]** Great Scott Gadgets' open-source 1 MHz to 6 GHz half-duplex software-defined radio (`SDR`) transceiver peripheral ([GitHub](https://github.com/greatscottgadgets/hackrf)).
+- [HIZMOS](https://github.com/Hiktron/Hizmos) - **[Working prototype / Active WIP]** Open-source `ESP32-S3` Flipper Zero alternative designed for pentesting, RF hacking, cybersecurity, and STEM education (`MIT`).
 - [HydraBus](https://github.com/hydrabus/hydrafw) - **[Completed & commercially produced]** Open-source modular `STM32` hardware multi-tool designed around plug-on shields (NFC/RFID, Sub-GHz, CAN, debug/flash) for bus analysis and pentesting (`Apache-2.0`).
-- [KIISU V4](https://github.com/kiisu-io/kiisu4) - **[Completed hardware / docs]** Credit-card-sized Flipper Zero-compatible development board with published user manual, schematics, and 3D-printable STL files (`CERN-OHL-S-2.0`).
+- [KIISU V4](https://github.com/kiisu-io/kiisu4) - **[Completed hardware / Docs]** Credit-card-sized Flipper Zero-compatible development board with published user manual, schematics, and 3D-printable STL files (`CERN-OHL-S-2.0`).
 - [LILYGO T-Embed CC1101](https://github.com/Xinyuan-LilyGO/T-Embed-CC1101) - **[Completed & commercially produced]** Compact `ESP32-S3` handheld with rotary encoder, `CC1101` Sub-GHz radio, `PN532` NFC, IR, and expansion headers; widely supported by `Bruce`, `CapibaraZero`, and `Evil-M5Project`.
 - [M5Stack Cardputer / Cardputer-Adv](https://github.com/m5stack/M5Cardputer) - **[Completed & commercially produced]** Modular card-sized `ESP32-S3` (`Stamp-S3`) handheld with keyboard, IR, SD slot, and `Grove`/`I2C`/`UART` expansion; popular hardware host for `Bruce` and `Evil-M5Project` (`MIT`).
-- [Meshtastic](https://meshtastic.org/) - Open-source off-grid, long-range `LoRa` mesh text and telemetry platform (`ESP32`, `nRF52`, `RP2040`, and Linux native `meshtasticd`) commonly integrated into field-comms cyberdecks.
-- [PortaPack Mayhem](https://github.com/portapack-mayhem/mayhem-firmware) - Community open-source firmware turning a `HackRF One` + `PortaPack` touchscreen shield into a standalone handheld RF spectrum analyzer, decoder, and signal transceiver.
-- [Proxmark3 (Iceman / RRG)](https://github.com/RfidResearchGroup/proxmark3) - Open-source firmware and client suite for the `Proxmark3` dual-band (`125 kHz` LF / `13.56 MHz` HF) RFID and NFC research tool.
-- [Pwnagotchi](https://pwnagotchi.org/) - Open-source `Bettercap`-driven portable Wi-Fi auditing project pairing a Raspberry Pi Zero with a compact `SPI` e-ink status display ([active community fork](https://github.com/jayofelony/pwnagotchi)).
-- [SDR++](https://www.sdrpp.org/) - Lightweight, bloat-free cross-platform C++ SDR receiver GUI supporting `RTL-SDR`, `HackRF`, `Airspy`, and `LimeSDR` dongles on Linux, ARM SBCs, and Android ([GitHub](https://github.com/AlexandreRouma/SDRPlusPlus)).
+- [Meshtastic](https://meshtastic.org/) - **[Active platform]** Open-source off-grid, long-range `LoRa` mesh text and telemetry platform (`ESP32`, `nRF52`, `RP2040`, and Linux native `meshtasticd`) commonly integrated into field-comms cyberdecks.
+- [PortaPack Mayhem](https://github.com/portapack-mayhem/mayhem-firmware) - **[Active firmware]** Community open-source firmware turning a `HackRF One` + `PortaPack` touchscreen shield into a standalone handheld RF spectrum analyzer, decoder, and signal transceiver.
+- [Proxmark3 (Iceman / RRG)](https://github.com/RfidResearchGroup/proxmark3) - **[Active firmware / Tooling]** Open-source firmware and client suite for the `Proxmark3` dual-band (`125 kHz` LF / `13.56 MHz` HF) RFID and NFC research tool.
+- [Pwnagotchi](https://pwnagotchi.org/) - **[Completed build / Community fork]** Open-source `Bettercap`-driven portable Wi-Fi auditing project pairing a Raspberry Pi Zero with a compact `SPI` e-ink status display ([active community fork](https://github.com/jayofelony/pwnagotchi)).
+- [SDR++](https://www.sdrpp.org/) - **[Active software]** Lightweight, bloat-free cross-platform C++ SDR receiver GUI supporting `RTL-SDR`, `HackRF`, `Airspy`, and `LimeSDR` dongles on Linux, ARM SBCs, and Android ([GitHub](https://github.com/AlexandreRouma/SDRPlusPlus)).
 - [SeaDucky](https://github.com/choaticpixels/SeaDucky-RP2040-RP2350-USB-Rubber-Ducky-Firmware) - **[Firmware]** USB-C Rubber Ducky / HID payload firmware built for low-cost `RP2040` and `RP2350` Zero boards (`MIT`).
 - [ZeroBro](https://github.com/proxytype/ZeroBro) - **[Completed build]** Low-cost DIY Flipper Zero alternative combining an `ESP` module with an Arduino Pro Micro (`BadUSB`) over UART (`GPL-3.0`).
 
@@ -498,6 +540,8 @@ _Open-source hardware kits, peripheral and boot firmwares, lightweight operating
 
 <details>
 <summary><h3 id="ai-hardware-debugging-and-autonomous-firmware-tools">AI Hardware Debugging and Autonomous Firmware Tools</h3></summary>
+
+_MCP servers, harnesses, and LLM-driven frameworks for automated hardware debugging and firmware analysis._
 
 - [bitpirate-mcp](https://github.com/Indigaz/bitpirate-mcp) - **[Active MCP server]** Port of `buspirate-mcp` for `ESP32-Bit-Pirate` exposing 90 tools across `UART`, `SPI` (including on-device flash analysis), `I2C`, `1-Wire`, `DIO`, `PWM`, scope, Wi-Fi, BLE, and Cardputer peripherals (`MIT`).
 - [buspirate-mcp](https://github.com/mplogas/buspirate-mcp) - **[Active MCP server]** Model Context Protocol server for `Bus Pirate 6` hardware security testing exposing `UART`, power supply, `GPIO`, and flash-dump operations to AI agents over `stdio` (`MIT`).
@@ -514,6 +558,8 @@ _Open-source hardware kits, peripheral and boot firmwares, lightweight operating
 <details>
 <summary><h3 id="portable-kits-boot-firmware-and-lightweight-oses">Portable Kits, Boot Firmware, and Lightweight OSes</h3></summary>
 
+_Modular pocket Linux kits, open boot firmwares, and lightweight embedded operating systems._
+
 - [Armbian](https://www.armbian.com/) - Debian- and Ubuntu-based Linux build framework and images tuned for dozens of `ARM` and `RISC-V` single-board computers (Orange Pi, Radxa, Banana Pi, Pine64).
 - [ClockworkPi](https://www.clockworkpi.com/) - Modular open-source pocket Linux hardware kits (`uConsole`, `DevTerm`, `PicoCalc`, `GameShell`) with published schematics, `CM4`/`CM5`/RISC-V compute adapters, and expansion bays ([GitHub](https://github.com/clockworkpi)).
 - [Coreboot](https://www.coreboot.org/) - Fast, minimal open-source x86/ARM/RISC-V system boot firmware replacing proprietary `BIOS`/`UEFI` on supported ThinkPads, Chromebooks, and mainboards.
@@ -528,13 +574,15 @@ _Open-source hardware kits, peripheral and boot firmwares, lightweight operating
 <details>
 <summary><h3 id="minimalist-desktops-tuis-and-offline-field-apps">Minimalist Desktops, TUIs, and Offline Field Apps</h3></summary>
 
+_Tiling window managers, terminal tools, local AI engines, and offline reference or mapping apps._
+
 - [F-Droid](https://f-droid.org/) - Installable catalog of audited free and open-source (`FOSS`) Android packages built from source, supporting local peer-to-peer offline repo sharing on Google-free field devices.
 - [Kiwix](https://kiwix.org/) - Offline reader and local HTTP server for highly compressed `.zim` archives of Wikipedia, Stack Exchange, `iFixit` repair guides, medical references, and documentation.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Dependency-light C/C++ inference engine for running quantized local `GGUF` language and vision models on CPUs, iGPUs, and resource-constrained SBCs.
 - [LocalAI](https://github.com/mudler/LocalAI) - Self-hosted open-source AI engine supporting local LLMs, vision, voice, and image models on CPU-only or GPU-equipped hardware (`MIT`).
 - [Ollama](https://github.com/ollama/ollama) - Local model runner and CLI/API server for downloading, managing, and running open-weight LLMs offline with minimal configuration (`MIT`).
 - [OsmAnd](https://osmand.net/) - Open-source offline vector mapping, contour/topographic viewing, and `GPX` turn-by-turn navigation application powered by OpenStreetMap data.
-- [Piper](https://github.com/rhasspy/piper) - **[Archived]** Fast, local neural text-to-speech engine suitable for offline voice output on Raspberry Pi and low-power ARM boards (`MIT`).
+- [Piper](https://github.com/rhasspy/piper) - Fast, local neural text-to-speech engine suitable for offline voice output on Raspberry Pi and low-power ARM boards (archived; `MIT`).
 - [suckless (dwm / st / dmenu)](https://suckless.org/) - Minimalist C X11 tiling window manager (`dwm`), terminal emulator (`st`), and launcher (`dmenu`) configured at compile time for tiny memory footprints and keyboard-only small-screen operation.
 - [Syncthing](https://syncthing.net/) - Decentralized, end-to-end encrypted peer-to-peer continuous file synchronization daemon that works over local LANs or mesh links without cloud servers.
 - [Termux](https://termux.dev/) - Android terminal emulator and self-contained Linux package environment (`pkg`/`apt`, SSH, Python, C/Rust toolchains) for turning salvaged phones and tablets into pocket terminals.
@@ -554,11 +602,11 @@ _Reference articles covering display and input protocols, laptop part reuse, pow
 - [All About Laptop Keyboard Reuse](https://hackaday.io/project/166665-all-about-laptop-keyboard-reuse) - Theory and practical techniques for reverse-engineering diodeless laptop keyboard matrices and adapting FPC connectors.
 - [All About USB-C](https://hackaday.com/series_of_posts/all-about-usb-c/) - Hackaday guide series covering USB-C Power Delivery (PD), CC resistor configurations, and high-speed differential interfaces.
 - [Displays We Love Hacking](https://hackaday.com/series_of_posts/displays-we-love-hacking/) - Multi-part Hackaday guide to display interfaces commonly used in DIY builds, including HD44780, SPI/I2C, Parallel RGB (DPI), LVDS, eDP, HDMI, and MIPI DSI.
-- [Human-Interfacing Devices: The Descriptor Heist](https://hackaday.com/2024/01/30/human-interfacing-devices-the-descriptor-heist/) - Introduction to USB, Bluetooth, and I2C HID fundamentals, report descriptors, and Linux HID debugging tools.
-- [Human-Interfacing Devices: Packing For The Descriptor Heist](https://hackaday.com/2024/02/06/human-interfacing-devices-packing-for-the-descriptor-heist/) - Step-by-step guide to capturing and modifying existing HID report descriptors to build custom USB touchscreens and touchpads.
 - [Human-Interfacing Devices: HID Over I2C](https://hackaday.com/2024/04/17/human-interfacing-devices-hid-over-i2c/) - Arya Voronova's guide to laptop touchpad communication protocols (I2C-HID vs. PS/2, raw I2C, and USB HID) and reusing salvaged trackpads with microcontrollers or Linux SBCs.
-- [I2C For Hackers: The Basics](https://hackaday.com/2024/08/07/i2c-for-hackers-the-basics/) - Practical primer on wiring, addressing, pull-ups, and integrating I2C peripherals such as touchpads, displays, and GPIO expanders.
+- [Human-Interfacing Devices: Packing For The Descriptor Heist](https://hackaday.com/2024/02/06/human-interfacing-devices-packing-for-the-descriptor-heist/) - Step-by-step guide to capturing and modifying existing HID report descriptors to build custom USB touchscreens and touchpads.
+- [Human-Interfacing Devices: The Descriptor Heist](https://hackaday.com/2024/01/30/human-interfacing-devices-the-descriptor-heist/) - Introduction to USB, Bluetooth, and I2C HID fundamentals, report descriptors, and Linux HID debugging tools.
 - [I2C For Hackers: Digging Deeper](https://hackaday.com/2024/09/05/i2c-for-hackers-digging-deeper/) - Follow-up guide covering register transfers, clock stretching, 7-bit vs. 8-bit datasheet addressing, and logic analyzer debugging.
+- [I2C For Hackers: The Basics](https://hackaday.com/2024/08/07/i2c-for-hackers-the-basics/) - Practical primer on wiring, addressing, pull-ups, and integrating I2C peripherals such as touchpads, displays, and GPIO expanders.
 - [N-O-D-E](https://n-o-d-e.net/) - Open-hardware project archive, zine, and build guides covering Raspberry Pi handheld Linux terminals (`Zero Terminal`), pocket servers, hardware pinout references, and cyberpunk Casio F-91W watch mods ([YouTube channel](https://www.youtube.com/@NODEtv)).
 - [Pinkpad, A DIY Laptop You Must Print In Pink](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/) - Arya Voronova's Hackaday write-up on the [PinkPad](https://crafty.moe/pinkpad.htm) custom laptop build, including follow-up notes from creator `az4521` on battery pack reshaping, heatsink modification, and display backlight wiring.
 
@@ -609,7 +657,7 @@ _Imaging interfaces, shutter modes, raw formats, and lens-mount standards encoun
 - **CinemaDNG** (*cDNG*) - Open raw video format storing each frame as an uncompressed or losslessly compressed Digital Negative (`DNG`) still image plus metadata, preserving maximum dynamic range and color-grading flexibility on DIY cinema cameras like `CinePI`.
 - **Global vs. Rolling Shutter** - Sensor readout modes: a *rolling shutter* exposes and reads lines sequentially (higher resolution, prone to motion skew/"jello"), while a *global shutter* exposes all pixels simultaneously to freeze fast motion and avoid flash banding.
 - **libcamera** - Open-source Linux camera stack replacing legacy closed-source vendor pipelines, providing unified sensor drivers, ISP tuning, and `rpicam-apps`/`cinepi-raw` capture APIs across Raspberry Pi and ARM SBCs.
-- **MIPI-CSI** (*Camera Serial Interface*, 2-lane vs. 4-lane) - High-speed differential ribbon interface connecting CMOS image sensors directly to an SBC's ISP; older Raspberry Pi boards expose 2-lane `CSI` (15-pin), whereas Raspberry Pi 5 and `CM4`/`CM5` expose 4-lane 22-pin `CSI` required by higher-bandwidth sensors like `IMX283` and `IMX585`.
+- **MIPI-CSI** (*MIPI Camera Serial Interface*) - High-speed differential ribbon interface connecting CMOS image sensors directly to an SBC's ISP; older Raspberry Pi boards expose 2-lane 15-pin `CSI`, whereas Raspberry Pi 5 and `CM4`/`CM5` expose 4-lane 22-pin `CSI` required by higher-bandwidth sensors like `IMX283` and `IMX585`.
 
 </details>
 
@@ -618,12 +666,12 @@ _Imaging interfaces, shutter modes, raw formats, and lens-mount standards encoun
 
 _Signaling and negotiation protocols over USB-C connectors used for power budgeting, battery charging, and external video._
 
-- **CC Pins** (*Configuration Channel*) - Dedicated control wires inside a USB-C connector used to detect plug orientation, advertise 5V current capability via pull-up/pull-down resistors (`Rp`/`Rd`), and carry USB-PD negotiation messages.
+- **CC Pins** (*Configuration Channel*) - Dedicated control wires inside a USB-C connector used to detect plug orientation, advertise `5 V` current capability via pull-up/pull-down resistors (`Rp`/`Rd`), and carry USB-PD negotiation messages.
 - **e-Marker** (*Electronically Marked Cable*) - Tiny chip inside high-current (`>3 A`) or high-speed USB-C cables that advertises voltage/current ratings (`5 A`, `240 W`) and data capabilities to the charger and sink.
 - **EPR** (*Extended Power Range*) - USB-PD 3.1 extension raising maximum negotiated power from `100 W` (`20 V / 5 A`) up to `240 W` (`48 V / 5 A`) over EPR-rated cables and controllers.
 - **PPS** (*Programmable Power Supply*) - Optional USB-PD mode letting a sink adjust voltage and current in fine steps (`20 mV` / `50 mA`), useful for efficient direct battery charging and custom DC rails.
 - **USB-C Alt Mode** (*Alternate Mode*) - Negotiation protocol used to repurpose high-speed USB-C differential lanes for non-USB signals—most commonly DisplayPort video to portable monitors or head-mounted displays.
-- **USB-PD** (*USB Power Delivery*) - Bidirectional power-negotiation protocol over USB-C `CC` lines used by chargers, power banks, and PD trigger boards to supply higher voltages (5V–20V+, and up to 48V in EPR) for SBCs and laptop mainboards.
+- **USB-PD** (*USB Power Delivery*) - Bidirectional power-negotiation protocol over USB-C `CC` lines used by chargers, power banks, and PD trigger boards to supply higher voltages (`5 V`–`20 V+`, and up to `48 V` in EPR) for SBCs and laptop mainboards.
 
 </details>
 
@@ -656,6 +704,8 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 
 <details>
 <summary><h3 id="forums">Forums</h3></summary>
+
+_Long-form discussion boards and open-hardware project communities for troubleshooting and build logs._
 
 - [Adafruit Forums](https://forums.adafruit.com/) - Official technical support and project-help forums covering displays, Feather/RP2040 boards, PowerBoost/PD modules, CircuitPython, and wearable electronics.
 - [EEVblog Forum](https://www.eevblog.com/forum/index.php) - Deep-dive electronics engineering community covering embedded computing, PCB/KiCad design, battery/power systems, RF/SDR, test equipment, and hardware repair.
@@ -940,6 +990,8 @@ _Subreddits organized by category for cyberdeck hardware, fabrication, modding, 
 
 <details>
 <summary><h3 id="youtube-and-video-channels">YouTube and Video Channels</h3></summary>
+
+_Hardware engineering, teardown, PCB layout, and DIY cyberdeck video channels._
 
 - [Andreas Spiess (@AndreasSpiess)](https://www.youtube.com/@AndreasSpiess) - Practical tutorials and deep dives on `ESP32`, `LoRa`/Meshtastic, Raspberry Pi, low-power battery operation, sensors, and RF antennas.
 - [Ben Eater (@BenEater)](https://www.youtube.com/@BenEater) - From-scratch hardware tutorials building breadboard 8-bit and `6502` computers, `VGA` video cards, and `SPI`/`USB`/serial interfaces at the logic-gate level.
