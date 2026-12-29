@@ -11,6 +11,8 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Handheld and Pocket Decks](#handheld-and-pocket-decks)
   - [Wearable and Modular Decks](#wearable-and-modular-decks)
   - [SBC Camera Rigs and Cinema Cameras](#sbc-camera-rigs-and-cinema-cameras)
+  - [DIY Audio, Synth, and Field-Recording Decks](#diy-audio-synth-and-field-recording-decks)
+  - [Thermal Imaging and Field-Sensor Rigs](#thermal-imaging-and-field-sensor-rigs)
 - [Modular and Open-Hardware Laptops](#modular-and-open-hardware-laptops)
 - [Hardware](#hardware)
   - [Single-Board Computers](#single-board-computers)
@@ -20,6 +22,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Radio and Connectivity](#radio-and-connectivity)
   - [Panel-Mount Connectors and Bulkheads](#panel-mount-connectors-and-bulkheads)
   - [Camera Sensors and Open-Source Optical Modules](#camera-sensors-and-open-source-optical-modules)
+  - [Cooling, Rigging, and Mounting Hardware](#cooling-rigging-and-mounting-hardware)
 - [Enclosures and Fabrication](#enclosures-and-fabrication)
 - [Software and Operating Systems](#software-and-operating-systems)
 - [Design and Manufacturing Projects](#design-and-manufacturing-projects)
@@ -186,6 +189,27 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 
 </details>
 
+<details>
+<summary><h3 id="diy-audio-synth-and-field-recording-decks">DIY Audio, Synth, and Field-Recording Decks</h3></summary>
+
+- [Bela](https://github.com/BelaPlatform/Bela) - **[Active / Open platform]** Ultra-low-latency embedded audio and sensor computing platform (core code and browser IDE) widely used for custom instruments, DSP rigs, and field audio hardware.
+- [monome norns](https://github.com/monome/norns) - **[Active / Completed platform]** Open-source Raspberry Pi-based sound computer running `Lua` and `SuperCollider` scripts as interchangeable synthesizers, loopers, and field-processing instruments (`GPL-3.0`).
+- [OTTO](https://github.com/OTTO-project/OTTO) - **[WIP / Inactive]** Open-source all-in-one hardware sampler, sequencer, multi-engine synthesizer, and effects box designed around a compact embedded display and encoder interface.
+- [zicBox](https://github.com/apiel/zicBox) - **[Active / Completed build]** Open-source DIY groovebox and portable synth engine built on Raspberry Pi/Linux with modular audio engines and touchscreen/encoder UI (`GPL-3.0`).
+- [Zynthian](https://github.com/zynthian/zynthian-sys) - **[Active / Completed platform]** Open-source Raspberry Pi hardware synthesizer, sampler, and multi-effects rig with dedicated rotary encoders, MIDI, audio I/O, and system build scripts (`GPL-3.0`).
+
+</details>
+
+<details>
+<summary><h3 id="thermal-imaging-and-field-sensor-rigs">Thermal Imaging and Field-Sensor Rigs</h3></summary>
+
+- [DIY-Thermocam](https://github.com/maxritter/diy-thermocam) - **[Active / Completed build]** Open-source radiometric thermal camera built around a `FLIR Lepton 3.5` / `3.1R` and `Teensy 4.1`, featuring no-solder carrier boards, 3D-printable/laser-cut enclosures, firmware, and desktop studio software.
+- [FLIR Lepton Library (danjulio)](https://github.com/danjulio/lepton) - **[Completed build library]** Open-source hardware designs, code, and libraries for building handheld `FLIR Lepton 3.5` thermal imaging cameras.
+- [LeptonModule (GroupGets)](https://github.com/groupgets/LeptonModule) - **[Active / Reference SDK]** Starter code and `VoSPI`/`SPI` examples for reading video from `FLIR Lepton` LWIR breakout boards on a Raspberry Pi (`BSD-2-Clause`).
+- [PiTFusion](https://github.com/ivmech/pitfusion) - **[Completed module]** Compact Raspberry Pi thermal-fusion imaging module combining an `MLX90640` IR sensor array with a standard Raspberry Pi camera (`GPL-3.0`).
+
+</details>
+
 </details>
 
 <details>
@@ -292,6 +316,18 @@ _Core components commonly used when designing and assembling a cyberdeck._
 - [FourThirdsEye](https://github.com/will127534/FourThirdsEye) - Open-source Raspberry Pi 5 Micro Four Thirds camera module based on the Sony `IMX294` sensor (`MIT`).
 - [OneInchEye](https://github.com/will127534/OneInchEye) - Open-source 1-inch `IMX283` 20 MP CMOS camera board for Raspberry Pi 5 and Compute Module 4 (`4-lane MIPI-CSI`) with integrated `TMP117` temperature sensor and `ICM-42688-P` 6-axis IMU (`MIT`).
 - [StarlightEye](https://github.com/will127534/StarlightEye) - Open-source 4K `IMX585` STARVIS 2 low-light camera board for Raspberry Pi 5 and Compute Module 4 with an I2C-controlled IR filter switch, `TMP117` temperature sensor, and frame-synced `ICM-42688-P` IMU (`MIT`).
+
+</details>
+
+<details>
+<summary><h3 id="cooling-rigging-and-mounting-hardware">Cooling, Rigging, and Mounting Hardware</h3></summary>
+
+- [52Pi ICE Tower Cooler](https://52pi.com/products/52pi-low-profile-ice-tower-cooling-fan-for-raspberry-pi-black) - Low-profile single-stack heat-pipe tower cooler with 5 V fan widely used to keep enclosed Raspberry Pi 4 and 5 cyberdecks from throttling.
+- [CNC Kitchen Heat-Set Threaded Inserts](https://cnckitchen.store/products/heat-set-insert-1-4-20x12-7-camera-thread-20-pieces) - Lead- and cadmium-free brass heat-set inserts for 3D-printed enclosures across metric (`M2`–`M5`) and `1/4"-20` camera-mount threads.
+- [Noctua NF-A4x10 5V PWM](https://www.noctua.at/en/products/nf-a4x10-5v-pwm) - Quiet `40 × 10 mm` 5 V PWM cooling fan with OmniJoin adaptor, popular for silent SBC enclosures and cinema camera rigs.
+- [Raspberry Pi Active Cooler](https://www.raspberrypi.com/products/active-cooler/) - Official clip-on anodized aluminum heatsink and temperature-controlled blower fan designed for compact Raspberry Pi 5 builds.
+- [ruthex Threaded Inserts](https://www.ruthex.de/en/collections/gewindeeinsatze) - Metric (`M2`–`M8`) and imperial brass heat-set threaded bushings commonly specified in Voron-style and rugged 3D-printed cyberdeck frames.
+- [SmallRig NATO Safety Rails](https://www.smallrig.com/smallrig-low-profile-nato-rail-50mm-bun2468.html) - Low-profile CNC aluminum quick-release NATO rails (`1/4"-20` mounting with spring-loaded safety pins) for modular handles, monitors, batteries, and accessory clamps on camera rigs and field decks.
 
 </details>
 
@@ -473,11 +509,15 @@ _Open-source hardware kits, peripheral and boot firmwares, lightweight operating
 - [F-Droid](https://f-droid.org/) - Installable catalog of audited free and open-source (`FOSS`) Android packages built from source, supporting local peer-to-peer offline repo sharing on Google-free field devices.
 - [Kiwix](https://kiwix.org/) - Offline reader and local HTTP server for highly compressed `.zim` archives of Wikipedia, Stack Exchange, `iFixit` repair guides, medical references, and documentation.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Dependency-light C/C++ inference engine for running quantized local `GGUF` language and vision models on CPUs, iGPUs, and resource-constrained SBCs.
+- [LocalAI](https://github.com/mudler/LocalAI) - Self-hosted open-source AI engine supporting local LLMs, vision, voice, and image models on CPU-only or GPU-equipped hardware (`MIT`).
+- [Ollama](https://github.com/ollama/ollama) - Local model runner and CLI/API server for downloading, managing, and running open-weight LLMs offline with minimal configuration (`MIT`).
 - [OsmAnd](https://osmand.net/) - Open-source offline vector mapping, contour/topographic viewing, and `GPX` turn-by-turn navigation application powered by OpenStreetMap data.
+- [Piper](https://github.com/rhasspy/piper) - **[Archived]** Fast, local neural text-to-speech engine suitable for offline voice output on Raspberry Pi and low-power ARM boards (`MIT`).
 - [suckless (dwm / st / dmenu)](https://suckless.org/) - Minimalist C X11 tiling window manager (`dwm`), terminal emulator (`st`), and launcher (`dmenu`) configured at compile time for tiny memory footprints and keyboard-only small-screen operation.
 - [Syncthing](https://syncthing.net/) - Decentralized, end-to-end encrypted peer-to-peer continuous file synchronization daemon that works over local LANs or mesh links without cloud servers.
 - [Termux](https://termux.dev/) - Android terminal emulator and self-contained Linux package environment (`pkg`/`apt`, SSH, Python, C/Rust toolchains) for turning salvaged phones and tablets into pocket terminals.
 - [tmux](https://github.com/tmux/tmux) - Terminal multiplexer enabling tiled split panes, persistent background sessions, and mouse-free multi-window workflows on small cyberdeck screens and serial consoles.
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - High-efficiency C/C++ port of OpenAI's Whisper speech-to-text model for offline voice transcription on CPUs and edge SBCs (`MIT`).
 
 </details>
 
