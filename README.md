@@ -17,6 +17,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Keyboards and Input](#keyboards-and-input)
   - [Power and Batteries](#power-and-batteries)
   - [Radio and Connectivity](#radio-and-connectivity)
+  - [Panel-Mount Connectors and Bulkheads](#panel-mount-connectors-and-bulkheads)
 - [Enclosures and Fabrication](#enclosures-and-fabrication)
 - [Software and Operating Systems](#software-and-operating-systems)
 - [Design and Manufacturing Projects](#design-and-manufacturing-projects)
@@ -186,8 +187,13 @@ _Core components commonly used when designing and assembling a cyberdeck._
 - [AnyRadio-CM5](https://github.com/taskx6004/AnyRadio-CM5) - Modular open-source `KiCad` Raspberry Pi `CM5` carrier board with an `M.2` Key-B slot and `USB 3` intended for RF and radio cyberdeck builds.
 - [Argo CM5](https://github.com/azlan-works/Argo) - Compact CERN-OHL Raspberry Pi `CM5` carrier board designed for portable builds featuring dual `MIPI DSI`/`CSI`, Micro-HDMI plus `FPC` HDMI breakout, an optional SSD board, `KiCad` files, and a `STEP` heatsink.
 - [CM5 MINIMA (Rev 2 / Rev 3)](https://github.com/piecol/CM5_MINIMA_REV2) - Ultra-compact (`5.4 × 5.7 cm`) CERN-OHL `KiCad` Raspberry Pi `CM5` carrier board with `USB-C PD`, `M.2` 2230 NVMe, HDMI, `DSI`/`CSI`, Gigabit Ethernet, and `I2C`/`SPI` (see also [Rev 3](https://github.com/piecol/CM5_MINIMA_REV3)).
+- [Espressif ESP32-S3](https://www.espressif.com/en/products/socs/esp32-s3) - Dual-core Wi-Fi 4 + Bluetooth 5 (LE) SoC with native USB and vector instructions widely used in pocket handhelds, smart wearables, and Flipper-style multi-tools ([ESP-IDF docs](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/get-started/index.html)).
+- [LattePanda Mu](https://www.lattepanda.com/lattepanda-mu) - Card-sized (`69.6 × 60 mm`) x86 compute module (`Intel N100` / `N305`, plus `Core Ultra` Mu Ultra variants) exposing PCIe, USB, and display lanes for custom carrier-board cyberdecks.
 - [MinCab](https://github.com/merocle/mincab) - Minimal open-source Raspberry Pi `CM4` carrier board sized for compact enclosures and handheld builds.
 - [Modu-PI](https://github.com/borpendy/Modu-PI) - Experimental modular Raspberry Pi `CM5` handheld carrier motherboard integrating an onboard BMS, Coulomb counter, `USB-C PD` trigger, and dual 22-pin `DSI` display ports.
+- [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) - Quad-core `BCM2712` (`Cortex-A76`, 2.4 GHz) SBC with PCIe 2.0 (for NVMe/AI HAT+ expansion) and dual `MIPI DSI`/`CSI` ports, the default workhorse for rugged case and full-size cyberdecks.
+- [Raspberry Pi Compute Module 5 (CM5)](https://www.raspberrypi.com/products/compute-module-5/) - Compact system-on-module version of the Raspberry Pi 5 for custom carrier PCBs, ultra-thin handhelds, and modular decks.
+- [Raspberry Pi Zero 2 W](https://www.raspberrypi.com/documentation/computers/zero.html) - Ultra-compact (`65 × 30 mm`), low-power quad-core `RP3A0` (`Cortex-A53`, 1 GHz, 512 MB RAM) SBC with 2.4 GHz Wi-Fi and BLE, popular for pocket terminals, writerdecks, and wearables.
 
 </details>
 
@@ -218,9 +224,11 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="power-and-batteries">Power and Batteries</h3></summary>
 
+- [Adafruit HUSB238 USB-C PD Trigger Breakout](https://learn.adafruit.com/adafruit-husb238-usb-type-c-power-delivery-breakout?view=all) - Configurable `USB-C Power Delivery` sink breakout (`5`–`20 V`, up to `5 A` / `100 W`) controlled via solder jumpers, DIP switch, or `I2C` for powering high-draw cyberdecks and displays.
 - [Adafruit PowerBoost 1000C](https://www.adafruit.com/product/2465) - Classic load-sharing `3.7 V` LiPo/Li-ion charger and `5.2 V` (`1 A+`) boost converter widely used in Raspberry Pi Zero and microcontroller handheld builds.
 - [Geekworm X1200 / X1202 UPS HATs](https://geekworm.com/products/x1200) - Bottom-mounting Raspberry Pi 5 `5.1 V / 5 A` UPS shields supporting 2-cell (`X1200`) or 4-cell ([`X1202`](https://geekworm.com/products/x1202)) `18650` packs with power-loss detection and software-controlled shutdown.
 - [PiSugar (2 / 3 / Plus)](https://www.pisugar.com/) - Compact snap-on battery and UPS modules tailored for Raspberry Pi Zero/Zero 2 W and full-size Pi boards with `I2C` power management and printable cases ([GitHub](https://github.com/PiSugar/PiSugar)).
+- [SparkFun Power Delivery Board (STUSB4500)](https://www.sparkfun.com/sparkfun-power-delivery-board-usb-c-qwiic.html) - Programmable `USB-C PD` sink controller (`I2C`/`Qwiic`) that stores negotiated voltage/current profiles in onboard non-volatile memory for standalone power input.
 - [Waveshare UPS HAT (E)](https://www.waveshare.com/ups-hat-e.htm) - High-power pogo-pin Raspberry Pi UPS HAT holding four `21700` cells with `PD 3.0` bidirectional fast charging (up to 40 W), `5 V / 6 A` output, and `I2C` fuel-gauge monitoring (see also [standard `18650` UPS HAT](https://www.waveshare.com/ups-hat.htm)).
 
 </details>
@@ -232,6 +240,20 @@ _Core components commonly used when designing and assembling a cyberdeck._
 - [Nooelec NESDR SMArt v5](https://www.nooelec.com/store/nesdr-smart-sdr.html) - Compact `100 kHz–1.75 GHz` `RTL2832U` + `R820T2` SDR receiver in an aluminum housing with `SMA` input, shaped to avoid blocking adjacent USB ports on SBCs.
 - [RAKwireless WisMesh (WisBlock)](https://store.rakwireless.com/products/wismesh-tap) - Modular `nRF52840`/`SX1262` `LoRa` and `Meshtastic` ecosystem spanning pocket touchscreen clients (`WisMesh TAP`) and `CM4`-powered field survey units (`WisMesh Pad`).
 - [RTL-SDR Blog V4 / V4L](https://www.rtl-sdr.com/v4/) - Popular `RTL2832U` + `R828D` software-defined radio dongle featuring a `1 PPM TCXO`, `SMA` connector, and built-in HF upconverter/filtering (`V4` is end-of-line and succeeded by the `V4L` Lite model).
+
+</details>
+
+<details>
+<summary><h3 id="panel-mount-connectors-and-bulkheads">Panel-Mount Connectors and Bulkheads</h3></summary>
+
+- [Anderson Powerpole (PP15 / PP30 / PP45)](https://www.andersonpower.com/product-application/wire-to-board/page/25/?query_view=grid) - Modular, genderless, dovetail-stackable DC power connectors favored for amateur radio, off-grid solar/battery packs, and flush panel-mount power distribution blocks.
+- [DEUTSCH DT Series (TE Connectivity)](https://www.te.com/en/products/connectors/automotive-connectors/intersection/deutsch-dt-series-connectors.html) - Environmentally sealed (`IP68`) automotive/industrial thermoplastic connectors (`2`–`12` pin, `13 A`/contact) with optional flange mounting for harsh-environment power and signal harnesses.
+- [GX Aviation Connectors (GX12 / GX16 / GX20)](https://renhotec-industrial.com/gx-aviation-connector-guide.html) - Threaded circular metal bulkhead connectors sized by cutout diameter (`12 mm`, `16 mm`, `20 mm`, `2`–`10` pins) popular for detachable power leads, custom cables, and retro-industrial cyberdeck I/O panels.
+- [M12 / M8 Industrial Circular Connectors](https://www.te.com/en/products/connectors/circular-connectors/standard-circular-connectors/intersection/m12-rail.html) - Standardized metric threaded (`IP67`/`IP68`) circular connectors with keyed codings (`A` for power/sensors, `D`/`X` for Ethernet) widely used for vibration-resistant external sensors and field networking.
+- [Neutrik D-Series (XLR / etherCON / powerCON)](https://www.neutrik.com/en/neutrik/products/xlr-connectors/xlr-chassis-connectors/d-series) - Standardized `24 mm` D-size flange cutout chassis family spanning locking audio (`XLR`), ruggedized RJ45 ([`etherCON`](https://www.neutrik.com/en/products/data/ethercon)), locking AC ([`powerCON`](https://www.neutrik.com/en/products/audio/powercon)), and third-party USB/HDMI feedthroughs for Pelican/Apache case panels.
+- [SMA / RP-SMA Bulkhead Connectors](https://www.amphenolrf.com/products/rf-connectors/sma-connectors) - Threaded `50 Ω` coaxial RF bulkhead jacks (and [`RP-SMA`](https://www.amphenolrf.com/products/rf-connectors/rp-sma-connectors) Wi-Fi variants), commonly paired with `U.FL`/`IPEX` internal pigtails to bring SDR, LoRa, GPS, and Wi-Fi antennas through an enclosure wall (`IP67`/`IP68` sealed versions available).
+- [WEIPU SP13 / SP21 IP68 Circular Connectors](https://www.weipuconnector.com/products/sp13/) - Compact waterproof (`IP68`) threaded plastic circular connectors (`13 mm` cutout for `SP13`, `21 mm` cutout for [`SP21`](https://www.weipuconnector.com/products/sp21-ip68/)) widely used on weatherproof hard-case cyberdecks for sealed DC power and multi-pin signal pass-throughs.
+- [XT60 / XT90 Panel-Mount Connectors](https://www.sparkfun.com/xt60-connectors-male-female-pair.html?___store=default) - Polarized, high-current gold-plated bullet power connectors (flanged panel-mount variants like `XT60E-F`/`XT60EW-M` and `D-type` adapters) used for hot-swappable battery modules, solar inputs, and high-draw DC rails.
 
 </details>
 
