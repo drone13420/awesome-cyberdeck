@@ -64,21 +64,44 @@ _Complete DIY cyberdeck projects with build logs, schematics, bills of materials
 <details>
 <summary><h3 id="clamshell-and-rugged-case-decks">Clamshell and Rugged Case Decks</h3></summary>
 
+- [Chonky Palmtop](https://github.com/a8ksh4/chonky-palmtop) - Compact 3D-printed clamshell palmtop combining a Raspberry Pi 4, a 7-inch touchscreen, a high-capacity battery pack, and a vertically folding split `crkbd` (`Corne`) Miryoku-layout mechanical keyboard, with `STL` enclosure files.
+- [CyZooNiC Cyberdeck](https://github.com/CyZooNiC/cyberdeck) - Rugged `Pelican 1450` hard-case cyberdeck built around a Raspberry Pi 3B with a custom SDR controller PCB, `ESP32` auxiliary controller, `INA226` voltage/current monitor, guarded toggle switches, 3S2P battery/BMS, BOM, and 3D-printable lid/base plates.
+- [Ducktop2](https://github.com/EwoudVV/ducktop2) - From-scratch open-source 16-inch clamshell cyberdeck laptop built on a `LattePanda Mu` compute module with full `KiCad` schematics (carrier board, EC MCU, power/battery, audio, and external radio daughterboard interface) and flush-case CAD models.
+- [FrameDeck](https://github.com/brickbots/framedeck) - Open-source x86 cyberdeck by `brickbots` built around a standalone Framework Laptop mainboard in a hinged acrylic and 3D-printed enclosure, including `Fusion 360` (`F3Z`) CAD, printable parts, `KiCad` files, and PCB `Gerbers`.
+- [Framework Cyberdeck](https://github.com/BenMakesEverything/cyberdeck) - Custom rugged portable PC by `BenMakesEverything` combining a Framework Laptop mainboard, Expansion Cards, battery, and speakers with laser-cut or machined plates, a segmented 3D-printed frame (`STEP`/`STL`/`F3Z`), and Arduino trackball firmware.
+- [Lambda Cyberdeck 910](https://github.com/CodyTolene/Lambda-Cyberdeck-910) - Step-by-step `Nanuk 910` hard-case SDR cyberdeck featuring a Raspberry Pi 4, `RTL-SDR`, 7-inch display, panel-mounted I/O ports, setup scripts, and custom 3D-printed `STL`/`3MF` mounting hardware.
+- [Little Luggable](https://github.com/jbmorley/little-luggable) - Rugged Raspberry Pi 5 cyberdeck housed in a `Pelican 1150` Protector Case featuring a fully custom mechanical keyboard engineered to fit the case lid, with open documentation and manufacturing files ([project page](https://little-luggable.jbmorley.co.uk/)).
+- [Pelican-Deck](https://github.com/Jake-Simek/Pelican-Deck) - Self-contained `Pelican 1150` Raspberry Pi 4 cyberdeck featuring a 7-inch display, integrated keyboard, dual-pack battery power, active cooling fans, water-resistant external ports (`USB`, Ethernet, `HDMI`, `USB-C`), charging schematic, and `STEP`/`STL`/`3MF` enclosure files.
+- [PiMech Deck](https://github.com/brickbots/pimech_deck) - Lightweight Raspberry Pi Zero cyberdeck with an adjustable hinged 7-inch LCD, a 36-key low-profile `QMK` mechanical keyboard, an integrated 3-port USB hub, a 4500 mAh battery, and segmented 3D-printed + metal-plate `F3D` CAD files.
 - [PinkPad](https://crafty.moe/pinkpad.htm) - Compact ~11-inch 3D-printed DIY clamshell laptop by `az4521` combining a Dell Vostro 5481/5485 motherboard, a ThinkPad X61 keyboard with TrackPoint ([custom USB controller](https://github.com/az4521/Pinkpad_Keyboard_Controller) / [OSH Park PCB](https://oshpark.com/shared_projects/3l395XbG)), a 10.4-inch LVDS display via a `PTN3460` eDP-to-LVDS bridge, and open `.stl`/`.skp` chassis files ([Hackaday feature](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/), [ThinkPads Forum thread](https://forum.thinkpads.com/viewtopic.php?t=133237)).
+- [RPI DEV](https://github.com/sector07-dev/RPI_DEV) - Dual-screen cyberstation/cyberdeck by `sector07-dev` pairing a Raspberry Pi 4 or 5 with two swiveling 9-inch touchscreens, exposed 40-pin `GPIO`/`I2C` breakout ports, programmable buttons/encoder/slider, `KiCad` PCBs, `STEP`/`STL` files, BOM, and assembly instructions.
 
 </details>
 
 <details>
 <summary><h3 id="handheld-and-pocket-decks">Handheld and Pocket Decks</h3></summary>
 
-_Under construction._
+- [Beepy (Beepberry)](https://github.com/sqfmi/beepy-hardware) - Open-hardware pocket Linux handheld pairing a Raspberry Pi Zero W/2 W with a sunlight-readable monochrome `Sharp Memory LCD` and a BlackBerry-style physical keyboard/touchpad, including `KiCad` schematics, 3D enclosure files, and [companion software repository](https://github.com/beeper/beepy).
+- [Bumble Berry Pi](https://github.com/samcervantes/bumble-berry-pi) - Low-cost, quick-assembly pocket cyberdeck built around a standard Raspberry Pi (such as a `3B+`), a 4.3-inch touchscreen, a mini QWERTY keypad, a 37 Wh battery, and a 2-piece 3D-printed `STL` enclosure.
+- [HackberryPi CM5](https://github.com/ZitaoTech/HackberryPiCM5) - Ultra-portable handheld Linux computer powered by a Raspberry Pi `CM5` compute module with a 4-inch `720×720` TFT touchscreen, NVMe slot, salvaged BlackBerry keyboard, mechanical drawings, 3D models, and hardware setup guides.
+- [Hackberry-Pi Zero](https://github.com/ZitaoTech/Hackberry-Pi_Zero) - Pocket Raspberry Pi Zero 2 W Linux terminal combining a 4-inch `720×720` TFT display, salvaged BlackBerry keyboard, and `I2C` expansion port, with schematics, mechanical drawings, and 3D-printable enclosure files.
+- [Modem Thing](https://github.com/bkovac/modem-thing) - Pocket Linux texting cyberdeck converting an inexpensive `MSM8916` 4G LTE hotspot into a standalone handheld with a `Clicks` physical keyboard and `Sharp Memory LCD`, including `STEP` enclosure files, helper PCB files, and kernel driver patches ([build write-up](https://bkovac.github.io/modem-thing/)).
+- [Mu Cyberdeck](https://github.com/BenMakesEverything/Mu_Cyberdeck) - Tablet-style x86 cyberdeck built around a `LattePanda Mu` compute module, an 11.6-inch touchscreen, dual `M.2` slots, and a custom slide-out 62-key `QMK` mechanical keyboard, with `KiCad` carrier/keyboard PCBs and 3D CAD files.
+- [Open Source Science Tricorder Cyberdeck](https://github.com/tricorderproject/cyberdeck) - Handheld multi-sensor field research cyberdeck combining a `ClockworkPi uConsole` and `ESP32` co-processor with scientific sensors (including a microspectrometer and magnetometer), custom breakout PCBs, `OpenSCAD` housings, and Python/ESP32 software.
+- [Penkēsu Computer](https://github.com/penk/penkesu) - Retro-style folding handheld PC powered by a Raspberry Pi Zero 2 W, a 7.9-inch `1280×400` widescreen display, a 48-key ortholinear mechanical keyboard, and repurposed Game Boy Advance SP hinges, with `STEP`/`STL` CAD and firmware ([project site](https://penkesu.computer)).
+- [QAZ Cyberdeck](https://github.com/g1sbi/qaz-cyberdeck) - Compact all-in-one handheld cyberdeck combining a `Banana Pi M2 Zero` SBC, a 7.9-inch ultrawide display, and a 35% `QAZ` mechanical keyboard running `Vial` firmware, with printable `STL` case files and keymap configuration.
+- [The Naturalist](https://github.com/bitshiftcrazy/naturalist) - Antique field-instrument-styled pocket cyberdeck housed in a compact wooden pencil case using a Raspberry Pi Zero 2 W, a 4-inch six-color `Inky Impression` e-ink display, a custom 42-key `RP2040` pushbutton keyboard PCB (`KiCad`/`Gerbers`), `STL` parts, and offline field-guide software ([build log](https://missmolerat.com/posts/naturalist/)).
 
 </details>
 
 <details>
 <summary><h3 id="wearable-and-modular-decks">Wearable and Modular Decks</h3></summary>
 
-_Under construction._
+- [Decktrix](https://github.com/Decktrix-Lab/decktrix) - Compact pocket-sized modular Linux handheld cyberdeck featuring a universal expansion connector for hot-swappable hardware modules, with open hardware files, OS image builder, and custom software overlays.
+- [DesignatedFreeCadDevice (DFCD)](https://github.com/ArcticEnrichmentCenter/DFCD-cyberdeck-files) - Rail-based modular cyberdeck built for running `FreeCAD` in the workshop, featuring a central sliding-screen core concealing a mechanical keyboard plus detachable bottom-rail input, trackball, scroll-handle, and `NP-F` battery modules (`STEP`/mesh CAD and hardware BOM).
+- [ModuDeck](https://github.com/meepodeep/ModuDeck) - Screw-fastened, multi-SBC modular cyberdeck exoskeleton with swappable compute cartridges (Raspberry Pi 5, Raspberry Pi Zero 2 W, and `LattePanda Mu`), swappable high/low-capacity battery modules, magnetic USB/`XT60` interconnects, `STL`/`STEP` files, and BOM.
+- [Portable Hand-Tracking Cyberdeck](https://github.com/awesomebrownies/cyberdeck) - Wearable-strap and sling-mountable portable cyberdeck featuring foldable dual side controllers with distance-sensor hand-tracking text input, a spring-damped shock cage, Picatinny accessory rails, custom PCBs, `CAD` files, firmware, and BOM.
+- [VECDEC](https://github.com/svenscore/vecdec) - Versatile ergonomic Raspberry Pi cyberdeck built around a split mechanical keyboard (also usable standalone as an external keyboard) with internal breakout mounting bays, external `SAO` (Simple Add-On) expansion ports, `Meshtastic` radio support, `KiCad` files, and `STL` enclosure models.
 
 </details>
 
