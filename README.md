@@ -660,6 +660,7 @@ _Forums, subreddits, chat servers, blogs, and video channels dedicated to cyberd
 - [Adafruit Forums](https://forums.adafruit.com/) - Official technical support and project-help forums covering displays, Feather/RP2040 boards, PowerBoost/PD modules, CircuitPython, and wearable electronics.
 - [EEVblog Forum](https://www.eevblog.com/forum/index.php) - Deep-dive electronics engineering community covering embedded computing, PCB/KiCad design, battery/power systems, RF/SDR, test equipment, and hardware repair.
 - [Hackaday.io](https://hackaday.io/) - Collaborative open-hardware project hosting platform with build logs, schematics, and community feedback for thousands of DIY electronics and cyberdeck builds.
+- [Level1Techs Forums](https://forum.level1techs.com/) - Active technical community covering Linux, networking, local AI/LLMs, homelabs, embedded projects, hardware troubleshooting, and custom PC/rig design.
 - [Raspberry Pi Forums](https://forums.raspberrypi.com/) - Official Raspberry Pi discussion boards covering `Pi 5`, `CM4`/`CM5`, `Zero 2 W`, `Pico`/`RP2040`/`RP2350`, `DSI`/`DPI` displays, and cooling/power troubleshooting.
 - [ThinkPads Forum](https://forum.thinkpads.com/) - Long-running ThinkPad enthusiast community covering hardware modding, custom motherboard swaps, display and keyboard retrofits, and DIY laptop builds (including the [51nb and Other Modded ThinkPads](https://forum.thinkpads.com/viewforum.php?f=80) subforum).
 
