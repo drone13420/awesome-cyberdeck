@@ -13,6 +13,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [SBC Camera Rigs and Cinema Cameras](#sbc-camera-rigs-and-cinema-cameras)
   - [DIY Audio, Synth, and Field-Recording Decks](#diy-audio-synth-and-field-recording-decks)
   - [Thermal Imaging and Field-Sensor Rigs](#thermal-imaging-and-field-sensor-rigs)
+  - [VR, XR, and Spatial Computing](#vr-xr-and-spatial-computing)
 - [Modular and Open-Hardware Laptops](#modular-and-open-hardware-laptops)
 - [Hardware](#hardware)
   - [Single-Board Computers](#single-board-computers)
@@ -37,6 +38,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [AI Hardware Debugging and Autonomous Firmware Tools](#ai-hardware-debugging-and-autonomous-firmware-tools)
   - [Portable Kits, Boot Firmware, and Lightweight OSes](#portable-kits-boot-firmware-and-lightweight-oses)
   - [Minimalist Desktops, TUIs, and Offline Field Apps](#minimalist-desktops-tuis-and-offline-field-apps)
+  - [Binary Translation and Compatibility Layers](#binary-translation-and-compatibility-layers)
 - [Guides and Tutorials](#guides-and-tutorials)
 - [Glossary and Acronyms](#glossary-and-acronyms)
   - [Input and Peripheral Bus Protocols](#input-and-peripheral-bus-protocols)
@@ -229,18 +231,35 @@ _Handheld thermal cameras, LWIR fusion modules, and sensor imaging kits._
 
 </details>
 
+<details>
+<summary><h3 id="vr-xr-and-spatial-computing">VR, XR, and Spatial Computing</h3></summary>
+
+_Standalone Linux headsets, open-source VR/XR hardware, tracking systems, and OpenXR runtimes._
+
+- [ALVR](https://github.com/alvr-org/ALVR) - **[Active software]** Open-source SteamVR driver for streaming PC VR games wirelessly or over USB to standalone headsets (`MIT`).
+- [HadesVR](https://github.com/HadesVR/HadesVR) - **[Completed build / Open hardware]** DIY SteamVR-compatible VR headset and controller ecosystem built for tinkerers (`MIT`).
+- [Monado](https://monado.freedesktop.org/) - **[Active runtime]** Open-source, conformant `OpenXR` runtime for Linux and Android powering desktop and standalone XR hardware (pairs with `Envision` and `xrizer`).
+- [Relativty](https://github.com/relativty/Relativty) - **[Completed build / Open hardware]** Low-cost open-source DIY VR headset project with SteamVR support (`GPL-3.0`).
+- [SlimeVR](https://github.com/SlimeVR/SlimeVR-Server) - **[Active / Open hardware]** Open-source IMU full-body tracking server and DIY tracker hardware ecosystem (`Apache-2.0`).
+- [Valve Steam Frame](https://store.steampowered.com/hardware/steamframe) - **[Completed & commercially produced]** Standalone ARM VR headset (`Snapdragon 8 Gen 3`, `16 GB` LPDDR5X, dual `2160×2160` 72–144 Hz LCDs) running `SteamOS` with KDE Plasma desktop mode, a `PCIe Gen 4` + `MIPI-CSI` expansion port, published accessory CAD files, `FEX-Emu` x86-to-ARM64 translation, `Proton`, and `Lepton` Android compatibility.
+- [WiVRn](https://github.com/WiVRn/WiVRn) - **[Active runtime]** Open-source Linux `OpenXR` runtime (based on `Monado`) for low-latency streaming to standalone headsets (`GPL-3.0`).
+
+</details>
+
 </details>
 
 <details>
 <summary><h2 id="modular-and-open-hardware-laptops">Modular and Open-Hardware Laptops</h2></summary>
 
-_Repairable, modular, and open-source laptops whose documented mainboards, swappable modules, and CAD files bridge commercial laptops and DIY cyberdecks._
+_Repairable, modular, and open-source laptops plus commercial handheld PCs whose documented mainboards, swappable modules, or Linux support bridge commercial hardware and DIY cyberdecks._
 
 - [Framework Laptops](https://frame.work/) - Modular, repairable laptops (Framework Laptop 12, 13, and 16) featuring USB-C Expansion Cards, QMK-powered hot-swappable input modules, and standalone-capable x86 mainboards with [official CAD and pinout documentation](https://github.com/FrameworkComputer) popular in custom cyberdeck builds.
+- [GPD Handhelds (WIN Mini / WIN Max 3 / Pocket 4 / MicroPC 2)](https://www.gpd.hk/) - Commercial x86 clamshell mini-laptops and handhelds featuring physical keyboards, modular I/O bays, and `USB4`/`OCuLink` eGPU expansion.
 - [MNT Research Laptops](https://mntre.com/reform.html) - Fully open-source hardware Linux laptops (MNT Reform, 7-inch MNT Pocket Reform, and MNT Reform Next) built with swappable processor modules, mechanical keyboards, trackballs/trackpads, and publicly released KiCad schematics, firmware, and enclosure CAD files.
 - [NovaCustom](https://novacustom.com/) - European custom privacy- and repair-focused laptops shipping with `Dasharo` `coreboot` open-source firmware, configurable storage/RAM, and Qubes OS options.
 - [Pinebook Pro (PINE64)](https://www.pine64.org/pinebook-pro/) - Affordable open-source ARM64 Linux/BSD laptop featuring a `RK3399` SoC, magnesium alloy shell, hardware privacy kill-switches, headphone-jack UART console toggle, and optional M.2 NVMe adapter.
 - [Star Labs](https://starlabs.systems/) - Serviceable Linux-first laptops (`StarBook`, `StarLite` 2-in-1, `StarFighter`) with published `coreboot` open firmware, `fwupd` updates, and replaceable components.
+- [Valve Steam Deck](https://store.steampowered.com/steamdeck?cc=US&l=english) - Custom AMD `Zen 2 + RDNA 2` handheld PC (LCD and 7.4-inch HDR OLED) featuring dual trackpads, gyro, `SteamOS` Game Mode, and a full Linux desktop environment.
 
 </details>
 
@@ -420,6 +439,7 @@ _Linux distributions, security platforms, and retro-gaming images commonly deplo
 
 - [Alpine Linux](https://www.alpinelinux.org/) - Minimal security-oriented `musl`/`BusyBox` Linux distribution favored for low-RAM SBCs, containers, and ultra-lightweight field decks.
 - [Batocera.linux](https://batocera.org/themes) - Self-contained retro-gaming Linux distribution supporting Raspberry Pi, x86, and ARM handhelds with EmulationStation themes, power-button scripts, and zero-config controller mapping.
+- [Bazzite](https://github.com/ublue-os/bazzite) - Immutable Fedora-based Linux OS bringing `SteamOS`-style Game Mode, quick sleep/resume, and Handheld Daemon support to non-Valve handheld PCs (`GPD`, `ROG Ally`, `Legion Go`) and custom x86 cyberdecks (`Apache-2.0`).
 - [DragonOS](https://sourceforge.net/projects/dragonos-focal/) - Out-of-the-box software-defined radio Linux distribution (x86_64 and `Pi64` ARM64 builds) preloaded with decoders and drivers for `HackRF`, `RTL-SDR`, `Airspy`, `LimeSDR`, and `BladeRF`.
 - [Kali Linux](https://www.kali.org/) - Debian-based penetration-testing and wireless-auditing distribution with official ARM images for Raspberry Pi, Pinebook Pro, and compact field decks ([downloads](https://www.kali.org/get-kali/)).
 - [NixOS](https://nixos.org/) - Declarative, reproducible Linux distribution ideal for version-controlling cyberdeck configurations and rebuilding identical systems across SD cards or NVMe drives.
@@ -610,6 +630,17 @@ _Tiling window managers, terminal tools, local AI engines, and offline reference
 
 </details>
 
+<details>
+<summary><h3 id="binary-translation-and-compatibility-layers">Binary Translation and Compatibility Layers</h3></summary>
+
+_User-space x86-to-ARM/RISC-V dynamic recompilers and OS compatibility layers for running desktop software on portable ARM and Linux hardware._
+
+- [Box64](https://github.com/ptitSeb/box64) - Userspace `x86_64` dynamic recompiler targeting `ARM64`, `RISC-V` (`RV64`), and `LoongArch` Linux devices with native system-library wrapping for running desktop apps and games on Pi 5, Radxa, and Orange Pi cyberdecks (`MIT`).
+- [FEX-Emu](https://github.com/FEX-Emu/FEX) - Fast userspace `x86` and `x86-64` emulator/recompiler for `ARM64` Linux featuring AVX/AVX2 support, code caching, OpenGL/Vulkan API thunking, and `ARM64EC`/`WoW64` `Wine`/`Proton` integration; funded by Valve and shipped on `Steam Frame` (`MIT`).
+- [Proton](https://github.com/ValveSoftware/Proton) - Valve's `Wine`-based Windows-to-Linux compatibility layer (pairing with `FEX-Emu` on ARM64 Linux) used across `Steam Deck`, `Bazzite`, and `Steam Frame`.
+
+</details>
+
 </details>
 
 <details>
@@ -714,6 +745,7 @@ _Signaling and negotiation protocols over USB-C connectors used for power budget
 _Core components, cabling, matrix signals, and software layers encountered when wiring and programming custom inputs or salvaged parts._
 
 - **18650 / 21700** - Standard cylindrical lithium-ion cell form factors (`18×65 mm` and `21×70 mm`) widely used in removable UPS HATs and custom rugged-case battery packs (always pair with proper cell matching, holders, and protection circuitry).
+- **Binary Translation / Thunking** - On-the-fly dynamic recompilation of guest CPU instructions (such as `x86_64` to `ARM64` in `FEX-Emu` or `Box64`) paired with *thunking* (wrapping/forwarding heavy API calls like `Vulkan` or `OpenGL` straight to native host drivers) to run desktop software efficiently on ARM/RISC-V devices.
 - **BMS** (*Battery Management System*) - Protection and monitoring board placed between rechargeable lithium cells and the load/charger to prevent overcharge, over-discharge, over-current, short circuits, and cell imbalance.
 - **Castellated / Stamp-Hole Module** - Compact PCB lined with half-plated edge vias designed to be soldered flat directly onto a custom carrier board without mating connectors (used by `CM0`, `ESP32`, and `RP2040` modules).
 - **CM4 Form Factor** (*Compute Module 4 Standard*) - Widely adopted `55 × 40 mm` module footprint using dual 100-pin high-density board-to-board (`B2B`) connectors, shared across Raspberry Pi `CM4`/`CM5` and third-party modules (`BPI-CM4`, `Mars CM`, `Orange Pi CM4`, `SOQuartz`).
@@ -725,6 +757,7 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 - **KSI / KSO** (*Keyboard Scan Input / Keyboard Scan Output*) - Row and column signal lines used to scan a diodeless salvaged laptop keyboard matrix from an EC or GPIO expander.
 - **LiPo vs. LiFePO4** - Common rechargeable cell chemistries: `LiPo` pouch cells offer high energy density in thin shapes (requires strict protection and venting clearance), while `LiFePO4` offers lower voltage (`3.2 V` nominal), longer cycle life, and superior thermal stability for rugged field decks.
 - **MCU** (*Microcontroller Unit*) - Compact single-chip processor (such as an RP2040, ESP32, or STM32) used for custom keyboards, protocol bridges (like I2C-HID to USB HID), and sensor/power co-processing.
+- **OpenXR** - Royalty-free Khronos open standard API for VR/AR headsets, tracking, and controllers implemented on Linux by runtimes like `Monado` and `WiVRn` (with `xrizer`/`OpenComposite` bridging legacy `OpenVR` titles).
 - **Pi Zero Form Factor** - Ultra-compact (`65 × 30 mm`) SBC footprint featuring a single 40-pin GPIO edge row and side-edge connectors, shared by the `Raspberry Pi Zero 2 W`, `Radxa ZERO 3W`, and similar pocket boards.
 - **PWM / Tach Fan Control** - 3- or 4-pin cooling fan signaling (`5 V` or `12 V`, `GND`, `PWM` duty-cycle speed control, optional `Tach` RPM feedback) used with low-profile heatsinks and fans inside sealed or compact enclosures.
 - **SBC** (*Single-Board Computer*) - Complete Linux-capable computer on a single PCB (such as a Raspberry Pi, Orange Pi, or Radxa) used as the primary host system in most DIY cyberdecks.
