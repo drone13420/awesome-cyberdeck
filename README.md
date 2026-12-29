@@ -252,16 +252,28 @@ _Core components commonly used when designing and assembling a cyberdeck._
 <details>
 <summary><h3 id="single-board-computers">Single-Board Computers</h3></summary>
 
-_Popular ARM, x86, and MCU compute boards alongside open-source CM4/CM5 carrier PCBs._
+_Popular ARM, RISC-V, x86, and MCU compute boards alongside open-source and CM4-compatible carrier/module ecosystems._
 
 - [AnyRadio-CM5](https://github.com/taskx6004/AnyRadio-CM5) - Modular open-source `KiCad` Raspberry Pi `CM5` carrier board with an `M.2` Key-B slot and `USB 3` intended for RF and radio cyberdeck builds.
 - [Argo CM5](https://github.com/azlan-works/Argo) - Compact CERN-OHL Raspberry Pi `CM5` carrier board designed for portable builds featuring dual `MIPI DSI`/`CSI`, Micro-HDMI plus `FPC` HDMI breakout, an optional SSD board, `KiCad` files, and a `STEP` heatsink.
+- [Banana Pi BPI-CM4](https://docs.banana-pi.org/en/BPI-CM4/BananaPi_BPI-CM4) - Amlogic `A311D` (`4× A73 + 2× A53`, `5 TOPS` NPU) compute module with `4 GB` RAM, `16 GB` eMMC, and `CM4`-compatible B2B connectors (1× HDMI, 1× CSI, 1× DSI).
+- [BeagleBoard (BeaglePlay / BeagleY-AI / PocketBeagle 2)](https://www.beagleboard.org/boards) - Open-hardware Linux SBC family including the Pi-form-factor `BeagleY-AI` (TI `AM67A`, `4 TOPS` AI, [docs PDF](https://docs.beagleboard.org/beagley-ai.pdf)) and ultra-compact [`PocketBeagle 2`](https://www.beagleboard.org/boards/pocketbeagle-2).
 - [CM5 MINIMA (Rev 2 / Rev 3)](https://github.com/piecol/CM5_MINIMA_REV2) - Ultra-compact (`5.4 × 5.7 cm`) CERN-OHL `KiCad` Raspberry Pi `CM5` carrier board with `USB-C PD`, `M.2` 2230 NVMe, HDMI, `DSI`/`CSI`, Gigabit Ethernet, and `I2C`/`SPI` (see also [Rev 3](https://github.com/piecol/CM5_MINIMA_REV3)).
 - [Espressif ESP32-S3](https://www.espressif.com/en/products/socs/esp32-s3) - Dual-core Wi-Fi 4 + Bluetooth 5 (LE) SoC with native USB and vector instructions widely used in pocket handhelds, smart wearables, and Flipper-style multi-tools ([ESP-IDF docs](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/get-started/index.html)).
+- [Khadas VIM4](https://www.khadas.com/vim4) - Octa-core Amlogic `A311D2` SBC with `8 GB` RAM, `32 GB` eMMC, HDMI-in and HDMI-out, Wi-Fi 6, M.2 slot, and `OOWOW` OS installer.
+- [LattePanda 3 Delta / Sigma](https://www.lattepanda.com/lattepanda-3-delta) - Compact x86 SBCs spanning the pocket-sized `3 Delta` (`Intel N5105`, `8 GB`/`64 GB` eMMC, integrated Arduino, `eDP` + HDMI) and [`Sigma`](https://www.lattepanda.com/lattepanda-sigma) (`Core i5-1340P`, `16 GB` LPDDR5, Thunderbolt 4, `2.5G` LAN).
 - [LattePanda Mu](https://www.lattepanda.com/lattepanda-mu) - Card-sized (`69.6 × 60 mm`) x86 compute module (`Intel N100` / `N305`, plus `Core Ultra` Mu Ultra variants) exposing PCIe, USB, and display lanes for custom carrier-board cyberdecks.
+- [Milk-V Duo](https://milkv.io/duo) - Ultra-compact, low-cost `RISC-V` (`CV1800B`) embedded board capable of running Linux and RTOS.
+- [Milk-V Mars](https://milkv.io/mars) - Credit-card-sized `RISC-V` (`StarFive JH7110`) SBC with up to `8 GB` LPDDR4, 4K HDMI, Gigabit Ethernet with PoE, and dual `MIPI-CSI`.
+- [Milk-V Mars CM](https://milkv.io/mars-cm) - `RISC-V` (`StarFive JH7110`) compute module in a `CM4`-compatible form factor for open-ISA carrier-board designs.
 - [MinCab](https://github.com/merocle/mincab) - Minimal open-source Raspberry Pi `CM4` carrier board sized for compact enclosures and handheld builds.
 - [Modu-PI](https://github.com/borpendy/Modu-PI) - Experimental modular Raspberry Pi `CM5` handheld carrier motherboard integrating an onboard BMS, Coulomb counter, `USB-C PD` trigger, and dual 22-pin `DSI` display ports.
 - [NVIDIA Jetson Orin Nano Super](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) - Compact GPU-accelerated edge AI developer kit (up to `67 TOPS`) for running local LLMs, vision models, and robotics workloads on rugged portable rigs.
+- [Orange Pi CM4 / CM5](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-CM4-1.html) - Compute modules offering `1–8 GB` LPDDR4/4X (`CM4`) and octa-core `Rockchip RK3588S` ([`CM5`](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-CM5.html)) alternatives to Raspberry Pi CMs.
+- [Orange Pi Zero 3](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-3.html) - Budget Allwinner `H618` (quad Cortex-A53, `1–4 GB` RAM, 4K Micro-HDMI) SBC popular for compact Pi Zero-sized builds.
+- [PINE64 SOQuartz](https://wiki.pine64.org/wiki/SOQuartz) - `Rockchip RK3566` (`2–8 GB` LPDDR4, optional eMMC and Wi-Fi/BT) `CM4`-compatible compute module with open-source `Panfrost` GPU driver support.
+- [Radxa CM3 / CM5](https://www.radxa.com/products/cm/cm3/) - Compute modules spanning the well-documented `RK3566` `CM3` and octa-core `RK3588S` [`CM5`](https://www.radxa.com/products/cm/cm5/) (note: `CM5` is not pin-compatible with the `CM3` IO board).
+- [Radxa ZERO 3W](https://www.radxa.com/products/zeros/zero3w/) - Pi Zero-sized `Rockchip RK3566` SBC offering higher CPU/RAM headroom than the Zero 2 W with long-term supply committed through at least 2030.
 - [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) - Quad-core `BCM2712` (`Cortex-A76`, 2.4 GHz) SBC with PCIe 2.0 (for NVMe/AI HAT+ expansion) and dual `MIPI DSI`/`CSI` ports, the default workhorse for rugged case and full-size cyberdecks.
 - [Raspberry Pi AI HAT+ / AI HAT+ 2](https://www.raspberrypi.com/products/ai-hat/) - Official `PCIe` neural-processing add-on boards (`Hailo-8`/`8L` `13`–`26 TOPS`, plus [`AI HAT+ 2`](https://www.raspberrypi.com/products/ai-hat-plus-2/) with `Hailo-10H` and 8 GB RAM for local generative AI) for Raspberry Pi 5 decks.
 - [Raspberry Pi Compute Module 5 (CM5)](https://www.raspberrypi.com/products/compute-module-5/) - Compact system-on-module version of the Raspberry Pi 5 for custom carrier PCBs, ultra-thin handhelds, and modular decks.
@@ -703,6 +715,8 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 
 - **18650 / 21700** - Standard cylindrical lithium-ion cell form factors (`18×65 mm` and `21×70 mm`) widely used in removable UPS HATs and custom rugged-case battery packs (always pair with proper cell matching, holders, and protection circuitry).
 - **BMS** (*Battery Management System*) - Protection and monitoring board placed between rechargeable lithium cells and the load/charger to prevent overcharge, over-discharge, over-current, short circuits, and cell imbalance.
+- **Castellated / Stamp-Hole Module** - Compact PCB lined with half-plated edge vias designed to be soldered flat directly onto a custom carrier board without mating connectors (used by `CM0`, `ESP32`, and `RP2040` modules).
+- **CM4 Form Factor** (*Compute Module 4 Standard*) - Widely adopted `55 × 40 mm` module footprint using dual 100-pin high-density board-to-board (`B2B`) connectors, shared across Raspberry Pi `CM4`/`CM5` and third-party modules (`BPI-CM4`, `Mars CM`, `Orange Pi CM4`, `SOQuartz`).
 - **DeviceTree** (*DT / DTS / DTB*) - Declarative hardware description files used by the Linux kernel on ARM/RISC-V SBCs to bind non-discoverable buses and peripherals (such as `i2c-hid` touchpads or SPI screens) to kernel drivers.
 - **EC** (*Embedded Controller*) - Always-on laptop mainboard microcontroller used to scan the internal keyboard matrix, handle power sequencing, monitor batteries, and control fans and status LEDs.
 - **FFC / FPC** (*Flat Flexible Cable / Flexible Printed Circuit*) - Thin ribbon cables and fine-pitch ZIF connectors (commonly 0.5 mm–1.0 mm pitch) used to wire internal laptop keyboards, touchpads, and displays in compact enclosures.
@@ -711,8 +725,11 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 - **KSI / KSO** (*Keyboard Scan Input / Keyboard Scan Output*) - Row and column signal lines used to scan a diodeless salvaged laptop keyboard matrix from an EC or GPIO expander.
 - **LiPo vs. LiFePO4** - Common rechargeable cell chemistries: `LiPo` pouch cells offer high energy density in thin shapes (requires strict protection and venting clearance), while `LiFePO4` offers lower voltage (`3.2 V` nominal), longer cycle life, and superior thermal stability for rugged field decks.
 - **MCU** (*Microcontroller Unit*) - Compact single-chip processor (such as an RP2040, ESP32, or STM32) used for custom keyboards, protocol bridges (like I2C-HID to USB HID), and sensor/power co-processing.
+- **Pi Zero Form Factor** - Ultra-compact (`65 × 30 mm`) SBC footprint featuring a single 40-pin GPIO edge row and side-edge connectors, shared by the `Raspberry Pi Zero 2 W`, `Radxa ZERO 3W`, and similar pocket boards.
 - **PWM / Tach Fan Control** - 3- or 4-pin cooling fan signaling (`5 V` or `12 V`, `GND`, `PWM` duty-cycle speed control, optional `Tach` RPM feedback) used with low-profile heatsinks and fans inside sealed or compact enclosures.
 - **SBC** (*Single-Board Computer*) - Complete Linux-capable computer on a single PCB (such as a Raspberry Pi, Orange Pi, or Radxa) used as the primary host system in most DIY cyberdecks.
+- **SoC / SiP** (*System-on-Chip / System-in-Package*) - Single integrated circuit (`SoC`) or multi-die package (`SiP`, such as Raspberry Pi's `RP3A0` combining CPU and RAM) forming the core compute engine of an SBC or compute module.
+- **SoM / CoM** (*System-on-Module / Computer-on-Module*) - Compact plug-in or solder-down board pairing an `SoC`, RAM, power management, and optional eMMC/wireless that requires a carrier PCB to break out full user I/O (e.g., `CM4`, `CM5`, `LattePanda Mu`, `SOQuartz`).
 
 </details>
 
