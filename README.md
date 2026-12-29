@@ -194,8 +194,12 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 <summary><h3 id="diy-audio-synth-and-field-recording-decks">DIY Audio, Synth, and Field-Recording Decks</h3></summary>
 
 - [Bela](https://github.com/BelaPlatform/Bela) - **[Active / Open platform]** Ultra-low-latency embedded audio and sensor computing platform (core code and browser IDE) widely used for custom instruments, DSP rigs, and field audio hardware.
+- [MODEP](https://blokas.io/modep/) - **[Completed platform; image repo archived]** Virtual `LV2` audio-plugin pedalboard (`MOD-UI` / `MOD-HOST` emulator) for Raspberry Pi and Pisound/compatible sound cards (see also [archived image builder](https://github.com/BlokasLabs/modep), `BSD-3-Clause`).
 - [monome norns](https://github.com/monome/norns) - **[Active / Completed platform]** Open-source Raspberry Pi-based sound computer running `Lua` and `SuperCollider` scripts as interchangeable synthesizers, loopers, and field-processing instruments (`GPL-3.0`).
+- [NeuralPi](https://github.com/GuitarML/NeuralPi) - **[Completed build]** Raspberry Pi guitar pedalboard using neural networks to emulate real amplifiers and effects in real time (`GPL-3.0`).
 - [OTTO](https://github.com/OTTO-project/OTTO) - **[WIP / Inactive]** Open-source all-in-one hardware sampler, sequencer, multi-engine synthesizer, and effects box designed around a compact embedded display and encoder interface.
+- [pi-Stomp](https://github.com/TreeFallSound/pi-stomp) - **[Active / Completed platform]** DIY high-definition multi-effects stompbox platform for guitar, bass, and keyboards built on Raspberry Pi, running 600+ `LV2` effects, Neural Amp Models (`NAM`), and synth plugins with physical footswitches, encoders, and web-based pedalboard editing (`AGPL-3.0`, [manual](https://treefallsound.github.io/pistomp-manual/home/)).
+- [VCV Rack](https://github.com/VCVRack/Rack) - **[Active / Open-source software]** Cross-platform virtual Eurorack modular synthesizer studio and plugin ecosystem ([official site](https://vcvrack.com/)).
 - [zicBox](https://github.com/apiel/zicBox) - **[Active / Completed build]** Open-source DIY groovebox and portable synth engine built on Raspberry Pi/Linux with modular audio engines and touchscreen/encoder UI (`GPL-3.0`).
 - [Zynthian](https://github.com/zynthian/zynthian-sys) - **[Active / Completed platform]** Open-source Raspberry Pi hardware synthesizer, sampler, and multi-effects rig with dedicated rotary encoders, MIDI, audio I/O, and system build scripts (`GPL-3.0`).
 
