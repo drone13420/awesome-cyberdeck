@@ -10,6 +10,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Clamshell and Rugged Case Decks](#clamshell-and-rugged-case-decks)
   - [Handheld and Pocket Decks](#handheld-and-pocket-decks)
   - [Wearable and Modular Decks](#wearable-and-modular-decks)
+  - [SBC Camera Rigs and Cinema Cameras](#sbc-camera-rigs-and-cinema-cameras)
 - [Modular and Open-Hardware Laptops](#modular-and-open-hardware-laptops)
 - [Hardware](#hardware)
   - [Single-Board Computers](#single-board-computers)
@@ -18,6 +19,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Power and Batteries](#power-and-batteries)
   - [Radio and Connectivity](#radio-and-connectivity)
   - [Panel-Mount Connectors and Bulkheads](#panel-mount-connectors-and-bulkheads)
+  - [Camera Sensors and Open-Source Optical Modules](#camera-sensors-and-open-source-optical-modules)
 - [Enclosures and Fabrication](#enclosures-and-fabrication)
 - [Software and Operating Systems](#software-and-operating-systems)
 - [Design and Manufacturing Projects](#design-and-manufacturing-projects)
@@ -167,6 +169,23 @@ _Status tags: **Completed build** (physically built and documented), **Working p
 
 </details>
 
+<details>
+<summary><h3 id="sbc-camera-rigs-and-cinema-cameras">SBC Camera Rigs and Cinema Cameras</h3></summary>
+
+- [Apertar D1](https://github.com/Apertar-Studio/Apertar-D1) - **[Active / Open hardware]** Open-source cinema camera built around a Raspberry Pi 5 and Sony `IMX585` (`MIT`).
+- [AXIOM Beta Hardware](https://github.com/apertus-open-source-cinema/beta-hardware) - **[Open hardware]** Modular open-source 4K digital cinema camera hardware repository from the apertus° project.
+- [CineMate](https://github.com/Tiramisioux/cinemate) - **[Active]** Open-source manual controls and GUI boilerplate for `cinepi-raw` on Raspberry Pi 4 and 5, supporting `IMX477`, `IMX296`, `IMX283`, and `IMX585` sensors.
+- [CinePI](https://github.com/schoolpost/CinePI) - **[Archived / Completed build]** Original Raspberry Pi 4B + HQ Camera (`IMX477`) 12-bit CinemaDNG open-source cinema camera template with CAD files, 4-inch touchscreen UI, and USB 3.0 SSD recording (`CC-BY-SA-4.0`).
+- [cinepi-cad-models](https://github.com/cinepi/cinepi-cad-models) - **[Reference files]** Repository of CAD and 3D-printable enclosure files for CinePI camera rigs.
+- [CinePi Frame8 Build Guide](https://github.com/gittrahan/CinePi-Frame8-Build-Guide) - **[Build guide]** Assembly guide for the 3D-printed CinePi Frame8 box-camera rig.
+- [cinepi-gui](https://github.com/cinepi/cinepi-gui) - **[Software framework]** Graphic user interface framework for CinePI cameras (`MIT`).
+- [CinePi Kurokesu](https://github.com/Kurokesu/cinepi-kurokesu) - **[Active]** Open-source cinema camera platform for Raspberry Pi 5 featuring 12-bit CinemaDNG recording and a Qt Quick touchscreen UI built on `libcamera` (`GPL-3.0`).
+- [cinepi-sdk](https://github.com/cinepi/cinepi-sdk) - **[SDK / OS image]** Collection of software components and pre-built Debian Bookworm images for developing Raspberry Pi open-source cinema cameras.
+- [Saturnix Camera](https://github.com/Yutani140x/saturnix-camera) - **[Active / Completed build]** Open-source digital camera with custom hardware, physical controls, 2-inch LCD live view, and on-device film-like rendering (`MIT`).
+- [Tiny Film Camera](https://github.com/SuveenE/tiny-film-camera) - **[Active / Completed build]** Compact Raspberry Pi Zero 2 W and Camera Module 3 digital camera with physical controls, film-inspired looks, and a phone-friendly gallery (`MIT`).
+
+</details>
+
 </details>
 
 <details>
@@ -264,6 +283,15 @@ _Core components commonly used when designing and assembling a cyberdeck._
 - [SMA / RP-SMA Bulkhead Connectors](https://www.amphenolrf.com/products/rf-connectors/sma-connectors) - Threaded `50 Ω` coaxial RF bulkhead jacks (and [`RP-SMA`](https://www.amphenolrf.com/products/rf-connectors/rp-sma-connectors) Wi-Fi variants), commonly paired with `U.FL`/`IPEX` internal pigtails to bring SDR, LoRa, GPS, and Wi-Fi antennas through an enclosure wall (`IP67`/`IP68` sealed versions available).
 - [WEIPU SP13 / SP21 IP68 Circular Connectors](https://www.weipuconnector.com/products/sp13/) - Compact waterproof (`IP68`) threaded plastic circular connectors (`13 mm` cutout for `SP13`, `21 mm` cutout for [`SP21`](https://www.weipuconnector.com/products/sp21-ip68/)) widely used on weatherproof hard-case cyberdecks for sealed DC power and multi-pin signal pass-throughs.
 - [XT60 / XT90 Panel-Mount Connectors](https://www.sparkfun.com/xt60-connectors-male-female-pair.html?___store=default) - Polarized, high-current gold-plated bullet power connectors (flanged panel-mount variants like `XT60E-F`/`XT60EW-M` and `D-type` adapters) used for hot-swappable battery modules, solar inputs, and high-draw DC rails.
+
+</details>
+
+<details>
+<summary><h3 id="camera-sensors-and-open-source-optical-modules">Camera Sensors and Open-Source Optical Modules</h3></summary>
+
+- [FourThirdsEye](https://github.com/will127534/FourThirdsEye) - Open-source Raspberry Pi 5 Micro Four Thirds camera module based on the Sony `IMX294` sensor (`MIT`).
+- [OneInchEye](https://github.com/will127534/OneInchEye) - Open-source 1-inch `IMX283` 20 MP CMOS camera board for Raspberry Pi 5 and Compute Module 4 (`4-lane MIPI-CSI`) with integrated `TMP117` temperature sensor and `ICM-42688-P` 6-axis IMU (`MIT`).
+- [StarlightEye](https://github.com/will127534/StarlightEye) - Open-source 4K `IMX585` STARVIS 2 low-light camera board for Raspberry Pi 5 and Compute Module 4 with an I2C-controlled IR filter switch, `TMP117` temperature sensor, and frame-synced `ICM-42688-P` IMU (`MIT`).
 
 </details>
 
