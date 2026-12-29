@@ -28,6 +28,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
 - [Firmware, Field Hardware, and On-Deck Software Projects](#firmware-field-hardware-and-on-deck-software-projects)
   - [Input, Pointing, and Controller Projects](#input-pointing-and-controller-projects)
   - [RF, Mesh, and Field Hardware Projects](#rf-mesh-and-field-hardware-projects)
+  - [AI Hardware Debugging and Autonomous Firmware Tools](#ai-hardware-debugging-and-autonomous-firmware-tools)
   - [Portable Kits, Boot Firmware, and Lightweight OSes](#portable-kits-boot-firmware-and-lightweight-oses)
   - [Minimalist Desktops, TUIs, and Offline Field Apps](#minimalist-desktops-tuis-and-offline-field-apps)
 - [Guides and Tutorials](#guides-and-tutorials)
@@ -353,6 +354,21 @@ _Open-source hardware kits, peripheral and boot firmwares, lightweight operating
 - [SDR++](https://www.sdrpp.org/) - Lightweight, bloat-free cross-platform C++ SDR receiver GUI supporting `RTL-SDR`, `HackRF`, `Airspy`, and `LimeSDR` dongles on Linux, ARM SBCs, and Android ([GitHub](https://github.com/AlexandreRouma/SDRPlusPlus)).
 - [SeaDucky](https://github.com/choaticpixels/SeaDucky-RP2040-RP2350-USB-Rubber-Ducky-Firmware) - **[Firmware]** USB-C Rubber Ducky / HID payload firmware built for low-cost `RP2040` and `RP2350` Zero boards (`MIT`).
 - [ZeroBro](https://github.com/proxytype/ZeroBro) - **[Completed build]** Low-cost DIY Flipper Zero alternative combining an `ESP` module with an Arduino Pro Micro (`BadUSB`) over UART (`GPL-3.0`).
+
+</details>
+
+<details>
+<summary><h3 id="ai-hardware-debugging-and-autonomous-firmware-tools">AI Hardware Debugging and Autonomous Firmware Tools</h3></summary>
+
+- [bitpirate-mcp](https://github.com/Indigaz/bitpirate-mcp) - **[Active MCP server]** Port of `buspirate-mcp` for `ESP32-Bit-Pirate` exposing 90 tools across `UART`, `SPI` (including on-device flash analysis), `I2C`, `1-Wire`, `DIO`, `PWM`, scope, Wi-Fi, BLE, and Cardputer peripherals (`MIT`).
+- [buspirate-mcp](https://github.com/mplogas/buspirate-mcp) - **[Active MCP server]** Model Context Protocol server for `Bus Pirate 6` hardware security testing exposing `UART`, power supply, `GPIO`, and flash-dump operations to AI agents over `stdio` (`MIT`).
+- [Embedded-AI-Harness](https://github.com/SensorsIot/Embedded-AI-Harness) - **[Active tool]** Closed-loop embedded development harness where an AI writes, flashes, reads boot output, and tests firmware on real hardware until tests pass (`MIT`).
+- [FirmCure](https://github.com/redtecher/FirmCure) - **[Research tool]** Framework for autonomous and adaptive rehosting of Linux-based firmware.
+- [FirmLLM](https://github.com/zhang-xr/FirmLLM) - **[Research tool]** Uses LLMs for autonomous reasoning and analysis of embedded firmware.
+- [iotghost](https://github.com/iotwizz/iotghost) - **[Active CLI]** AI-powered IoT firmware emulator CLI performing autonomous extraction, `QEMU` emulation, and iterative fix loops driven by a local LLM agent (`MIT`).
+- [IoTwizz](https://github.com/khushalmistry/IoTwizz) - **[Active framework]** Modular IoT security testing framework combining an AI-powered assistant with `UART` debugging, `JTAG`/`SWD` scanning, `SPI` flashing, protocol fuzzing, and firmware analysis.
+- [openocd-mcp](https://github.com/microhenrio/openocd-mcp) - **[Active MCP server]** Lightweight MCP server allowing AI assistants to interact directly with microcontrollers through `OpenOCD` (`JTAG`/`SWD` debug, memory access, and hardware watchpoints; `MIT`).
+- [revenant](https://github.com/DatanoiseTV/revenant) - **[Active engine]** LLM-powered automated reverse-engineering engine for vendor-abandoned hardware and firmware (`Apache-2.0`).
 
 </details>
 
