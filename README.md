@@ -42,6 +42,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Robotics, Autopilots, and Ground Control](#robotics-autopilots-and-ground-control)
   - [Spatial Mapping, SLAM, and Tactical Mesh](#spatial-mapping-slam-and-tactical-mesh)
 - [Project Ideas](#project-ideas)
+  - [Combined-Arms RC Battle Simulator Cyberdeck](#combined-arms-rc-battle-simulator-cyberdeck)
   - [Tactical AR HUD and Drone-Fusion Cyberdeck](#tactical-ar-hud-and-drone-fusion-cyberdeck)
 - [Guides and Tutorials](#guides-and-tutorials)
 - [Glossary and Acronyms](#glossary-and-acronyms)
@@ -671,6 +672,7 @@ _Robotics operating systems, open-source autopilots, ground control stations, an
 - [Nav2](https://github.com/ros-navigation/navigation2) - Official `ROS 2` autonomous navigation framework for mobile robots and rovers.
 - [OpenHD](https://github.com/OpenHD/OpenHD) - Long-range digital HD FPV video and bidirectional `MAVLink` telemetry link running on off-the-shelf SBCs (Raspberry Pi, Radxa) and Wi-Fi adapters (`GPL-3.0`).
 - [OpenIPC](https://github.com/OpenIPC/firmware) - Open-source IP-camera firmware widely used for ultra-low-latency digital FPV air units and ground stations (`MIT`).
+- [OpenPanzer TCB](https://github.com/OpenPanzerProject/TCB) - Open-source `ATmega2560` RC tank control board firmware supporting Tamiya/Heng Long/Taigen IR battle protocols, progressive hit damage, recoil, and vehicle/warship control (`GPL-3.0`).
 - [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) - Permissively licensed modular flight-control stack widely paired with `ROS 2` and companion SBCs (`BSD-3-Clause`).
 - [QGroundControl](https://github.com/mavlink/qgroundcontrol) - Cross-platform Linux, Android, and desktop ground control station for `ArduPilot` and `PX4` vehicles (`Apache-2.0`).
 - [ROS 2](https://github.com/ros2/ros2) - Industry-standard open-source robotics middleware and meta-OS for autonomous rovers, drones, and manipulators.
@@ -704,6 +706,70 @@ _Visual-inertial SLAM, LiDAR odometry, 3D terrain reconstruction, pose estimatio
 <summary><h2 id="project-ideas">Project Ideas</h2></summary>
 
 _Concrete cyberdeck concept architectures, prototype bills of materials, and system block diagrams for ambitious builds._
+
+<details>
+<summary><h3 id="combined-arms-rc-battle-simulator-cyberdeck">Combined-Arms RC Battle Simulator Cyberdeck</h3></summary>
+
+_Pelican-case or handheld command-and-control cyberdeck unifying FPV driving/piloting, IR/piezo hit detection, and a real-time tactical referee map across RC tanks, warships, cars, and aircraft._
+
+#### System Architecture Block Diagram
+
+```mermaid
+flowchart LR
+  subgraph UNITS["Multi-Domain RC Units (ESP32 / ArduPilot Node)"]
+    TANK["RC Tank / Car (OpenPanzer TCB + IR Emitter/Sensors)"]
+    BOAT["RC Boat / Warship (Waterproof ESC + Piezo/IR + Bilge Telemetry)"]
+    AIR["RC Aircraft / Drone (ArduPilot + FPV + Recon/IR Pod)"]
+  end
+
+  subgraph LINKS["Field RF and Video Links"]
+    FPV["OpenHD / 5.8 GHz FPV Video + OSD"]
+    RC["ExpressLRS (2.4 GHz / 900 MHz Low-Latency C2)"]
+    REF["ESP-NOW / Wi-Fi / LoRa (Hit Events + GPS/UWB Telemetry)"]
+  end
+
+  subgraph C2["Pelican-Case Battle Simulator Cyberdeck"]
+    SBC["Raspberry Pi 5 / CM5: Referee Game Server + FreeTAKServer"]
+    MAP["Dual Displays: Live FPV + HUD Overlay / Tactical Map (ATAK / Web UI)"]
+    INP["Dual Hall-Effect Joysticks + Guarded Fire/Artillery Toggles"]
+    PWR["LiFePO4 / V-Mount Pack + USB-C PD + Panel Bulkheads"]
+    INP --> RC
+    SBC --> MAP
+    FPV --> MAP
+    PWR --> SBC
+  end
+
+  TANK <--> FPV
+  BOAT <--> FPV
+  AIR <--> FPV
+  RC --> TANK
+  RC --> BOAT
+  RC --> AIR
+  TANK <--> REF
+  BOAT <--> REF
+  AIR <--> REF
+  REF <--> SBC
+```
+
+#### Prototype Bill of Materials (BOM)
+
+| Subsystem | Prototype Hardware | Role and Key Specs | Est. Power / Cost |
+| --- | --- | --- | --- |
+| **C2 Cyberdeck Core** | `Raspberry Pi 5` (`8 GB`) or `CM5` + NVMe HAT in a `Pelican 1400` / `Apache 3800` case | Hosts local Referee/Game Server (HP, armor zones, reload timers, respawn), `FreeTAKServer`, and FPV capture/OSD overlay | `10–15 W` / `~$180–$260` |
+| **Dual Displays** | `10.1"` HDMI IPS primary screen (FPV + combat HUD) + `7"` touchscreen (tactical map / vehicle switcher) | Lets one operator drive/fly in FPV while monitoring team positions, objectives, and unit status | `8–12 W` / `~$130–$220` |
+| **Physical Controls** | Dual `Hall-effect` 2-axis/3-axis joysticks (`RP2040` HID/ELRS bridge) + guarded toggle switches + `EdgeTX` RF module bay | Tactile turret/throttle/fire controls and instant switchover between ground, naval, and air units | `2–3 W` / `~$90–$160` |
+| **Vehicle Combat Node** | `ESP32-S3` + `OpenPanzer TCB` / `TankIR` (or piezo armor plates) + `u-blox M10` GPS + inline ESC PWM interceptor | Decodes coded IR/laser or piezo hits, reports hits to Referee Server, and throttles/disables ESCs on simulated damage | `1–2 W` per unit / `~$35–$75` per unit |
+| **Video & Telemetry Links** | `OpenHD` (`Radxa`/`Pi` + Wi-Fi cards) or `5.8 GHz` analog diversity VRX + `ExpressLRS` TX + `LoRa`/`Wi-Fi` telemetry radio | Sub-`50 ms` FPV feed, reliable long-range RC control, and packetized hit/position telemetry | `5–10 W` / `~$120–$240` |
+| **Power & Field I/O** | `12 V` `LiFePO4` or `99 Wh` V-Mount pack + buck/PD distribution + `SMA` antenna & `USB-C` panel bulkheads | `4–6 hr` field match runtime with weather-resistant external antenna masts and safe chemistry | `25–40 W` total deck / `~$120–$220` |
+
+#### Key Simulation Mechanics
+
+- **Damage and Mobility Simulation** - Route each vehicle's throttle and turret PWM through the onboard `ESP32`/`OpenPanzer` node so progressive hits realistically cut max speed, disable turret traversal, or lock out movement until a field repair/respawn timer expires.
+- **Hit Detection (IR vs. Piezo)** - Use collimated coded IR emitters/receivers (Tamiya/`OpenPanzer` style) for clean, eye-safe tank/aircraft/boat engagements, or piezo impact armor plates (RoboMaster style) for physical gel-ball/BB arenas.
+- **Multi-Domain Map and Referee Sync** - Stream vehicle GPS (outdoors) or UWB/overhead-camera coordinates (indoors) into `FreeTAKServer`/`ATAK` or a local web map so recon drones can spot enemy tanks/boats and call simulated artillery or airstrikes onto grid coordinates.
+- **Zero-Cheating Telemetry and Cooldowns** - Keep authoritative ammo counts, reload cooldowns, barrel-heat limits, and capture-zone timers on the cyberdeck's Referee Server rather than trusting client-side timers alone.
+
+</details>
 
 <details>
 <summary><h3 id="tactical-ar-hud-and-drone-fusion-cyberdeck">Tactical AR HUD and Drone-Fusion Cyberdeck</h3></summary>
