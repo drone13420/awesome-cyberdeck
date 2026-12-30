@@ -896,6 +896,7 @@ _Reference articles covering display and input protocols, laptop part reuse, pow
 - [Pinkpad, A DIY Laptop You Must Print In Pink](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/) - Arya Voronova's Hackaday write-up on the [PinkPad](https://crafty.moe/pinkpad.htm) custom laptop build, including follow-up notes from creator `az4521` on battery pack reshaping, heatsink modification, and display backlight wiring.
 - [RAM Fiddling Turns VGA Converter Into Video Synth (GBS-8100)](https://hackaday.com/2021/05/25/ram-fiddling-turns-vga-converter-into-video-synth/) - Hackaday overview of LoFi Future's classic hardware video-bending guide for wiring switches and potentiometers to the SRAM pins of an inexpensive `GBS-8100` arcade video scaler.
 - [Single Cell LiPo Battery Care (SparkFun)](https://learn.sparkfun.com/tutorials/single-cell-lipo-battery-care/all) - Concise guide covering storage voltage, safe mounting (avoiding hot glue and heat), moisture/puncture hazards, and disposal.
+- [USB-C Joins The Military (Hackaday)](https://hackaday.com/2026/12/16/usb-c-joins-the-military/) - Overview of the U.S. Army's draft Militarized USB-C (`USB-CM`) standard featuring environmentally sealed coated-aluminum shells, spring-indent and locking retention, panel-mount/right-angle variants, and 10,000-cycle field durability specs.
 
 </details>
 
@@ -960,6 +961,7 @@ _Signaling and negotiation protocols over USB-C connectors used for power budget
 - **EPR** (*Extended Power Range*) - USB-PD 3.1 extension raising maximum negotiated power from `100 W` (`20 V / 5 A`) up to `240 W` (`48 V / 5 A`) over EPR-rated cables and controllers.
 - **PPS** (*Programmable Power Supply*) - Optional USB-PD mode letting a sink adjust voltage and current in fine steps (`20 mV` / `50 mA`), useful for efficient direct battery charging and custom DC rails.
 - **USB-C Alt Mode** (*Alternate Mode*) - Negotiation protocol used to repurpose high-speed USB-C differential lanes for non-USB signals—most commonly DisplayPort video to portable monitors or head-mounted displays.
+- **USB-CM** (*Militarized USB-C*) - Draft U.S. Army ruggedized USB-C connector specification adding environmentally sealed coated-aluminum shells, spring-indent/locking retention, panel-mount and right-angle housings, and 10,000-cycle sand/dust/water-jet durability.
 - **USB-PD** (*USB Power Delivery*) - Bidirectional power-negotiation protocol over USB-C `CC` lines used by chargers, power banks, and PD trigger boards to supply higher voltages (`5 V`–`20 V+`, and up to `48 V` in EPR) for SBCs and laptop mainboards.
 
 </details>
