@@ -12,6 +12,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Wearable and Modular Decks](#wearable-and-modular-decks)
   - [SBC Camera Rigs and Cinema Cameras](#sbc-camera-rigs-and-cinema-cameras)
   - [DIY Audio, Synth, and Field-Recording Decks](#diy-audio-synth-and-field-recording-decks)
+  - [Video Synthesizers and Glitch-Bending Decks](#video-synthesizers-and-glitch-bending-decks)
   - [Thermal Imaging and Field-Sensor Rigs](#thermal-imaging-and-field-sensor-rigs)
   - [VR, XR, and Spatial Computing](#vr-xr-and-spatial-computing)
 - [Modular and Open-Hardware Laptops](#modular-and-open-hardware-laptops)
@@ -224,6 +225,24 @@ _Portable SBC synthesizers, grooveboxes, multi-effects pedalboards, and modular 
 - [VCV Rack](https://github.com/VCVRack/Rack) - **[Active / Open-source software]** Cross-platform virtual Eurorack modular synthesizer studio and plugin ecosystem ([official site](https://vcvrack.com/)).
 - [zicBox](https://github.com/apiel/zicBox) - **[Active / Completed build]** Open-source DIY groovebox and portable synth engine built on Raspberry Pi/Linux with modular audio engines and touchscreen/encoder UI (`GPL-3.0`).
 - [Zynthian](https://github.com/zynthian/zynthian-sys) - **[Active / Completed platform]** Open-source Raspberry Pi hardware synthesizer, sampler, and multi-effects rig with dedicated rotary encoders, MIDI, audio I/O, and system build scripts (`GPL-3.0`).
+
+</details>
+
+<details>
+<summary><h3 id="video-synthesizers-and-glitch-bending-decks">Video Synthesizers and Glitch-Bending Decks</h3></summary>
+
+_Portable SBC video samplers, FPGA/analog modular video synths, circuit-bent glitch instruments, and live-coded visual decks._
+
+- [bzzzbz](https://github.com/dvr0/bzzzbz) - **[Completed build / Open software]** Raspberry Pi and OpenGL digital video synthesizer built for live music performance visuals (`GPL-3.0`).
+- [CompositeVideoSynth](https://github.com/antodale/CompositeVideoSynth) - **[Active / Completed build]** `ESP32`-based composite-video (`RCA`) synthesizer controlled over serial and `Pure Data` for low-cost analog-TV glitch visuals (`AGPL-3.0`).
+- [EYESY OS](https://github.com/critterandguitari/EYESY_OS) - **[Active / Open platform]** Open-source Python/`Pygame` audio-reactive video synthesizer OS by Critter & Guitari for Raspberry Pi Compute Module hardware (see also community Pi port [EYESY_OS_for_RasPi](https://github.com/okyeron/EYESY_OS_for_RasPi)).
+- [Glitch Boy](https://github.com/meltdream/Glitch-Boy) - **[Active / Open firmware]** Open-source firmware for the NES and Game Boy circuit-bent video synthesizer and MIDI-playable 8-bit chiptune instrument.
+- [Hydra](https://github.com/hydra-synth/hydra) - **[Active / Open-source software]** Live-codable, analog-modular-inspired networked video synthesizer running in Chromium/Linux for portable VJ and capture-card cyberdecks (`AGPL-3.0`).
+- [LZX Cadet](https://github.com/lzxindustries/lzxcadet) - **[Completed & open hardware]** Open-hardware DIY through-hole Eurorack analog video synthesizer modules (sync generators, ramps, keyers, and colorizers).
+- [LZX Videomancer SDK](https://github.com/lzxindustries/videomancer-sdk) - **[Active / Open SDK]** Open-source `iCE40` FPGA `VHDL` video-synthesis platform powering LZX's hybrid HDMI/analog/composite/`1V`-RGB video instrument (`GPL-3.0`).
+- [r_e_c_u_r](https://github.com/cyberboy666/r_e_c_u_r) - **[Completed build / Open platform]** Open DIY Raspberry Pi video sampler and live glitch VJ deck with keypad control, composite/HDMI output, and the [i_n_c_u_r](https://github.com/cyberboy666/i_n_c_u_r) hardware expansion board adding physical knobs, CV, and serial MIDI (`GPL-3.0`).
+- [Theia](https://github.com/jayhill90/Theia) - **[Active / Open-source plugin]** Analog-style modular video synthesis plugin pack for `VCV Rack 2` implementing sync, ramps, oscillators, keyers, mixers, and color processors (`GPL-3.0`).
+- [Waaave_Pool (VSERPI)](https://github.com/ex-zee-ex/waaaave_pool) - **[Completed build / Open platform]** Andrei Jay's open-source Raspberry Pi real-time video feedback, delay, and glitch synthesizer (part of the `VSERPI` ecosystem) controlled via MIDI knobs and faders.
 
 </details>
 
@@ -875,6 +894,7 @@ _Reference articles covering display and input protocols, laptop part reuse, pow
 - [Manna Harbour crkbd TrackPoint Guide](https://github.com/manna-harbour/crkbd/blob/master/trackpoint/readme.org) - Build guide for a hotswap TrackPoint module mounting a salvaged ThinkPad sensor under a Corne (`crkbd`) OLED cover.
 - [N-O-D-E](https://n-o-d-e.net/) - Open-hardware project archive, zine, and build guides covering Raspberry Pi handheld Linux terminals (`Zero Terminal`), pocket servers, hardware pinout references, and cyberpunk Casio F-91W watch mods ([YouTube channel](https://www.youtube.com/@NODEtv)).
 - [Pinkpad, A DIY Laptop You Must Print In Pink](https://hackaday.com/2024/04/01/pinkpad-a-diy-laptop-you-must-print-in-pink/) - Arya Voronova's Hackaday write-up on the [PinkPad](https://crafty.moe/pinkpad.htm) custom laptop build, including follow-up notes from creator `az4521` on battery pack reshaping, heatsink modification, and display backlight wiring.
+- [RAM Fiddling Turns VGA Converter Into Video Synth (GBS-8100)](https://hackaday.com/2021/05/25/ram-fiddling-turns-vga-converter-into-video-synth/) - Hackaday overview of LoFi Future's classic hardware video-bending guide for wiring switches and potentiometers to the SRAM pins of an inexpensive `GBS-8100` arcade video scaler.
 - [Single Cell LiPo Battery Care (SparkFun)](https://learn.sparkfun.com/tutorials/single-cell-lipo-battery-care/all) - Concise guide covering storage voltage, safe mounting (avoiding hot glue and heat), moisture/puncture hazards, and disposal.
 
 </details>
@@ -990,6 +1010,7 @@ _Long-form discussion boards and open-hardware project communities for troublesh
 - [Hackaday.io](https://hackaday.io/) - Collaborative open-hardware project hosting platform with build logs, schematics, and community feedback for thousands of DIY electronics and cyberdeck builds.
 - [Level1Techs Forums](https://forum.level1techs.com/) - Active technical community covering Linux, networking, local AI/LLMs, homelabs, embedded projects, hardware troubleshooting, and custom PC/rig design.
 - [Raspberry Pi Forums](https://forums.raspberrypi.com/) - Official Raspberry Pi discussion boards covering `Pi 5`, `CM4`/`CM5`, `Zero 2 W`, `Pico`/`RP2040`/`RP2350`, `DSI`/`DPI` displays, and cooling/power troubleshooting.
+- [Scanlines.xyz](https://scanlines.xyz/) - Open community forum and wiki dedicated to DIY video synthesis, Raspberry Pi video gear (`VSERPI`, `r_e_c_u_r`), modular analog video, and hardware video circuit-bending.
 - [ThinkPads Forum](https://forum.thinkpads.com/) - Long-running ThinkPad enthusiast community covering hardware modding, custom motherboard swaps, display and keyboard retrofits, and DIY laptop builds (including the [51nb and Other Modded ThinkPads](https://forum.thinkpads.com/viewforum.php?f=80) subforum).
 
 </details>
