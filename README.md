@@ -39,6 +39,7 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Portable Kits, Boot Firmware, and Lightweight OSes](#portable-kits-boot-firmware-and-lightweight-oses)
   - [Minimalist Desktops, TUIs, and Offline Field Apps](#minimalist-desktops-tuis-and-offline-field-apps)
   - [Binary Translation and Compatibility Layers](#binary-translation-and-compatibility-layers)
+  - [Robotics, Autopilots, and Ground Control](#robotics-autopilots-and-ground-control)
 - [Guides and Tutorials](#guides-and-tutorials)
 - [Glossary and Acronyms](#glossary-and-acronyms)
   - [Input and Peripheral Bus Protocols](#input-and-peripheral-bus-protocols)
@@ -641,6 +642,31 @@ _User-space x86-to-ARM/RISC-V dynamic recompilers and OS compatibility layers fo
 
 </details>
 
+<details>
+<summary><h3 id="robotics-autopilots-and-ground-control">Robotics, Autopilots, and Ground Control</h3></summary>
+
+_Robotics operating systems, open-source autopilots, ground control stations, and long-range RC/digital FPV telemetry links for field-deployed cyberdecks and companion computers._
+
+- [ArduPilot](https://github.com/ArduPilot/ardupilot) - Full-featured open-source autopilot suite spanning `ArduCopter`, `ArduPlane`, `ArduRover`, and `ArduSub` (`GPL-3.0`).
+- [Betaflight](https://github.com/betaflight/betaflight) - Open-source flight-controller firmware focused on high-performance FPV multirotors (`GPL-3.0`).
+- [BlueOS](https://github.com/bluerobotics/BlueOS) - Open-source Raspberry Pi companion-computer operating system for ROVs, USVs, and marine or field robotics.
+- [EdgeTX](https://github.com/EdgeTX/edgetx) - Open-source touchscreen and color-display firmware for RC transmitters and handheld ground controllers (`GPL-2.0`).
+- [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) - High-refresh, long-range open-source radio control link (`2.4 GHz` and `900 MHz`) widely used for drones and field robotics (`GPL-3.0`).
+- [Foxglove SDK](https://github.com/foxglove/foxglove-sdk) - Multimodal logging and live visualization SDK for robotics telemetry and physical AI workflows (`MIT`).
+- [Gazebo](https://github.com/gazebosim/gz-sim) - Open-source robotics physics and sensor simulator tightly integrated with `ROS 2` (`Apache-2.0`).
+- [INAV](https://github.com/iNavFlight/inav) - Navigation- and GPS-waypoint-focused flight-control firmware for fixed-wing aircraft and multirotors (`GPL-3.0`).
+- [MAVLink](https://github.com/mavlink/mavlink) - Lightweight binary messaging library linking flight controllers, companion SBCs, and ground control stations.
+- [micro-ROS](https://github.com/micro-ROS/micro_ros_setup) - Build tools and middleware bringing `ROS 2` nodes directly onto microcontrollers (`ESP32`, `STM32`, `RP2040`; `Apache-2.0`).
+- [Mission Planner](https://github.com/ArduPilot/MissionPlanner) - Full-featured `ArduPilot` ground control station for mission planning, parameter tuning, and telemetry log analysis (`GPL-3.0`).
+- [Nav2](https://github.com/ros-navigation/navigation2) - Official `ROS 2` autonomous navigation framework for mobile robots and rovers.
+- [OpenHD](https://github.com/OpenHD/OpenHD) - Long-range digital HD FPV video and bidirectional `MAVLink` telemetry link running on off-the-shelf SBCs (Raspberry Pi, Radxa) and Wi-Fi adapters (`GPL-3.0`).
+- [OpenIPC](https://github.com/OpenIPC/firmware) - Open-source IP-camera firmware widely used for ultra-low-latency digital FPV air units and ground stations (`MIT`).
+- [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) - Permissively licensed modular flight-control stack widely paired with `ROS 2` and companion SBCs (`BSD-3-Clause`).
+- [QGroundControl](https://github.com/mavlink/qgroundcontrol) - Cross-platform Linux, Android, and desktop ground control station for `ArduPilot` and `PX4` vehicles (`Apache-2.0`).
+- [ROS 2](https://github.com/ros2/ros2) - Industry-standard open-source robotics middleware and meta-OS for autonomous rovers, drones, and manipulators.
+
+</details>
+
 </details>
 
 <details>
@@ -756,10 +782,12 @@ _Core components, cabling, matrix signals, and software layers encountered when 
 - **KMK / QMK / ZMK** - Open-source keyboard firmwares used on custom controllers to scan key matrices and integrate trackpads, trackballs, or encoders over USB or Bluetooth LE (QMK in C, ZMK on Zephyr RTOS, and KMK in CircuitPython).
 - **KSI / KSO** (*Keyboard Scan Input / Keyboard Scan Output*) - Row and column signal lines used to scan a diodeless salvaged laptop keyboard matrix from an EC or GPIO expander.
 - **LiPo vs. LiFePO4** - Common rechargeable cell chemistries: `LiPo` pouch cells offer high energy density in thin shapes (requires strict protection and venting clearance), while `LiFePO4` offers lower voltage (`3.2 V` nominal), longer cycle life, and superior thermal stability for rugged field decks.
+- **MAVLink** (*Micro Air Vehicle Link*) - Compact binary messaging protocol used over serial, UDP, or radio telemetry links to connect `ArduPilot`/`PX4` flight controllers, companion SBCs, and ground control stations (`QGroundControl`, `Mission Planner`).
 - **MCU** (*Microcontroller Unit*) - Compact single-chip processor (such as an RP2040, ESP32, or STM32) used for custom keyboards, protocol bridges (like I2C-HID to USB HID), and sensor/power co-processing.
 - **OpenXR** - Royalty-free Khronos open standard API for VR/AR headsets, tracking, and controllers implemented on Linux by runtimes like `Monado` and `WiVRn` (with `xrizer`/`OpenComposite` bridging legacy `OpenVR` titles).
 - **Pi Zero Form Factor** - Ultra-compact (`65 × 30 mm`) SBC footprint featuring a single 40-pin GPIO edge row and side-edge connectors, shared by the `Raspberry Pi Zero 2 W`, `Radxa ZERO 3W`, and similar pocket boards.
 - **PWM / Tach Fan Control** - 3- or 4-pin cooling fan signaling (`5 V` or `12 V`, `GND`, `PWM` duty-cycle speed control, optional `Tach` RPM feedback) used with low-profile heatsinks and fans inside sealed or compact enclosures.
+- **ROS 2** (*Robot Operating System 2*) - Open-source `DDS`-based robotics middleware and meta-OS providing standardized pub/sub topics, transforms, and drivers for autonomous rovers, drones, and companion SBCs.
 - **SBC** (*Single-Board Computer*) - Complete Linux-capable computer on a single PCB (such as a Raspberry Pi, Orange Pi, or Radxa) used as the primary host system in most DIY cyberdecks.
 - **SoC / SiP** (*System-on-Chip / System-in-Package*) - Single integrated circuit (`SoC`) or multi-die package (`SiP`, such as Raspberry Pi's `RP3A0` combining CPU and RAM) forming the core compute engine of an SBC or compute module.
 - **SoM / CoM** (*System-on-Module / Computer-on-Module*) - Compact plug-in or solder-down board pairing an `SoC`, RAM, power management, and optional eMMC/wireless that requires a carrier PCB to break out full user I/O (e.g., `CM4`, `CM5`, `LattePanda Mu`, `SOQuartz`).
