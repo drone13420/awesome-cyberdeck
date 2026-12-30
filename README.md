@@ -40,6 +40,9 @@ A **cyberdeck** is a custom-built, portable personal computer—often ruggedized
   - [Minimalist Desktops, TUIs, and Offline Field Apps](#minimalist-desktops-tuis-and-offline-field-apps)
   - [Binary Translation and Compatibility Layers](#binary-translation-and-compatibility-layers)
   - [Robotics, Autopilots, and Ground Control](#robotics-autopilots-and-ground-control)
+  - [Spatial Mapping, SLAM, and Tactical Mesh](#spatial-mapping-slam-and-tactical-mesh)
+- [Project Ideas](#project-ideas)
+  - [Tactical AR HUD and Drone-Fusion Cyberdeck](#tactical-ar-hud-and-drone-fusion-cyberdeck)
 - [Guides and Tutorials](#guides-and-tutorials)
 - [Glossary and Acronyms](#glossary-and-acronyms)
   - [Input and Peripheral Bus Protocols](#input-and-peripheral-bus-protocols)
@@ -671,6 +674,107 @@ _Robotics operating systems, open-source autopilots, ground control stations, an
 - [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) - Permissively licensed modular flight-control stack widely paired with `ROS 2` and companion SBCs (`BSD-3-Clause`).
 - [QGroundControl](https://github.com/mavlink/qgroundcontrol) - Cross-platform Linux, Android, and desktop ground control station for `ArduPilot` and `PX4` vehicles (`Apache-2.0`).
 - [ROS 2](https://github.com/ros2/ros2) - Industry-standard open-source robotics middleware and meta-OS for autonomous rovers, drones, and manipulators.
+
+</details>
+
+<details>
+<summary><h3 id="spatial-mapping-slam-and-tactical-mesh">Spatial Mapping, SLAM, and Tactical Mesh</h3></summary>
+
+_Visual-inertial SLAM, LiDAR odometry, 3D terrain reconstruction, pose estimation, and tactical situational-awareness stacks for AR HUDs and drone sensor fusion._
+
+- [ATAK-CIV](https://tak.gov/) - Civilian Android Team Awareness Kit for geospatial mapping, blue-force tracking, and `Cursor-on-Target` (`CoT`) tactical mesh messaging (see also the [archived DoD GitHub source mirror](https://github.com/deptofdefense/AndroidTacticalAssaultKit-CIV)).
+- [DepthAI (Luxonis)](https://github.com/luxonis/depthai-core) - Open-source C++/Python spatial-AI library for `OAK-D` stereo depth, onboard neural inference, and hardware-synced IMU pipelines (`MIT`).
+- [Eclipse Zenoh](https://github.com/eclipse-zenoh/zenoh) - Low-overhead pub/sub, query, and distributed-storage protocol widely used to bridge `ROS 2` telemetry and map diffs across lossy wireless and mesh links.
+- [FAST-LIO2](https://github.com/hku-mars/FAST_LIO) - Computationally efficient LiDAR-inertial odometry (`LIO`) package for real-time 3D point-cloud mapping on drones and mobile edge computers (`GPL-2.0`).
+- [FreeTAKServer](https://github.com/FreeTAKTeam/FreeTakServer) - Open-source situational-awareness server compatible with `ATAK`/`WinTAK`/`iTAK` clients for self-hosted `CoT` blue-force tracking and mission sync (`EPL-2.0`).
+- [Isaac ROS nvblox](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nvblox) - GPU-accelerated real-time 3D TSDF/ESDF scene reconstruction and local costmap builder for `NVIDIA Jetson` and `ROS 2` (`Apache-2.0`).
+- [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) - Open-source visual-inertial odometry, SLAM, and real-time 3D metric-semantic mesh reconstruction library (`BSD-2-Clause`).
+- [MMPose](https://github.com/open-mmlab/mmpose) - Open-source 2D/3D human pose-estimation toolbox (including `RTMPose`) for real-time skeleton extraction from RGB and edge camera feeds (`Apache-2.0`).
+- [OctoMap](https://github.com/OctoMap/octomap) - Probabilistic 3D octree volumetric mapping framework for compact occupancy storage and bandwidth-efficient terrain diff transmission.
+- [OpenDroneMap (ODM)](https://github.com/OpenDroneMap/ODM) - Open-source photogrammetry toolkit generating georeferenced orthomosaics, dense point clouds, 3D meshes, and elevation models (`DEM`) from drone imagery (`AGPL-3.0`).
+- [OpenVINS](https://github.com/rpng/open_vins) - Modular filter-based visual-inertial navigation (`VIO`) platform supporting multi-camera rigs and tight IMU-camera calibration (`GPL-3.0`).
+- [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) - Multi-map visual, visual-inertial, and RGB-D SLAM library supporting monocular, stereo, and pinhole/fisheye cameras (`GPL-3.0`).
+- [RTAB-Map](https://github.com/introlab/rtabmap) - Real-time appearance-based RGB-D, stereo, and LiDAR graph-SLAM library with loop closure and 3D mesh export.
+
+</details>
+
+</details>
+
+<details>
+<summary><h2 id="project-ideas">Project Ideas</h2></summary>
+
+_Concrete cyberdeck concept architectures, prototype bills of materials, and system block diagrams for ambitious builds._
+
+<details>
+<summary><h3 id="tactical-ar-hud-and-drone-fusion-cyberdeck">Tactical AR HUD and Drone-Fusion Cyberdeck</h3></summary>
+
+_Body-worn edge-AI compute pack, helmet-mounted HUD and VIO sensor pod, and companion-computer drone architecture for real-time 3D terrain mapping and visual mocap fusion._
+
+#### System Architecture Block Diagram
+
+```mermaid
+flowchart LR
+  subgraph DRONE["Drone Sensor Node (Companion SBC + Autopilot)"]
+    FC["ArduPilot / PX4 + RTK-GNSS"]
+    LIDAR["Livox Mid-360 LiDAR (6.5 W)"]
+    DCAM["Gimbal RGB + LWIR Thermal"]
+    DSBC["Jetson Orin Nano: FAST-LIO2 + RTMPose + OctoMap"]
+    FC --> DSBC
+    LIDAR --> DSBC
+    DCAM --> DSBC
+  end
+
+  subgraph LINK["Wireless Mesh + Time Sync"]
+    RF1["OpenHD / Wi-Fi HaLow (Map Diffs + 3D Skeletons)"]
+    RF2["Meshtastic / ExpressLRS (Fallback C2 + CoT)"]
+    SYNC["GPS PPS / PTP Clock Sync"]
+  end
+
+  subgraph DECK["Body-Worn Cyberdeck (Chest / Belt Pack)"]
+    CSBC["Jetson Orin NX 16 GB: ROS 2 + Zenoh + OpenVINS + nvblox"]
+    TAK["ATAK / FreeTAKServer (CoT + Blue-Force Tracking)"]
+    PWR["Dual 99 Wh V-Mount / 4S LiFePO4 (Hot-Swap Power Mux)"]
+    CTL["3-Button Chest PTT + Rotary Encoder"]
+    CSBC <--> TAK
+    PWR --> CSBC
+    CTL --> CSBC
+  end
+
+  subgraph HELMET["Helmet HUD + Wolf-Ear Sensor Pod"]
+    POD["Stereo Global-Shutter + Synced IMU + Barometer"]
+    IFF["UWB Ranging (DW3000) + IR Beacon + Chest IMU"]
+    HUD["USB-C DP XR Glasses / North Star (Monado OpenXR)"]
+    POD --> CSBC
+    IFF --> CSBC
+    CSBC --> HUD
+  end
+
+  DSBC <--> RF1
+  FC <--> RF2
+  RF1 <--> CSBC
+  RF2 <--> TAK
+  SYNC -.-> DSBC
+  SYNC -.-> CSBC
+```
+
+#### Prototype Bill of Materials (BOM)
+
+| Subsystem | Prototype Hardware | Role and Key Specs | Est. Power / Cost |
+| --- | --- | --- | --- |
+| **Body-Worn Compute** | NVIDIA Jetson Orin NX (`16 GB`) + compact carrier PCB + aluminum blower enclosure | Runs `ROS 2`, `OpenVINS`/`ORB-SLAM3`, `nvblox` occlusion mesh, `TensorRT` pose fusion, and `Monado` OpenXR HUD rendering | `15–25 W` / `~$650–$900` |
+| **HUD Optics** | USB-C DP Alt Mode XR glasses (`XREAL`/`VITURE` + `XRLinuxDriver`) or `Project North Star` | `>= 90 Hz` world-locked AR overlay (`< 20 ms` motion-to-photon via OpenXR reprojection) | `2–5 W` / `~$300–$600` |
+| **Helmet Sensor Pod** | `OAK-D Pro` or dual global-shutter cameras + hardware-synced `BMI088`/`BNO085` IMU + barometer | Drift-resistant `200+ Hz` VIO head tracking, local stereo depth, and floor-level `Z`-axis resolution | `4–6 W` / `~$250–$450` |
+| **Positioning & IFF** | `u-blox ZED-F9P` RTK-GNSS + `DW3000` UWB transceiver + chest/weapon IMU | Outdoor global anchoring (`ENU`/`MGRS`), indoor GNSS-denied peer ranging, and friendly body posture | `2–3 W` / `~$250–$350` |
+| **Drone Companion & LiDAR** | `ArduPilot`/`PX4` airframe + `Jetson Orin Nano` + `Livox Mid-360` LiDAR + RGB/LWIR gimbal | Onboard `FAST-LIO2` 3D mapping + `RTMPose`/`YOLO-Pose` 2D-to-3D skeleton lifting via LiDAR raycast | `20–25 W` (payload) / `~$1,600–$2,500` |
+| **Comms / Mesh** | `OpenHD` (`5.8`/`2.4 GHz`) or `Wi-Fi HaLow` + `Meshtastic` (`LoRa`) / `ExpressLRS` | High-rate `Zenoh` voxel/skeleton stream with low-bandwidth `CoT`/C2 fallback | `5–8 W` / `~$150–$300` |
+| **Power & Controls** | Dual `99 Wh` V-Mount or `LiFePO4` packs + ideal-diode hot-swap mux + 3-button PTT/encoder | `~1.5–2.5 hr` runtime per pack without resetting SLAM during battery swaps; zero-look tactile UI | `35–65 W` total deck / `~$250–$450` |
+
+#### Key Integration Requirements
+
+- **Coordinate and Extrinsic Calibration** - Calibrate `Drone Camera <-> LiDAR <-> IMU` and `Helmet Camera <-> IMU <-> HUD Eye Optics` accurately; even a `1°` angular error shifts a world-locked overlay by `1.7 m` at `100 m`.
+- **DDIL Graceful Degradation** - Cache the merged 3D terrain mesh and predicted tracks locally on the chest pack so radio dropouts smoothly fade stale tracks by age instead of freezing the HUD.
+- **Hardware Time Synchronization** - Lock drone and cyberdeck clocks via `GPS PPS` / `PTP` and hardware-trigger stereo cameras with the IMU so fast head turns and moving targets align cleanly across frames.
+- **Semantic Payload Compression** - Never stream raw 4K video and raw point clouds over field radios; transmit incremental `OctoMap`/`nvblox` voxel diffs and compact 3D skeleton packets (`~250 bytes` per person per frame, `~25 KB/s` for 10 tracked people at `10 Hz`) over `Zenoh` and `CoT`.
 
 </details>
 
